@@ -62,16 +62,32 @@ def _ctx(request: Request, **extra) -> dict:
     return base
 
 
+# Hand-picked full-bleed hero art for the landing page. Swap this (slug, file)
+# to feature a different image; it falls back to an auto-pick if the file is gone.
+HOME_HERO = ("maru-maya", "27-maru-maya_environment_jaisalmer_golden_city.png")
+
+
 @app.get("/", response_class=HTMLResponse)
 def home(request: Request):
     c = get_catalog()
     # Kingdoms that have cover art, for the Apple-TV-style artwork shelves.
     featured = [k for k in c.kingdoms.values() if k.card_image]
     featured.sort(key=lambda k: (k.region or "zz", k.name))
-    # The full-bleed hero prefers a wide environment banner; fall back to a tile.
-    hero_kingdom = next((k for k in featured if k.banner_image), None) or \
-        (featured[0] if featured else None)
-    hero_img = (hero_kingdom.banner_image or hero_kingdom.card_image) if hero_kingdom else None
+
+    # Preferred hand-picked hero art.
+    hero_kingdom = hero_img = None
+    slug, fname = HOME_HERO
+    hk = c.kingdoms.get(slug)
+    mdir = c.kingdom_media_dirs.get(slug)
+    if hk and mdir and (mdir / fname).is_file():
+        hero_kingdom, hero_img = hk, f"/kingdom-media/{slug}/{fname}"
+
+    # Fallback: first featured kingdom with a wide environment banner.
+    if not hero_img:
+        hero_kingdom = next((k for k in featured if k.banner_image), None) or \
+            (featured[0] if featured else None)
+        hero_img = (hero_kingdom.banner_image or hero_kingdom.card_image) if hero_kingdom else None
+
     return templates.TemplateResponse(request, "home.html", _ctx(
         request, featured=featured, hero_img=hero_img, hero_kingdom=hero_kingdom))
 
