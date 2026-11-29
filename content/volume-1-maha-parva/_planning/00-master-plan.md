@@ -1,6 +1,6 @@
 # Volume I — Maha Parva — Master Plan (Chapters 2 → 4)
 
-**Status:** Planning phase. No story prose written yet — these docs define what will be written.
+**Status (updated 2026-11-29):** Written, not signed off. Chapter 2 has all 30 kingdom stories; Chapter 3 has its 6 Dominant stories; Chapter 4 has its spine. Open work and decisions are tracked in `06-resumable-tasks.md`; the plain-language summary is `project_planning/RESUME.md`. *(Originally: "Planning phase. No story prose written yet.")*
 **Authoritative scope:** Volume I (India / Bharatavarsha continent) only. Chapter 1 is complete; this plan covers Chapters 2, 3, 4.
 **Multi-session ready:** This plan is built so any future session can open `06-resumable-tasks.md`, pick the next unchecked item, and continue without losing context.
 

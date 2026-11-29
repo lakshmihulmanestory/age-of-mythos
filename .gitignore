@@ -1,2 +1,9 @@
 # face-detection model, re-downloaded on demand by tools/build_tiles.py
 tools/.models/
+
+# secrets — API keys, never commit
+.env
+.env.*
+*.key
+# macOS Finder metadata, any directory
+.DS_Store

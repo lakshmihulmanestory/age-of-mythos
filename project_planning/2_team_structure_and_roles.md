@@ -36,3 +36,22 @@ Do not just say "write a story." Give the writers a structured **Story Brief**.
 Use a structured documentation approach (via Markdown, Notion, or Obsidian).
 * **Rule**: Every time a writer creates a new town, creature, or character, they **must** create a corresponding "Wiki entry" for it.
 * **Benefit**: Other team members can easily reference this lore, preventing duplication and enriching the interconnected feel of the world.
+
+---
+
+## C. Who is working on what (checked 2026-11-29)
+
+The `hand_writting/` folder shows three contributors working on Chapter 1 in Kannada.
+
+| Contributor | Kingdom(s) | What is on disk |
+|---|---|---|
+| Pooja | Vijayanagara-Reborn (Karnataka) | Handwritten Kannada pages: a 13-page story and a 6-page Vijayanagara story, with a second version dated 22 August 2026 |
+| Madhu | Kalinga-Chakra (Odisha) | The printed Kannada Chapter 1 story for the kingdom (2 pages), dated 29 August 2026. No handwritten pages yet. |
+| Siddesh | Simha-Dwara (Gujarat), Samudra-Dvipa (Goa) | The printed Kannada Chapter 1 stories (2 pages each), dated 29 August 2026. No handwritten pages yet. |
+
+**Open points**
+
+* The other 26 kingdoms have no Regional Writer.
+* The Lead Narrative Architect and Editor / Continuity Checker roles are not filled by a person. The continuity role matters now: the Chapter 1 rewrite conflicts with Chapters 2–4 (see `RESUME.md` §4A).
+* Madhu and Siddesh hold the *old* short Chapter 1 stories. If the rewritten legends become canon, their kingdoms need new briefs from the kingdom workbook (`targets/story-text/print-pdf/Chapter-1-Kingdom-Slate-Workbook.pdf`).
+* These folders are not yet saved in git.

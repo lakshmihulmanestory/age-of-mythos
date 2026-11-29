@@ -55,7 +55,7 @@ These add Sharada-Pitha (Kashmir) and Sagara-Ratna (Andaman & Nicobar) to Chapte
 
 These are repository-level prep tasks; they don't require Chapter 2 decisions.
 
-- [ ] **F1.** Add the Chapter 2 stub directory structure mirroring Chapter 1: `chapter-2-civil-war/bharatavarsha/regions/<region>/<kingdom>/{index.html,identity.html,story.html,rules.html}` — empty templates only. (30 kingdoms × 4 files = 120 stub files.)
+- [x] **F1.** *(verified on disk 2026-11-29 — all 30 Ch 2 kingdom folders hold the four pages, with real content, not stubs)* Add the Chapter 2 stub directory structure mirroring Chapter 1: `chapter-2-civil-war/bharatavarsha/regions/<region>/<kingdom>/{index.html,identity.html,story.html,rules.html}` — empty templates only. (30 kingdoms × 4 files = 120 stub files.)
 - [ ] **F2.** Same for Chapter 3 (`chapter-3-rise-of-beasts/...`). Stubs only.
 - [ ] **F3.** Same for Chapter 4 (`chapter-4-the-great-epic/...`). Different structure — see `05-chapter-4-the-great-epic.md` §8.
 - [ ] **F4.** Create CSV delta-files:
@@ -64,7 +64,7 @@ These are repository-level prep tasks; they don't require Chapter 2 decisions.
    - `chapter-2-civil-war/data/new-characters.csv`
    - same for Ch 3, Ch 4
 - [ ] **F5.** Create a template `story.html` for Chapter 2 (one-off; copy & adapt per kingdom). Should include: faction-split banner, three-beat layout, animal-stirring callout, Void Maw sign callout, new-characters card grid.
-- [ ] **F6.** Update `chapter-2-civil-war/index.html` from placeholder → chapter landing (28-kingdom tile grid).
+- [x] **F6.** *(verified on disk 2026-11-29 — landing page links all 30 kingdoms)* Update `chapter-2-civil-war/index.html` from placeholder → chapter landing (28-kingdom tile grid).
 - [ ] **F7.** Update `chapter-3-rise-of-beasts/index.html` → 6 Dominants + 22 absorbed.
 - [x] **F8.** Update `chapter-4-the-great-epic/index.html` → the convergence. Full three-act chapter landing built with restructure §3 overlay (Krishnadevaraya-Bhrata = Maha-Adhipati per D12 + carries Tungabhadra-elephant-bond + Krishnaveni-river-bond; Tungabhadra is named-ancestor inside the Maw); Act I Cast-Forging Trial (six contributions / Northeast refusal); Act II Maw War (six fronts: NE forgetting + Hampi-of-the-Bronze taken-into-Maw + Goan-Gaur-forgets-Simhavikrama + Drona-of-the-Plain dies-redeemed + Konark-wheel-sabotage + Sutrakara-poisoned-loses-voice); Act III Convergence at Kurukshetra (Heralds-naming-rite + Maha-Adhipati enters Maw alone Sept 12 2028 11:11:11 a.m. + seal-administration + Stage-IV-supreme-mark full-body tetra-ink); plus Sentiment-Recovery-Revenge ledger carried from Aftermath (nine names re-read at Kurukshetra by survivors + Revenge-Unresolved ledger five-drawers-close via Heralds-Rule expansion to Bharatavarsha-rule "name first, then judge") + Volume-II Yavana-Khanda horizon. ✓ 2026-06-02
 
@@ -99,9 +99,7 @@ Write in clusters. Within each cluster, sub-tasks per kingdom are: **(a) story.h
 - [x] **2C.5** MP — identity.html + index.html + rules.html written. The twelve courts each detailed with their famine-deliberation deadlock. Character cards for Dvadashashringa (cracked-survival), Sutrakara (daughter-witness), Mahaguru Drona-of-the-Plain (refugee-witness), Adharma-Kendra (catalyst-exposed-flees), Aranya-Devi (deputy chief justice), the eleven dissolved chief justices, and the Motionless Herd (Maw multi-creature sign). Rules page documents the **internally-modified mark mechanic** (saga's fifth bond-mechanic — distinct from Karnataka death-transfer, Goa bond-transit, Maharashtra double-bond, UP split-bond), the broken Dwadash staff in three pieces wrapped in saffron, and the cracked Stage III ladder. ✓ 2026-05-20
 - [x] **2C.6** MP — CSV delta rows added: Dvadashashringa (cracked-survival), Adharma-Kendra (catalyst-exposed-flees), Sutrakara (daughter-witness), Aranya-Devi (deputy-chief-justice), Mahaguru Drona-of-the-Plain refugee phase (cross-kingdom continuation), the Motionless Herd (multi-creature Maw sign). ✓ 2026-05-20
 - [x] **2C.7** Void Maw sign #5 (Motionless Herd at Kanha) logged in `maw-signs.md`. Escalation pattern now five rungs: person → person → place → landscape → multi-creature. ✓ 2026-05-20
-- [ ] **2C.4** MP — `Hridaya-Sthana` — story.html (twelve courts dissolved)
-- [ ] **2C.5** MP — identity update; Sutrakara introduced
-- [ ] **2C.6** MP — CSV delta (Dvadashashringa Ch2; Adharma-Kendra Ch2; Sutrakara new)
+<!-- 2026-11-29: three stale duplicate boxes for 2C.4–2C.6 removed here — the same tasks are ticked just above and the MP files exist on disk. -->
 
 ### Cluster 2.D — NE (Chandravamsha + Vana-Kula northeast)
 - [x] **2D.1** Assam — `Ganda-Kshetra` — `story.html` written. Title: *The Suppressed Coven — A Film in Two Halves*. Mirror-bond arc. ~7,500 words. The aunt-mother Bhairavi-Naam dies of cumulative rite-incompletion in week 2. The wandering ascetic Bhairavi-Aaee arrives at the temple gate in week 3 — reveals herself as Kamalavarna's biological mother AND Kama-Mara's. The two "cousins" are half-sisters. The Mahavidya rite is performed at the new moon by both sisters; the Brahmaputra at Saraighat reverses for one hour, 114 rhinos at Kaziranga kneel. Both sisters earn identical Stage III mirror-marks — saga's sixth bond-mechanic (the MIRROR-BOND). Kamalavarna yields the political throne to Moirangthem of Manipur and becomes cosmic High Priestess. Kama-Mara is integrated as co-High Priestess — first Ch 2 catalyst-villain neither killed nor exiled but integrated. ✓ 2026-05-20
@@ -355,4 +353,17 @@ If a session ends mid-task:
 
 ## Contradictions found
 
-(empty for now — append here as future sessions encounter them)
+### C1 — Task 4E names the old Dominants (logged 2026-11-29)
+
+Task **4E** lists the "five other Dominants" as Gangaputra (UP), **Jagannathi** (Odisha), **Shivagati** (Maharashtra), Dvadashashringa (MP), **Kamalavarna** (Assam). That is the pre-restructure cast. Per D2 / D11 / D14 / D15 and the Chapter 3 stories actually written, the five are Gangaputra (UP), **Jagannath-Bandhu** (Odisha — Jagannathi dies in Ch 3), **Simhavikrama** (Gujarat — Shivagati dies in Ch 3), Dvadashashringa (MP), **Moirangthem** (Manipur — Kamalavarna is the non-political Kamakhya High Priestess). Rewrite 4E.2, 4E.3 and 4E.5 before anyone writes from them.
+
+### C2 — The Chapter 1 legend rework changes canon that Chapters 2–4 are built on (logged 2026-11-29)
+
+`chapter-1-legends/` (rules R6, R8) makes Chapter 1 **25 male-led / 5 female-led** with **one unique totem per kingdom**. The canon that Chapters 2–4 were written against (`chapter-1-rise-of-legends/data/heroes.csv`) has **14 female heroes** and repeated sacred animals (elephant ×3, blackbuck ×3, gaur ×2, mithun ×2, barasingha ×2).
+
+- **Nine heroes change gender** under the rework: Karnataka (Tungabhadra), Maharashtra (Shivagati), Rajasthan (Mrigatrishna), West Bengal (Sundarvani), Odisha (Jagannathi), Haryana (Kurukshetraa), Assam (Kamalavarna), Nagaland (Dzulevira), Chhattisgarh (Dandakarni).
+- **Totems change** in many kingdoms — e.g. Karnataka elephant → Gandabherunda, Tamil Nadu Nilgiri tahr → rock bee, Telangana spotted deer → bat, UP barasingha → Gangetic dolphin.
+- Already live in the one finished legend: Karnataka's "Tungabhadra" is now the title of a quarry boy, Chandrahasa Naik, whose totem is the Gandabherunda. Chapter 2 still has Tungabhadra as a woman who dies and whose **elephant**-bond passes to Krishnadevaraya-Bhrata.
+- The rework's own final-pass task F8 ("write the Chapter 2 bridge") does not cover this; the Chapter 2–4 prose, Kannada translations, audio and print PDFs all carry the old canon.
+
+**Needs a user decision before legends 02–30 are written** — see `project_planning/RESUME.md` §4.
