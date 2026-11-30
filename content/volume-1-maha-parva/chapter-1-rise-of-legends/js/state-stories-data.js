@@ -27,13 +27,13 @@ const STATE_KINGDOMS = [
     },
     hero: {
       name: "Krishnaveni",
-      title: "The River's Daughter",
-      epithet: "She Who Flows Through Stone",
-      gender: "female",
+      title: "The River's Son",
+      epithet: "He Who Flows Through Stone",
+      gender: "male",
       age: 34,
       weapon: "Dual Urumi whip-swords named Godavari and Krishna",
-      tattoo: "Blackbuck leaping across her left shoulder, hooves touching her collarbone — half-body mark",
-      description: "Born where the Krishna river bends at Amaravati, Krishnaveni carries the memory of every fallen warrior in her bloodline. Her Urumi swords move like river currents — fluid, unpredictable, and devastating. She speaks softly but her whips crack like monsoon thunder.",
+      tattoo: "Blackbuck leaping across his left shoulder, hooves touching his collarbone — half-body mark",
+      description: "Born where the Krishna river bends at Amaravati, Krishnaveni carries the memory of every fallen warrior in his bloodline. His Urumi swords move like river currents — fluid, unpredictable, and devastating. He speaks softly but his whips crack like monsoon thunder.",
       battleCry: "I am the flood that cleanses!"
     },
     villain: {
@@ -62,7 +62,7 @@ const STATE_KINGDOMS = [
     storyImages: {
       basePath: "../../../../../media/states/south/andhra-pradesh/stories/dharmakshetra-amaravati/images/",
       hero: [
-        { file: "krishnaveni-portrait.png", label: "Krishnaveni — The River's Daughter", caption: "Krishnaveni: the hero of Amaravati, wielding the Urumi whips Godavari and Krishna with fluid river-like motion." }
+        { file: "krishnaveni-portrait.png", label: "Krishnaveni — The River's Son", caption: "Krishnaveni: the hero of Amaravati, wielding the Urumi whips Godavari and Krishna with fluid river-like motion." }
       ],
       villain: [
         { file: "narakasura-portrait.png", label: "Narakasura Reborn — The Blood Emperor", caption: "Narakasura Reborn: the cursed river lord whose inverted blackbuck tattoo boils water and scorches the land." }
@@ -72,13 +72,13 @@ const STATE_KINGDOMS = [
       title: "The River's Oath — A Film in Two Halves",
       narrative: `═══ FIRST HALF ═══
 
-OPENING — THE RIVER'S DAUGHTER
+OPENING — THE RIVER'S SON
 
-Dawn on the Krishna riverbank. Krishnaveni stands waist-deep in the current, her twin urumi whip-swords — Godavari and Krishna — coiled around her forearms like sleeping serpents. She closes her eyes. The water speaks to her in the language her grandmother taught her — the river's mood, its depth, its memory. In one fluid motion, she uncoils both whips. They crack across the surface like lightning, splitting water droplets into diamonds. Slow motion. This is not practice. This is prayer.
+Dawn on the Krishna riverbank. Krishnaveni stands waist-deep in the current, his twin urumi whip-swords — Godavari and Krishna — coiled around his forearms like sleeping serpents. He closes his eyes. The water speaks to him in the language his grandmother taught him — the river's mood, its depth, its memory. In one fluid motion, he uncoils both whips. They crack across the surface like lightning, splitting water droplets into diamonds. Slow motion. This is not practice. This is prayer.
 
-On the bank, children from her river school cheer. She teaches them every morning — not just fighting, but swimming, reading currents, understanding when the river is angry and when it is kind. Her younger brother Bhimavaram watches from his patrol boat, grinning. "Sister, the fish are filing complaints about your whips."
+On the bank, children from his river school cheer. He teaches them every morning — not just fighting, but swimming, reading currents, understanding when the river is angry and when it is kind. His younger brother Bhimavaram watches from his patrol boat, grinning. "Brother, the fish are filing complaints about your whips."
 
-We see Amaravati in its glory — the river kingdom where water flows through every street in stone channels, where parakeets carry messages between forts in tiny silver capsules, where blackbucks drink fearlessly at the river ghats. Krishnaveni walks through the market, greeted by every face. She is not a queen by title, but by love. The people chose her.
+We see Amaravati in its glory — the river kingdom where water flows through every street in stone channels, where parakeets carry messages between forts in tiny silver capsules, where blackbucks drink fearlessly at the river ghats. Krishnaveni walks through the market, greeted by every face. He is not a king by title, but by love. The people chose him.
 
 A VILLAGE THAT REMEMBERS THIRST
 
@@ -94,17 +94,17 @@ THE FIRST STRIKE
 
 A fishing fleet on the Godavari — forty boats, two hundred families. They are singing an evening raga when the river begins to bubble. First slowly, then violently. The water turns white. Steam rises in a wall. Men leap from boats. Fish float belly-up, boiled alive. By dawn, the entire fleet is found floating, the water still steaming.
 
-Krishnaveni arrives and touches the water. It is hot enough to blister. She follows the steam upstream and finds Narakasura standing on the dry riverbed, his cursed trident — Rakta-Trishula — planted in the earth. Behind him, five hundred followers. The forgotten. The parched. The angry. They carry iron staffs and burning torches.
+Krishnaveni arrives and touches the water. It is hot enough to blister. He follows the steam upstream and finds Narakasura standing on the dry riverbed, his cursed trident — Rakta-Trishula — planted in the earth. Behind him, five hundred followers. The forgotten. The parched. The angry. They carry iron staffs and burning torches.
 
 "I didn't come to fight you," he says. "I came to show you what your paradise costs."
 
 THE FIRST BATTLE
 
-Krishnaveni charges. Her urumi whips sing through the air — beautiful, deadly, unpredictable arcs that would dismember any normal fighter. She is faster than him. More skilled. Her whips wrap around his trident in a double bind.
+Krishnaveni charges. His urumi whips sing through the air — beautiful, deadly, unpredictable arcs that would dismember any normal fighter. He is faster than Narakasura. More skilled. The whips wrap around the trident in a double bind.
 
-But Narakasura smiles. Heat surges through the trident, up the metal whips, into the handles. Krishnaveni's palms sizzle. She smells burning flesh — her own. She drops her weapons and falls to her knees.
+But Narakasura smiles. Heat surges through the trident, up the metal whips, into the handles. Krishnaveni's palms sizzle. He smells burning flesh — his own. He drops his weapons and falls to his knees.
 
-He stands over her. "Every drop of water your kingdom drinks was stolen from my people." He could kill her. He doesn't. He walks past her, towards Amaravati.
+Narakasura stands over him. "Every drop of water your kingdom drinks was stolen from my people." He could kill Krishnaveni. He doesn't. He walks past him, towards Amaravati.
 
 THE MARCH OF DROUGHT
 
@@ -112,9 +112,9 @@ Narakasura walks south, and the land dies behind him. Every well he passes boils
 
 His army grows with every dried village. Five hundred becomes two thousand. He doesn't need to recruit — the thirsty come to the man who controls water. His promise is simple: "Follow me to Amaravati, and you will drink from the river that was stolen from you."
 
-Krishnaveni rallies her warriors. Bhimavaram organizes the Delta Shield — a defensive line of boats along the Krishna. Nelluri Devi, the Rice Blade, arms her farming militia with sharpened tools. Chandra-Mukhi, the former assassin, infiltrates Narakasura's camp to find his weakness.
+Krishnaveni rallies his warriors. Bhimavaram organizes the Delta Shield — a defensive line of boats along the Krishna. Nelluri Devi, the Rice Blade, arms her farming militia with sharpened tools. Chandra-Mukhi, the former assassin, infiltrates Narakasura's camp to find his weakness.
 
-The second battle happens at the Great Dam. Krishnaveni wears heat-resistant armor woven with river-silk and charges with re-forged urumi fitted with graphene-cooled handles. The fight is ferocious — her whips cracking like monsoon thunder, his trident sweeping like a scythe. She lands a cut across his shoulder. He bleeds.
+The second battle happens at the Great Dam. Krishnaveni wears heat-resistant armor woven with river-silk and charges with re-forged urumi fitted with graphene-cooled handles. The fight is ferocious — Krishnaveni's whips cracking like monsoon thunder, Narakasura's trident sweeping like a scythe. Krishnaveni lands a cut across his shoulder. Narakasura bleeds.
 
 But the blood that drips from his wound is boiling. Where it touches the ground, the earth cracks. He slams the trident down and the entire dam begins to steam. The reservoir — the last major water source for three districts — evaporates in minutes. Krishnaveni watches two years of stored water vanish into the sky.
 
@@ -122,9 +122,9 @@ Chandra-Mukhi returns from her mission with devastating news: there is no weakne
 
 ═══ INTERVAL ═══
 
-Krishnaveni sits by a dry riverbed. Her hands are bandaged. Her whips lie beside her, the metal warped by heat. The Krishna river — her namesake, her identity, her power — is a trickle. Amaravati's stone channels are empty. Children she taught to swim now stand in dust.
+Krishnaveni sits by a dry riverbed. His hands are bandaged. His whips lie beside him, the metal warped by heat. The Krishna river — his namesake, his identity, his power — is a trickle. Amaravati's stone channels are empty. Children he taught to swim now stand in dust.
 
-Behind her, Rishi Amareshwara, the blind river-sage, sits motionless. He has not spoken in three days. The parakeets that once carried messages huddle in the dead trees, feathers dull.
+Behind him, Rishi Amareshwara, the blind river-sage, sits motionless. He has not spoken in three days. The parakeets that once carried messages huddle in the dead trees, feathers dull.
 
 Krishnaveni whispers: "He is right. We did steal their water. And now he will steal ours. And the river will not flow for anyone."
 
@@ -142,11 +142,11 @@ Amareshwara places his hand on the cracked earth. "He controls the rivers. But w
 
 THE EARTH REMEMBERS
 
-Krishnaveni descends. Using ancient maps kept by Amareshwara — maps older than the kingdom itself — she finds the entrance to the underground river network of the Deccan Plateau. These are not wells or springs. These are rivers beneath rivers — a vast hidden water system that feeds every surface river in the South. Narakasura can boil what flows above ground. But he cannot reach what flows below.
+Krishnaveni descends. Using ancient maps kept by Amareshwara — maps older than the kingdom itself — he finds the entrance to the underground river network of the Deccan Plateau. These are not wells or springs. These are rivers beneath rivers — a vast hidden water system that feeds every surface river in the South. Narakasura can boil what flows above ground. But he cannot reach what flows below.
 
-The underground cavern is vast, dark, and ancient. Stalactites drip water that has not seen sunlight in ten thousand years. Krishnaveni wades into an underground pool so pure it glows faintly blue. When the water touches her burned hands, the blisters heal. Her skin cools. She feels something she hasn't felt since the drought began — the river's presence.
+The underground cavern is vast, dark, and ancient. Stalactites drip water that has not seen sunlight in ten thousand years. Krishnaveni wades into an underground pool so pure it glows faintly blue. When the water touches his burned hands, the blisters heal. His skin cools. He feels something he hasn't felt since the drought began — the river's presence.
 
-Her tattoo changes. The blackbuck on her shoulder begins to move — its hooves, which had been frozen mid-leap, now touch water in the ink. The half-body mark begins to spread. She understands: the river didn't abandon her. It went underground. It was waiting.
+His tattoo changes. The blackbuck on his shoulder begins to move — its hooves, which had been frozen mid-leap, now touch water in the ink. The half-body mark begins to spread. He understands: the river didn't abandon him. It went underground. It was waiting.
 
 THE IMPOSSIBLE MOMENT
 
@@ -158,7 +158,7 @@ Narakasura gives them until dawn.
 
 THE RIVER BENEATH
 
-That night, Krishnaveni does not prepare for battle. She digs. Using the underground maps, she and a team of volunteers tunnel from the underground cavern to points beneath every village in Narakasura's territory. Not to attack. To give water. Channel by channel, spring by spring, she opens the underground river to the surface in the places that were parched — the villages that Narakasura claimed to be saving.
+That night, Krishnaveni does not prepare for battle. He digs. Using the underground maps, he and a team of volunteers tunnel from the underground cavern to points beneath every village in Narakasura's territory. Not to attack. To give water. Channel by channel, spring by spring, he opens the underground river to the surface in the places that were parched — the villages that Narakasura claimed to be saving.
 
 Dawn arrives. Narakasura prepares his final assault. But his scouts ride in with impossible news: "The villages… the water is returning. From the ground."
 
@@ -176,9 +176,9 @@ THE FINAL BATTLE
 
 He slams his trident into the earth and channels everything. Not just surface heat. He reaches deep — pulling geothermal energy from the earth's core itself. The ground around him glows red. Rocks crack and melt. The air becomes unbreathable. He will not boil the river. He will boil the EARTH.
 
-Krishnaveni emerges from the underground river. She is different. Her tattoo now covers her entire body — the blackbuck in full leap, hooves touching water at every joint, antlers reaching her neck. Her urumi whips are wet with sacred underground water that does not evaporate, even in Narakasura's heat. When she cracks them, they hiss with a sound like a river breaking through a dam.
+Krishnaveni emerges from the underground river. He is different. His tattoo now covers his entire body — the blackbuck in full leap, hooves touching water at every joint, antlers reaching his neck. His urumi whips are wet with sacred underground water that does not evaporate, even in Narakasura's heat. When he cracks them, they hiss with a sound like a river breaking through a dam.
 
-The fight is not elegant. It is brutal. Trident against whips. Heat against water. The earth cracks between them. Krishnaveni wraps both urumi around the trident and pulls. Narakasura surges heat. The metal glows red. But the underground water on the blades turns to sacred steam — and instead of burning Krishnaveni, it cools her. The water protects its own.
+The fight is not elegant. It is brutal. Trident against whips. Heat against water. The earth cracks between them. Krishnaveni wraps both urumi around the trident and pulls. Narakasura surges heat. The metal glows red. But the underground water on the blades turns to sacred steam — and instead of burning Krishnaveni, it cools him. The water protects its own.
 
 The trident breaks.
 
@@ -186,24 +186,24 @@ Narakasura falls to his knees. His inverted tattoo pulses — the reversed black
 
 Krishnaveni stands over him. The audience expects the killing blow.
 
-Instead, she kneels. She opens her water skin — filled from the underground spring — and holds it to his lips. "The river doesn't choose who drinks."
+Instead, Krishnaveni kneels. He opens his own water skin — filled from the underground spring — and holds it to Narakasura's lips. "The river doesn't choose who drinks."
 
-He drinks. Tears cut through the ash on his face. Somewhere beneath the Blood Emperor, the water engineer who loved his daughter still breathes.
+Narakasura drinks. Tears cut through the ash on his face. Somewhere beneath the Blood Emperor, the water engineer who loved his daughter still breathes.
 
 THE RIVER RETURNS
 
 Rain. The underground springs join the surface rivers. The Krishna flows wider than it ever has, nourishing both Amaravati AND the upstream villages. The parakeets return — green wings flashing like emerald lightning across the delta. The blackbucks return to drink at new springs that will never dry.
 
-Krishnaveni stands in the river. Her full-body tattoo glows faintly in the water. The blackbuck leaps across her entire form — hooves touching water everywhere, antlers crowned with river-light.
+Krishnaveni stands in the river. His full-body tattoo glows faintly in the water. The blackbuck leaps across his entire form — hooves touching water everywhere, antlers crowned with river-light.
 
 Narakasura is not forgiven. He is not freed. But he is given water.
 
 The river remembers what the sword forgets.`
     },
     inspiration: {
-      heroGod: { name: "Satyabhama", domain: "Warrior Queen, wife of Krishna", parallel: "Like Satyabhama who fought alongside Krishna to slay the original Narakasura, Krishnaveni wields twin weapons with divine grace and refuses to stand behind any man in battle." },
-      heroMahabharata: { name: "Draupadi", parallel: "Both are fierce women wronged by those who abuse power. Draupadi demanded justice through fire; Krishnaveni demands it through flood. Neither weeps — both act." },
-      villainDemon: { name: "Narakasura", domain: "The earth-demon who enslaved 16,000 and terrorized the three worlds", parallel: "The original Narakasura hoarded what belonged to all — kingdoms, people, treasure. This reborn version hoards the most essential thing: water. Both were slain by a woman's hand." },
+      heroGod: { name: "Satyabhama", domain: "Warrior Queen, wife of Krishna", parallel: "Like Satyabhama who fought alongside Krishna to slay the original Narakasura, Krishnaveni wields twin weapons with divine grace and refuses to stand behind anyone in battle." },
+      heroMahabharata: { name: "Draupadi", parallel: "Both are fierce souls wronged by those who abuse power. Draupadi demanded justice through fire; Krishnaveni demands it through flood. Neither weeps — both act." },
+      villainDemon: { name: "Narakasura", domain: "The earth-demon who enslaved 16,000 and terrorized the three worlds", parallel: "The original Narakasura hoarded what belonged to all — kingdoms, people, treasure. This reborn version hoards the most essential thing: water. The first was slain by a woman's hand; this one is undone by the river's son." },
       villainMahabharata: { name: "Duryodhana", parallel: "Both began with a legitimate grievance — the unequal distribution of resources. Both allowed righteous anger to curdle into tyranny. Duryodhana wanted the throne he believed was his; Narakasura wants the water he believes was stolen." }
     },
     modernArsenal: {
@@ -421,12 +421,12 @@ The spot reveals the beast.`
     hero: {
       name: "Kurinjiselvi",
       title: "The Mountain Bloom",
-      epithet: "She Who Flowers Once in Twelve Years",
-      gender: "female",
+      epithet: "He Who Flowers Once in Twelve Years",
+      gender: "male",
       age: 36,
-      weapon: "Crescent-bladed staff called Kurinji — blooms with blue fire when she channels the mountain's anger",
-      tattoo: "Nilgiri Tahr climbing her spine, hooves at her tailbone, horns reaching her neck — half-body mark",
-      description: "Patient as the mountains, stubborn as stone, and erupting like a volcano when pushed beyond her silence. Kurinjiselvi was raised in isolation among the Nilgiri hill tribes, learning to fight from the tahrs themselves — charging, leaping, and holding ground on cliff-edges where one slip means death. She speaks in Thirukkural couplets when she speaks at all.",
+      weapon: "Crescent-bladed staff called Kurinji — blooms with blue fire when he channels the mountain's anger",
+      tattoo: "Nilgiri Tahr climbing his spine, hooves at his tailbone, horns reaching his neck — half-body mark",
+      description: "Patient as the mountains, stubborn as stone, and erupting like a volcano when pushed beyond his silence. Kurinjiselvi was raised in isolation among the Nilgiri hill tribes, learning to fight from the tahrs themselves — charging, leaping, and holding ground on cliff-edges where one slip means death. He speaks in Thirukkural couplets when he speaks at all.",
       battleCry: "The mountain does not come to you. But I do."
     },
     villain: {
@@ -458,13 +458,13 @@ The spot reveals the beast.`
 
 OPENING — THE MOUNTAIN THAT WAITS
 
-Nilgiri Mountains. Altitude: 2,400 meters. A woman climbs a vertical cliff face without ropes. Her crescent-bladed staff is strapped to her back — its curved blade catching sunlight like a sickle moon. Her fingers find holds in rock that offers none. Below her, the Nilgiri Tahrs — ancient mountain goats with curved horns and wise eyes — watch from a ledge. They do not flinch. They know her.
+Nilgiri Mountains. Altitude: 2,400 meters. A man climbs a vertical cliff face without ropes. His crescent-bladed staff is strapped to his back — its curved blade catching sunlight like a sickle moon. His fingers find holds in rock that offers none. Below him, the Nilgiri Tahrs — ancient mountain goats with curved horns and wise eyes — watch from a ledge. They do not flinch. They know him.
 
-Kurinjiselvi reaches the summit and stands in a field of grey brush. The Kurinji flowers that give her name bloom once every twelve years, turning entire mountainsides into oceans of purple-blue. In the blooming year, her power is absolute. In the years between, she is human. Mortal. Breakable.
+Kurinjiselvi reaches the summit and stands in a field of grey brush. The Kurinji flowers that give his name bloom once every twelve years, turning entire mountainsides into oceans of purple-blue. In the blooming year, his power is absolute. In the years between, he is human. Mortal. Breakable.
 
 This is year eleven. One more year of waiting.
 
-She speaks in Thirukkural couplets — the 2,000-year-old Tamil wisdom poetry that is her only language of choice. "Even the sharp sword bends before the sharper thought." She says this to the tahrs. They seem to understand.
+He speaks in Thirukkural couplets — the 2,000-year-old Tamil wisdom poetry that is his only language of choice. "Even the sharp sword bends before the sharper thought." He says this to the tahrs. They seem to understand.
 
 In the valley below, in the temple-city of Madurai, children learn the old songs. Kadalamma's fishing boats patrol the coast. The Sangam Guard — three warriors who fight as one: poet, spear-wielder, and strategist — trains in the shadow of the Meenakshi temple. Peace. Fragile, beautiful peace.
 
@@ -502,63 +502,63 @@ The Shore Temple at Mahabalipuram. Where the ancient Pallava kings carved chario
 
 Ravana-Vadham sits on the temple steps, playing. His followers — ten thousand strong — sway like a single organism. The bay sparkles behind him. It is beautiful. It is terrifying.
 
-Kurinjiselvi walks toward him through the crowd. They part for her — she carries the crescent staff, and her tattoo (the Nilgiri Tahr climbing her spine) pulses with each heartbeat. The tahrs did not follow her down the mountain, but their spirit rides her spine.
+Kurinjiselvi walks toward him through the crowd. They part for him — he carries the crescent staff, and his tattoo (the Nilgiri Tahr climbing his spine) pulses with each heartbeat. The tahrs did not follow him down the mountain, but their spirit rides his spine.
 
-"Stop," she says. One word. No couplet.
+"Stop," he says. One word. No couplet.
 
 He plays a chord and speaks in ten voices at once: "The mountain comes to me? I thought the mountain does not come to anyone."
 
-She plants her staff in the sand. The crescent blade catches light. "The mountain doesn't come to you. But I do."
+He plants his staff in the sand. The crescent blade catches light. "The mountain doesn't come to you. But I do."
 
-She charges. Staff against veena. The crescent blade swings for his neck — and he blocks it with the veena's neck, the ten strings vibrating on impact. The vibration travels up her staff, through her arms, into her chest. Every bone resonates. She cannot breathe.
+Kurinjiselvi charges. Staff against veena. The crescent blade swings for Ravana-Vadham's neck — and he blocks it with the veena's neck, the ten strings vibrating on impact. The vibration travels up Kurinjiselvi's staff, through his arms, into his chest. Every bone resonates. He cannot breathe.
 
-He plays three notes. The sand beneath her feet liquefies. She sinks to her ankles.
+He plays three notes. The sand beneath Kurinjiselvi's feet liquefies. Kurinjiselvi sinks to the ankles.
 
 The Sangam Guard attacks from three directions — poet with verse-inscribed shield, spear-wielder with vibration-dampening pike, strategist with a formation of emerald doves carrying signal-disruption charges. Kadalamma's boats launch nets weighted with temple iron.
 
 Ravana-Vadham plays five strings at once. The sound becomes a wall. The nets disintegrate. The doves scatter. The Sangam Guard's poet is thrown thirty meters and hits a stone chariot. The spear-wielder's eardrums burst.
 
-Kurinjiselvi leaps from the liquefied sand and brings her crescent blade down in a killing arc. Ravana-Vadham catches it on a single veena string — and the string holds. Her meteorite-iron blade against a bronze string. The string wins.
+Kurinjiselvi leaps from the liquefied sand and brings his crescent blade down in a killing arc. Ravana-Vadham catches it on a single veena string — and the string holds. His meteorite-iron blade against a bronze string. The string wins.
 
-He plays the tenth note — the killing note. The sound hits her spine directly. The Nilgiri Tahr tattoo CRACKS. The ink splits like dry earth. She feels her spine vibrate at a frequency that human bones were never meant to sustain. She falls.
+He plays the tenth note — the killing note. The sound hits Kurinjiselvi's spine directly. The Nilgiri Tahr tattoo CRACKS. The ink splits like dry earth. He feels his spine vibrate at a frequency that human bones were never meant to sustain. He falls.
 
-Her staff shatters.
+His staff shatters.
 
-Ravana-Vadham stands over her, veena singing softly. "You are the mountain. But sound can shatter mountains." He turns to his ten thousand and plays a victory raga. They roar.
+Ravana-Vadham stands over him, veena singing softly. "You are the mountain. But sound can shatter mountains." He turns to his ten thousand and plays a victory raga. They roar.
 
 ═══ INTERVAL ═══
 
-A cave in the Nilgiri mountains. The last twelve Nilgiri Tahrs stand in a semicircle around a wounded woman. Her crescent staff lies in two pieces beside her. The tattoo on her spine is cracked — the tahr's image split from tail to horns. Dried blood crusts the broken ink.
+A cave in the Nilgiri mountains. The last twelve Nilgiri Tahrs stand in a semicircle around a wounded man. His crescent staff lies in two pieces beside him. The tattoo on his spine is cracked — the tahr's image split from tail to horns. Dried blood crusts the broken ink.
 
-The Sangam Guard carried her here. They are injured. The poet has not spoken since the battle. The spear-wielder is deaf in one ear.
+The Sangam Guard carried him here. They are injured. The poet has not spoken since the battle. The spear-wielder is deaf in one ear.
 
 In the deepest part of the cave, a stone tablet stands. The Thirukkural inscribed in ancient Tamil. 1,330 couplets of wisdom. It has not spoken in fifty years. It waits.
 
 Kurinjiselvi lies in the dark, listening to the tahrs breathe. Outside, Ravana-Vadham's music echoes from the lowlands — a constant, beautiful, terrible broadcast that covers Tamil Nadu like a blanket. Every radio, every speaker, every phone carries his ten voices. Eighty percent of the population now sways to his rhythm.
 
-She has no weapon. No army. No power. The blooming year is still months away.
+He has no weapon. No army. No power. The blooming year is still months away.
 
 ═══ SECOND HALF ═══
 
 THE SPEAKING STONE
 
-Seven days of silence. Kurinjiselvi sits before the Tablet. She does not speak. She does not eat. The tahrs bring her water by pressing their wet noses to her lips.
+Seven days of silence. Kurinjiselvi sits before the Tablet. He does not speak. He does not eat. The tahrs bring his water by pressing their wet noses to his lips.
 
-On the eighth day, she places her palm on the stone. It is warm. And it speaks — not in sound, but in vibration. The couplet resonates through the rock, through her bones, through the cracked tattoo on her spine:
+On the eighth day, he places his palm on the stone. It is warm. And it speaks — not in sound, but in vibration. The couplet resonates through the rock, through his bones, through the cracked tattoo on his spine:
 
 "The weapon conquers one battle. The word conquers all time."
 
-She understands. She has been trying to fight sound with force. Staff against veena. Steel against music. This is like fighting a river by punching it. Ravana-Vadham's power is not his veena. It is his argument. He is right that the South was colonized culturally. He is right that Ravana was a scholar. His truth is real. His method is the lie.
+Kurinjiselvi understands. He has been trying to fight sound with force. Staff against veena. Steel against music. This is like fighting a river by punching it. Ravana-Vadham's power is not his veena. It is his argument. Ravana-Vadham is right that the South was colonized culturally. He is right that Ravana was a scholar. His truth is real. His method is the lie.
 
 You cannot defeat a truth. You can only offer a deeper one.
 
 COMPOSING THE ANSWER
 
-Kurinjiselvi begins to sing. Not a war song. Not a weapon song. A truth song. She takes every Thirukkural couplet she knows — and she knows them all — and weaves them into a melody that carries no command. No compulsion. No force. It simply exists, like water exists, like mountains exist, like breath exists.
+Kurinjiselvi begins to sing. Not a war song. Not a weapon song. A truth song. He takes every Thirukkural couplet he knows — and he knows them all — and weaves them into a melody that carries no command. No compulsion. No force. It simply exists, like water exists, like mountains exist, like breath exists.
 
-The tahrs gather around her. Their ears prick forward. Something in the song resonates with the mountain itself — the rocks hum, the springs vibrate, the air trembles.
+The tahrs gather around him. Their ears prick forward. Something in the song resonates with the mountain itself — the rocks hum, the springs vibrate, the air trembles.
 
-The pieces of her shattered staff begin to glow. Not with fire. With a blue light — the exact color of the Kurinji flower. She realizes: the blooming cycle is not just botanical. The Kurinji flowers emit a specific harmonic when they bloom — a frequency that resonates with truth. It is why her power peaks during the bloom: the flowers sing the same song she is singing now.
+The pieces of his shattered staff begin to glow. Not with fire. With a blue light — the exact color of the Kurinji flower. He realizes: the blooming cycle is not just botanical. The Kurinji flowers emit a specific harmonic when they bloom — a frequency that resonates with truth. It is why his power peaks during the bloom: the flowers sing the same song he is singing now.
 
 THE IMPOSSIBLE MOMENT
 
@@ -568,9 +568,9 @@ His next move: a simultaneous broadcast from all temple amplifiers at once. Ever
 
 Kadalamma sends word from the coast: "He has given us one day. After tomorrow, there will be no tomorrow."
 
-Kurinjiselvi is alone. Her staff is broken. Her army is scattered. Her tattoo is cracked. She has a song that works in a cave with twelve goats. Ravana-Vadham has an army, a network of temple-amplifiers, and the power of a god's veena.
+Kurinjiselvi is alone. His staff is broken. His army is scattered. His tattoo is cracked. He has a song that works in a cave with twelve goats. Ravana-Vadham has an army, a network of temple-amplifiers, and the power of a god's veena.
 
-"The mountain does not come to you," she whispers to herself.
+"The mountain does not come to you," he whispers to himself.
 
 "But it does," says the Tablet.
 
@@ -578,9 +578,9 @@ THE MOUNTAIN'S SECRET
 
 Kurinjiselvi realizes what the Tablet means. The Nilgiri mountains are not just rock. They are the oldest mountain range in South India — three billion years of compressed earth. Every vibration that has ever passed through Tamil Nadu is recorded in these stones. Every song, every prayer, every battle cry, every mother's lullaby. The mountain remembers everything.
 
-If she can resonate with the mountain's memory — if her truth song can harmonize with three billion years of accumulated vibration — no ten-stringed veena can compete.
+If he can resonate with the mountain's memory — if his truth song can harmonize with three billion years of accumulated vibration — no ten-stringed veena can compete.
 
-She takes the two broken halves of her staff and presses them together. The blue light from the Kurinji harmonic flows between the halves like sap. The meteorite iron remembers its origin — a rock that fell from space and became part of the mountain. The staff reforms. Not as it was. As it should be. One blade. One staff. One song.
+He takes the two broken halves of his staff and presses them together. The blue light from the Kurinji harmonic flows between the halves like sap. The meteorite iron remembers its origin — a rock that fell from space and became part of the mountain. The staff reforms. Not as it was. As it should be. One blade. One staff. One song.
 
 THE FINAL BATTLE — THE MOUNTAIN SINGS
 
@@ -588,9 +588,9 @@ Ravana-Vadham sits atop the Meenakshi temple in Madurai, veena across his lap, s
 
 He plays the first chord.
 
-Kurinjiselvi does not go to Madurai. She goes to the mountain.
+Kurinjiselvi does not go to Madurai. He goes to the mountain.
 
-Standing on the highest peak of the Nilgiris, surrounded by the twelve tahrs and a field of Kurinji flowers that have begun to bloom — one year early, coaxed by the harmonic of her song — she plants her reforged staff in the rock. The crescent blade sinks into stone as if it were water. Blue fire runs down the staff, into the rock, into the mountain.
+Standing on the highest peak of the Nilgiris, surrounded by the twelve tahrs and a field of Kurinji flowers that have begun to bloom — one year early, coaxed by the harmonic of his song — he plants his reforged staff in the rock. The crescent blade sinks into stone as if it were water. Blue fire runs down the staff, into the rock, into the mountain.
 
 And the mountain sings.
 
@@ -610,19 +610,19 @@ THE BLOOMING
 
 The Kurinji flowers bloom across the Nilgiris. An ocean of purple-blue washing over the mountains, visible from space. The harmonic they emit is the same note as Kurinjiselvi's truth song — the frequency of a mountain that remembers everything and forgives everything.
 
-Her tattoo heals. The cracked tahr on her spine reforms — and grows. The Nilgiri Tahr now leaps across her entire body, hooves touching mountain stone, horns crowned with Kurinji flowers. Full-body mark. The audience sees it happen in real time — the tahr climbing from her back, spreading across her ribs, her arms, her legs, as if the mountain itself is embracing her.
+His tattoo heals. The cracked tahr on his spine reforms — and grows. The Nilgiri Tahr now leaps across his entire body, hooves touching mountain stone, horns crowned with Kurinji flowers. Full-body mark. The audience sees it happen in real time — the tahr climbing from his back, spreading across his ribs, his arms, his legs, as if the mountain itself is embracing him.
 
-She stands on the peak, staff planted in stone, blue fire running through the mountain's veins, surrounded by twelve tahrs and an ocean of purple flowers, and speaks the only couplet that matters:
+He stands on the peak, staff planted in stone, blue fire running through the mountain's veins, surrounded by twelve tahrs and an ocean of purple flowers, and speaks the only couplet that matters:
 
 "The mountain does not come to you. But I do."
 
-The emerald doves carry her song to every corner of Tamil Nadu. Not as command. As invitation.
+The emerald doves carry his song to every corner of Tamil Nadu. Not as command. As invitation.
 
 The word conquers all time.`
     },
     inspiration: {
-      heroGod: { name: "Meenakshi (Parvati)", domain: "Warrior goddess of Madurai, mountain-born, fierce protector of the South", parallel: "Meenakshi was born with three breasts, and the prophecy said the third would vanish when she met her equal. Kurinjiselvi was born when the Kurinji bloomed, and her power vanishes between cycles — both are goddesses defined by what they must wait for. Both fight with a patience that is itself a weapon." },
-      heroMahabharata: { name: "Bhishma", parallel: "Both are defined by an impossible vow. Bhishma's vow of celibacy made him the greatest warrior who could never be king. Kurinjiselvi's twelve-year cycle makes her the greatest fighter who can only fight once a decade. Both endure — and endurance, in this world, is the rarest form of courage." },
+      heroGod: { name: "Meenakshi (Parvati)", domain: "Warrior goddess of Madurai, mountain-born, fierce protector of the South", parallel: "Meenakshi was born with three breasts, and the prophecy said the third would vanish when she met her equal. Kurinjiselvi was born when the Kurinji bloomed, and his power vanishes between cycles — both are divinely marked, defined by what they must wait for. Both fight with a patience that is itself a weapon." },
+      heroMahabharata: { name: "Bhishma", parallel: "Both are defined by an impossible vow. Bhishma's vow of celibacy made him the greatest warrior who could never be king. Kurinjiselvi's twelve-year cycle makes him the greatest fighter who can only fight once a decade. Both endure — and endurance, in this world, is the rarest form of courage." },
       villainDemon: { name: "Ravana", domain: "The ten-headed Rakshasa king, supreme scholar, musician, and ruler of Lanka", parallel: "Ravana-Vadham is not a reincarnation but an advocate — a scholar who studied Ravana so deeply that he became him. Like the original, he is brilliant, cultured, and utterly convinced of his own righteousness. Like the original, his greatest weapon is his intellect, not his strength." },
       villainMahabharata: { name: "Dronacharya", parallel: "Both are teachers whose knowledge became a weapon. Drona used his mastery of warfare to demand loyalty and punish those who defied him. Ravana-Vadham uses his mastery of sound and scholarship to silence dissent. Both prove that wisdom without compassion is the most dangerous force in the world." }
     },
@@ -894,13 +894,13 @@ The sea retreated for Parashurama once. Today, it retreated again — the waters
     },
     hero: {
       name: "Tungabhadra",
-      title: "The River Queen",
-      epithet: "She Who Rebuilt the Throne of Victory",
-      gender: "female",
+      title: "The River King",
+      epithet: "He Who Rebuilt the Throne of Victory",
+      gender: "male",
       age: 32,
       weapon: "War mace called Gajadanda (Elephant Staff) — heavy enough to crack fortress walls, wielded one-handed",
-      tattoo: "Indian Elephant in ceremonial armor across her right arm and chest — half-body mark, the armor patterns shift like living metal",
-      description: "Born in the shadow of Hampi's ruined empire, Tungabhadra carries the weight of a kingdom that fell five centuries ago and the determination to raise it again. Her mace was forged from iron found in the elephant stables of Vijayanagara, still warm after five hundred years. She rules through trust rather than fear — and her people would die for her because she would die for them first.",
+      tattoo: "Indian Elephant in ceremonial armor across his right arm and chest — half-body mark, the armor patterns shift like living metal",
+      description: "Born in the shadow of Hampi's ruined empire, Tungabhadra carries the weight of a kingdom that fell five centuries ago and the determination to raise it again. His mace was forged from iron found in the elephant stables of Vijayanagara, still warm after five hundred years. He rules through trust rather than fear — and his people would die for him because he would die for them first.",
       battleCry: "Hampi rises! The elephants remember!"
     },
     villain: {
@@ -929,10 +929,10 @@ The sea retreated for Parashurama once. Today, it retreated again — the waters
     storyImages: {
       basePath: "../../../../../media/states/south/karnataka/stories/vijayanagara-reborn/images/",
       hero: [
-        { file: "hero-tungabhadra-portrait.png",        label: "Tungabhadra — The River Queen",        caption: "Tungabhadra in cybernetic Vijayanagara battle armor, wielding Gajadanda Mk.II. Hampi skyline rises behind her — the empire she was born to rebuild." },
-        { file: "cast-tungabhadra-lineup.png",          label: "Tungabhadra — Character Card",          caption: "Tungabhadra (Heroine). She rules through trust rather than fear — and her people would die for her because she would die for them first." },
-        { file: "story-tungabhadra-leads-army.png",     label: "Leading the Elephant March",           caption: "Tungabhadra in her traditional warrior form, leading Karnataka's elephant forces into battle against Ravana-Putra's stone army at the ruins of Hampi." },
-        { file: "story-tungabhadra-elephant-bond.png",  label: "The Elephant Bond",                    caption: "Tungabhadra in silent communion with Gajasena — the ancient bond that gives her the seismic sense to feel every soldier's footfall across the battlefield." }
+        { file: "hero-tungabhadra-portrait.png",        label: "Tungabhadra — The River King",        caption: "Tungabhadra in cybernetic Vijayanagara battle armor, wielding Gajadanda Mk.II. Hampi skyline rises behind him — the empire he was born to rebuild." },
+        { file: "cast-tungabhadra-lineup.png",          label: "Tungabhadra — Character Card",          caption: "Tungabhadra (Hero). He rules through trust rather than fear — and his people would die for him because he would die for them first." },
+        { file: "story-tungabhadra-leads-army.png",     label: "Leading the Elephant March",           caption: "Tungabhadra in his traditional warrior form, leading Karnataka's elephant forces into battle against Ravana-Putra's stone army at the ruins of Hampi." },
+        { file: "story-tungabhadra-elephant-bond.png",  label: "The Elephant Bond",                    caption: "Tungabhadra in silent communion with Gajasena — the ancient bond that gives him the seismic sense to feel every soldier's footfall across the battlefield." }
       ],
       villain: [
         { file: "villain-ravana-putra-portrait.png",    label: "Ravana-Putra — The Heir of Ruins",     caption: "Ravana-Putra: the historian who moved into the ruins of Hampi and never left. Twenty years among the angry stones gave him the ability to command them." },
@@ -951,10 +951,10 @@ The sea retreated for Parashurama once. Today, it retreated again — the waters
         { file: "guru-vidyaranya-portrait.png",         label: "Sage Vidyaranya — The Guru",           caption: "Vidyaranya appears only in moving water — still water shows nothing. His wisdom: 'The ruins are not the empire that fell. The people who survived — they are the empire that endured.'" }
       ],
       story: [
-        { file: "story-bridge-confrontation.png",       label: "The Bridge — Hero vs Villain",         caption: "Tungabhadra faces Bhoomi-Takshaka on the Tungabhadra bridge — the modern battleground where the same river that gave the hero her name now chooses which side it flows toward." },
+        { file: "story-bridge-confrontation.png",       label: "The Bridge — Hero vs Villain",         caption: "Tungabhadra faces Bhoomi-Takshaka on the Tungabhadra bridge — the modern battleground where the same river that gave the hero his name now chooses which side it flows toward." },
         { file: "story-city-destruction.png",           label: "The City Fractures",                   caption: "Bhoomi-Takshaka opens the earth beneath New Hampi. This is what Ravana-Putra dreamed and she makes real — not a museum empire of perfect stone, but a burial." },
         { file: "story-divine-echo-finale.png",         label: "The Divine Echo — Final Act",          caption: "The ancient temple beneath the Western Ghats — Indrani on Airavata watching from stone, Takshaka carved in the wall — and two warriors who share one animal standing between them." },
-        { file: "story-hero-card.png",                  label: "The Protector",                        caption: "Tungabhadra: The Protector of Karnataka. The woman who built a kingdom not from stone but from ten thousand shared meals." },
+        { file: "story-hero-card.png",                  label: "The Protector",                        caption: "Tungabhadra: The Protector of Karnataka. The man who built a kingdom not from stone but from ten thousand shared meals." },
         { file: "story-dark-mirror-card.png",           label: "The Dark Mirror",                      caption: "Bhoomi-Takshaka: The Guardian of Depths. The same bond. The same earth. One protects it. One breaks it open." },
         { file: "story-weapon-serpent.png",             label: "Takshaka's Weapon",                    caption: "The weapon of the serpent lineage — Visha-Danda, the serpent-tipped mace that strikes from underground and leaves cracks that cannot heal." }
       ],
@@ -969,7 +969,7 @@ The sea retreated for Parashurama once. Today, it retreated again — the waters
         { file: "cast-grandmother.png",                 label: "Grandmother",                          caption: "The grandmother who first told the five-year-old Tungabhadra the story of Vijayanagara. The keeper of oral history — the empire that survived in memory." },
         { file: "cast-chief-engineer.png",              label: "Chief Engineer of New Hampi",          caption: "The Chief Engineer building Tungabhadra's modern Hampi — the one who knows which ruins can bear weight and which will collapse if Ravana-Putra commands them to." },
         { file: "cast-network-operator.png",            label: "Encrypted Mesh Network Operator",      caption: "The hacker who maintains the digital map of Tungabhadra's village-mesh network — the technological spine of a kingdom built on trust." },
-        { file: "cast-tungabhadra-action.png",          label: "Tungabhadra — Field Command",          caption: "Tungabhadra at field command — the general who built an army from strangers who sat beside her at a cooking fire." },
+        { file: "cast-tungabhadra-action.png",          label: "Tungabhadra — Field Command",          caption: "Tungabhadra at field command — the general who built an army from strangers who sat beside him at a cooking fire." },
         { file: "cast-ravana-putra-action.png",         label: "Ravana-Putra — Among the Ruins",      caption: "Ravana-Putra in his element — the ruins of Hampi. Twenty years among the angry stones. He is not commanding them anymore. He has become them." }
       ],
     },
@@ -977,11 +977,11 @@ The sea retreated for Parashurama once. Today, it retreated again — the waters
       title: "The Throne of Living Stone — A Film in Two Halves",
       narrative: `═══ FIRST HALF ═══
 
-OPENING — THE GIRL WHO ATE WITH STRANGERS
+OPENING — THE BOY WHO ATE WITH STRANGERS
 
-A village on the Tungabhadra riverbank. Dawn. A five-year-old girl sits in the ruins of Hampi, playing with a piece of carved stone from a fallen gopuram. The stone has a tiny elephant on it — just the trunk and one tusk, the rest broken away five centuries ago.
+A village on the Tungabhadra riverbank. Dawn. A five-year-old boy sits in the ruins of Hampi, playing with a piece of carved stone from a fallen gopuram. The stone has a tiny elephant on it — just the trunk and one tusk, the rest broken away five centuries ago.
 
-"What is this?" she asks her grandmother.
+"What is this?" he asks his grandmother.
 
 "That is all that remains of the greatest empire the South ever built. They called it the City of Victory. Vijayanagara."
 
@@ -989,17 +989,17 @@ A village on the Tungabhadra riverbank. Dawn. A five-year-old girl sits in the r
 
 "Men happened to it, child. Men with swords and jealousy and the belief that destroying beauty makes you beautiful."
 
-The girl looks at the stone elephant. She looks at the real elephants bathing in the river nearby — massive, patient, eternal. "I will build it again," she says.
+The boy looks at the stone elephant. He looks at the real elephants bathing in the river nearby — massive, patient, eternal. "I will build it again," he says.
 
-Her grandmother laughs. The girl does not.
+His grandmother laughs. The boy does not.
 
-Twenty-seven years later, Tungabhadra walks from Bidar to Mysuru, from Dharwad to Mangaluru. She carries nothing but her war mace — Gajadanda, forged from iron found in Vijayanagara's elephant stables, still warm after five hundred years — and a cooking pot.
+Twenty-seven years later, Tungabhadra walks from Bidar to Mysuru, from Dharwad to Mangaluru. He carries nothing but his war mace — Gajadanda, forged from iron found in Vijayanagara's elephant stables, still warm after five hundred years — and a cooking pot.
 
-In every village, she stops. She cooks rice. She sits on the ground. She eats with whoever sits beside her — farmer, teacher, untouchable, brahmin, Christian, Muslim. She does not ask names. She does not demand loyalty. She feeds people and listens.
+In every village, he stops. He cooks rice. He sits on the ground. He eats with whoever sits beside him — farmer, teacher, untouchable, brahmin, Christian, Muslim. He does not ask names. He does not demand loyalty. He feeds people and listens.
 
-By the time she reaches Hampi, ten thousand people walk behind her. Nobody ordered them to follow. Nobody threatened or bribed. They follow because she fed them first and asked nothing second. In a land of kings who demand taxes and warriors who demand blood, a woman who offers rice and asks for conversation is a revolution.
+By the time he reaches Hampi, ten thousand people walk behind him. Nobody ordered them to follow. Nobody threatened or bribed. They follow because he fed them first and asked nothing second. In a land of kings who demand taxes and warriors who demand blood, a man who offers rice and asks for conversation is a revolution.
 
-We see her kingdom being built: not with stone, but with trust. A mesh network of villages linked by shared meals and shared purpose. Indian Rollers — Shiva's birds — serve as her aerial scouts, their tumbling flight visible for miles. The elephants of Karnataka gather around her instinctively, as if they remember a queen they served five hundred years ago.
+We see his kingdom being built: not with stone, but with trust. A mesh network of villages linked by shared meals and shared purpose. Indian Rollers — Shiva's birds — serve as his aerial scouts, their tumbling flight visible for miles. The elephants of Karnataka gather around his instinctively, as if they remember a king they served five hundred years ago.
 
 THE MAN WHO LIVES IN RUINS
 
@@ -1025,35 +1025,35 @@ The Vittala Temple stone chariot — a masterwork the size of a building — rol
 
 Neelakantha, the Indian Roller scout, had warned them — his birds saw the stone moving — but no one believed stone could march.
 
-Tungabhadra meets the chariot with her mace. Gajadanda swings and hits granite. The stone cracks. But the crack heals — Ravana-Putra's power flows through the stone, repairing what he commands.
+Tungabhadra meets the chariot with his mace. Gajadanda swings and hits granite. The stone cracks. But the crack heals — Ravana-Putra's power flows through the stone, repairing what he commands.
 
-She fights stone elephants while her people flee across the river. Each elephant she shatters reforms in seconds. The mace vibrates in her hands — its iron remembers these elephants, remembers the stables where they were carved, remembers the love that went into every chisel strike. The mace does not want to destroy them.
+He fights stone elephants while his people flee across the river. Each elephant he shatters reforms in seconds. The mace vibrates in his hands — its iron remembers these elephants, remembers the stables where they were carved, remembers the love that went into every chisel strike. The mace does not want to destroy them.
 
 Hampi-Veera, the Stone Dancer, leaps between the boulders with mountain-goat agility, drawing the stone army's attention. Mysuru-Dhanush fires arrows coated in sandalwood oil — and when they hit stone, the calming fragrance makes the animated elephants hesitate, confused, as if they remember being art instead of army.
 
 But Ravana-Putra sends Shila-Rakshasa — the Stone Demon, animated from the ruins of the Lotus Mahal. This is not a stumbling stone elephant. This is a warrior made of carved marble, with four arms and a face that was once a goddess. It moves with horrifying grace — a statue that fights like a dancer.
 
-Tungabhadra faces it. Mace against marble. Her blows crack the stone and it reforms. She swings harder. It reforms faster. The Lotus Mahal warrior catches her mace in two of its four arms and pins her.
+Tungabhadra faces it. Mace against marble. His blows crack the stone and it reforms. He swings harder. It reforms faster. The Lotus Mahal warrior catches his mace in two of its four arms and pins him.
 
-Ravana-Putra steps from behind the stone chariot. He looks at her kingdom — the sleeping children, the rice pots, the elephants, the ten thousand who follow a woman with a cooking pot. His face is not cruel. It is sad.
+Ravana-Putra steps from behind the stone chariot. He looks at Tungabhadra's kingdom — the sleeping children, the rice pots, the elephants, the ten thousand who follow a man with a cooking pot. His face is not cruel. It is sad.
 
 "This is what you build in Vijayanagara's shadow? Rice and conversation? The greatest empire in history deserves better than a PICNIC."
 
 He gestures. The stone chariot rolls toward the river-camp. Everything in its path will be crushed.
 
-Tungabhadra tears free from the Lotus Mahal warrior by sacrificing her left shoulder plate. She races the chariot. She does not try to stop it — granite against flesh is no contest. Instead, she reaches the camp first and grabs the one thing she never drops: the cooking pot.
+Tungabhadra tears free from the Lotus Mahal warrior by sacrificing his left shoulder plate. He races the chariot. He does not try to stop it — granite against flesh is no contest. Instead, he reaches the camp first and grabs the one thing he never drops: the cooking pot.
 
-She stands in the chariot's path. One woman. One mace. One cooking pot.
+He stands in the chariot's path. One man. One mace. One cooking pot.
 
 The chariot rolls closer. Ten meters. Five.
 
-She places the cooking pot on the ground. She sits. She begins to cook rice.
+He places the cooking pot on the ground. He sits. He begins to cook rice.
 
-The chariot stops. Not because she is powerful. Because the stone RECOGNIZES what she is doing. In Vijayanagara, before every battle, the queens would cook a meal and share it with the soldiers. It was a ritual older than the empire. The stone remembers.
+The chariot stops. Not because he is powerful. Because the stone RECOGNIZES what he is doing. In Vijayanagara, before every battle, the queens would cook a meal and share it with the soldiers. It was a ritual older than the empire. The stone remembers.
 
 The chariot stops. The stone elephants lower their trunks. For one heartbeat, the ruins are not an army. They are what they always were — monuments to a civilization that valued sharing a meal.
 
-Then Ravana-Putra screams with rage, and the connection shatters. The stone comes to life again — angrier, faster, more violent. The chariot lurches forward. Tungabhadra rolls aside, grabs her mace, and the battle becomes a rout. She cannot win this. Not tonight.
+Then Ravana-Putra screams with rage, and the connection shatters. The stone comes to life again — angrier, faster, more violent. The chariot lurches forward. Tungabhadra rolls aside, grabs his mace, and the battle becomes a rout. He cannot win this. Not tonight.
 
 ═══ INTERVAL ═══
 
@@ -1061,27 +1061,27 @@ The river-camp is destroyed. Not the people — Tungabhadra evacuated them in ti
 
 Tungabhadra sits in the elephant stables of Hampi — the only structure Ravana-Putra has not animated, because real elephants still stand in the stalls beside the stone ones, and he cannot tell the living from the carved.
 
-Her left shoulder is dislocated. Her mace has a hairline crack. Her cooking pot is dented.
+His left shoulder is dislocated. His mace has a hairline crack. His cooking pot is dented.
 
-Sage Vidyaranya's spirit ripples across the Tungabhadra river's surface — visible only in the rapids, invisible in still water. She walks to the river's edge and reads his message in the turbulence:
+Sage Vidyaranya's spirit ripples across the Tungabhadra river's surface — visible only in the rapids, invisible in still water. He walks to the river's edge and reads his message in the turbulence:
 
 "Kingdoms are not built of stone. They are built of people. The ruins are not the empire that fell. The people who survived — THEY are the empire that endured."
 
-She looks at her people. Ten thousand. Homeless. Hungry. Still standing.
+He looks at his people. Ten thousand. Homeless. Hungry. Still standing.
 
 ═══ SECOND HALF ═══
 
 THE MUSIC IN THE STONE
 
-Tungabhadra does not rebuild. She thinks.
+Tungabhadra does not rebuild. He thinks.
 
 Vijayanagara was famous for its musical pillars — stone columns that produce different notes when struck. Every tourist who visits Hampi taps them, surprised by the clear tones. But nobody has played them as music in five hundred years.
 
-Tungabhadra visits the musical pillar hall. She taps one pillar. A perfect C note. Another. E. Another. G. The pillars were tuned. Intentionally. By artisans who understood that stone is not dead — it vibrates, it sings, it remembers.
+Tungabhadra visits the musical pillar hall. He taps one pillar. A perfect C note. Another. E. Another. G. The pillars were tuned. Intentionally. By artisans who understood that stone is not dead — it vibrates, it sings, it remembers.
 
-If Ravana-Putra commands stone through rage, perhaps she can reach stone through beauty.
+If Ravana-Putra commands stone through rage, perhaps he can reach stone through beauty.
 
-She gathers musicians from the villages. Not warriors. Musicians. Veena players, mridangam drummers, flautists who play in the temples. She teaches them the placement of the musical pillars and the notes each one produces.
+He gathers musicians from the villages. Not warriors. Musicians. Veena players, mridangam drummers, flautists who play in the temples. He teaches them the placement of the musical pillars and the notes each one produces.
 
 The rehearsals are strange. When the musicians play the pillars, the stone hums. The carved elephants in the stables seem to sway. The broken gopurams vibrate. The ruins WANT to be played. They were built to be an instrument, not an army.
 
@@ -1093,15 +1093,15 @@ He gives Tungabhadra an ultimatum: leave Hampi forever, or he will crush every l
 
 Tungabhadra's warriors argue: attack his fortress, destroy the staff. But the fortress IS the ruins. You cannot attack Hampi without destroying the heritage. And Tungabhadra will not destroy Vijayanagara to save it.
 
-She is trapped between the villain she cannot fight and the heritage she will not sacrifice. Her mace is cracked. Her army is outmatched. And the man who commands the stone is motivated by the same love of Vijayanagara that she carries — twisted into possession instead of stewardship, but love nonetheless.
+He is trapped between the villain he cannot fight and the heritage he will not sacrifice. His mace is cracked. His army is outmatched. And the man who commands the stone is motivated by the same love of Vijayanagara that Tungabhadra carries — twisted into possession instead of stewardship, but love nonetheless.
 
 THE ANSWER
 
-Tungabhadra does not attack. She hosts a festival.
+Tungabhadra does not attack. He hosts a festival.
 
-In the middle of the ruins — right at the heart of Ravana-Putra's territory — she declares a recreation of the original Vijayanagara Mahotsava: the grand festival that was held every year before the empire fell. Music, dance, food, shared meals. She invites everyone — her people and Ravana-Putra's archaeologist-zealots alike.
+In the middle of the ruins — right at the heart of Ravana-Putra's territory — he declares a recreation of the original Vijayanagara Mahotsava: the grand festival that was held every year before the empire fell. Music, dance, food, shared meals. He invites everyone — his people and Ravana-Putra's archaeologist-zealots alike.
 
-It is insane. It is suicidal. She is walking into the lion's mouth with a cooking pot and a festival invitation.
+It is insane. It is suicidal. He is walking into the lion's mouth with a cooking pot and a festival invitation.
 
 THE FINAL BATTLE — THE FESTIVAL OF LIVING STONE
 
@@ -1129,17 +1129,17 @@ Ravana-Putra screams. He pours everything into his staff. The temple fragments g
 
 He stands in the ruins, powerless. A historian in a field of rubble with no army. Around him, ten thousand people eat rice.
 
-Tungabhadra walks to him. She does not swing her mace. She places a plate of rice before him. Steaming. Simple. The same meal she has cooked in every village from Bidar to Mysuru.
+Tungabhadra walks to him, and does not swing the mace. He places a plate of rice before the historian. Steaming. Simple. The same meal he has cooked in every village from Bidar to Mysuru.
 
-"Sit," she says. "Eat. Vijayanagara was never the stone. It was this."
+"Sit," Tungabhadra says. "Eat. Vijayanagara was never the stone. It was this."
 
-He sits. He eats. He weeps — not for his defeat, but for the twenty years he spent talking to stone when he could have been talking to people.
+Ravana-Putra sits. He eats. He weeps — not for his defeat, but for the twenty years he spent talking to stone when he could have been talking to people.
 
 THE EMPIRE THAT ENDURES
 
 Hampi at sunset. The ruins glow gold — not with anger, but with the last light of day on carved stone. The elephants — real and stone — stand side by side. Children climb on both. You cannot tell which are warm and which are cool. It does not matter.
 
-Tungabhadra's tattoo completes itself. The Indian Elephant in ceremonial armor spreads across her entire body — the armor patterns moving like liquid metal, the trunk raised in a victory cry that is also a welcome. Full-body mark. Earned not in battle, but in a meal shared with an enemy.
+Tungabhadra's tattoo completes itself. The Indian Elephant in ceremonial armor spreads across his entire body — the armor patterns moving like liquid metal, the trunk raised in a victory cry that is also a welcome. Full-body mark. Earned not in battle, but in a meal shared with an enemy.
 
 Indian Rollers tumble through the golden sky. The stone chariot stands still — its wheels will not turn again, not because they cannot, but because they choose not to. The musical pillars hum faintly in the evening breeze, as if the empire is singing itself to sleep.
 
@@ -1148,7 +1148,7 @@ Hampi rises. The elephants remember. And Vijayanagara endures — not in stone, 
 What Hampi once was, we shall be again.`
     },
     inspiration: {
-      heroGod: { name: "Durga", domain: "The warrior goddess, protector of the cosmos, destroyer of the demon Mahishasura", parallel: "Durga was created when no single god could defeat the buffalo demon — she is the combined power of all the divine. Tungabhadra similarly draws strength not from herself alone but from the people she unites. Like Durga, she carries a weapon in every hand — but her greatest weapon is that ten thousand people chose to follow her, not because they had to, but because she fed them first." },
+      heroGod: { name: "Durga", domain: "The warrior goddess, protector of the cosmos, destroyer of the demon Mahishasura", parallel: "Durga was created when no single god could defeat the buffalo demon — she is the combined power of all the divine. Tungabhadra similarly draws strength not from himself alone but from the people he unites. Like Durga, he carries a weapon in every hand — but his greatest weapon is that ten thousand people chose to follow him, not because they had to, but because he fed them first." },
       heroMahabharata: { name: "Yudhishthira", parallel: "The Dharma King who won his empire not through the greatest martial skill but through moral authority. Both Yudhishthira and Tungabhadra build kingdoms on trust rather than fear. Both face enemies who are mirror images — Duryodhana wanted the same throne through force; Ravana-Putra wants the same ruins through stone. Both prove that legitimacy comes from the people, not from the palace." },
       villainDemon: { name: "Bali (Mahabali)", domain: "The Asura king who ruled so justly that the gods feared him, yet whose pride made him claim sovereignty over all three worlds", parallel: "Ravana-Putra, like Bali, believes he is the rightful ruler — and his claim has merit. Vijayanagara was destroyed by invaders, and its stones deserve to be honored. But like Bali, he confuses honoring the past with freezing it. His Vijayanagara would be perfect, unchanging, and dead — a museum empire where no child plays, no river flows, and no elephant breathes." },
       villainMahabharata: { name: "Jarasandha", parallel: "The king who could reassemble himself from broken pieces, who had to be torn apart in a specific way to be truly defeated. Ravana-Putra similarly animates broken ruins — he reassembles shattered stone into armies, and each time one is destroyed, he builds another from the rubble. Like Jarasandha, he can only be defeated by understanding the pattern of his assembly." }
@@ -1182,12 +1182,12 @@ What Hampi once was, we shall be again.`
     hero: {
       name: "Shivagati",
       title: "The Mountain Dancer",
-      epithet: "She Who Fights Falling",
-      gender: "female",
+      epithet: "He Who Fights Falling",
+      gender: "male",
       age: 27,
       weapon: "Climbing hooks called Vanara (Monkey Claws) — used for scaling cliffs and as vicious close-combat blades",
-      tattoo: "Giant Squirrel leaping across her shoulders and back, tail wrapping around her neck like a scarf — half-body mark",
-      description: "Shivagati fights vertically. While other warriors train on flat ground, she trains on cliff-faces, fortress walls, and the canopy bridges of the Western Ghats. Her Vanara hooks let her scale any surface, and she attacks from above — dropping onto enemies like the Malabar Giant Squirrel drops from branch to branch, unpredictable and impossibly fast.",
+      tattoo: "Giant Squirrel leaping across his shoulders and back, tail wrapping around his neck like a scarf — half-body mark",
+      description: "Shivagati fights vertically. While other warriors train on flat ground, he trains on cliff-faces, fortress walls, and the canopy bridges of the Western Ghats. His Vanara hooks let his scale any surface, and he attacks from above — dropping onto enemies like the Malabar Giant Squirrel drops from branch to branch, unpredictable and impossibly fast.",
       battleCry: "From above! Always from above!"
     },
     villain: {
@@ -1199,7 +1199,7 @@ What Hampi once was, we shall be again.`
       weapon: "A corrupted version of the Vanara hooks, dipped in blackened iron and barbed — they tear rather than grip, and they leave wounds that never fully heal",
       darkPower: "Has mapped every secret passage in every Maratha fort. He sells this knowledge to the highest bidder, and his prices include territories, armies, and lives.",
       description: "Shivagati's elder brother, once the pride of the Sahyadri clans. He was meant to be the hero of Maharashtra, but he saw the futility of defending crumbling forts against a world that had moved on. He became a mercenary — first for money, then for power, then for spite. He knows every technique Shivagati knows, because they were taught by the same hands.",
-      motivation: "Believes the Maratha warrior tradition is a romantic delusion. Forts are relics. Honor is a luxury. The only real power is the power to sell — information, loyalty, and the secrets of those who trust you. He wants to prove that everything his sister defends can be bought."
+      motivation: "Believes the Maratha warrior tradition is a romantic delusion. Forts are relics. Honor is a luxury. The only real power is the power to sell — information, loyalty, and the secrets of those who trust you. He wants to prove that everything his brother defends can be bought."
     },
     guru: {
       name: "Samarth Ramdas's Echo",
@@ -1214,16 +1214,16 @@ What Hampi once was, we shall be again.`
       { name: "Peshwa's Ghost", title: "The Tactical Shade", specialty: "A strategist so old no one knows his real name, claimed to be the ghost of the last Peshwa", loyalty: "neutral" }
     ],
     saga: {
-      title: "The War of Brother and Sister",
+      title: "The War of Two Brothers",
       narrative: `Maharashtra has three hundred and fifty forts. Some stand proud on mountain peaks, some crouch in river valleys, and some have been swallowed by jungle so thick that you could walk past them without knowing a wall stands ten feet away. Shivagati has set foot on every single one.
 
-She learned to climb before she learned to walk — her mother used to say she crawled up walls before she crawled on floors. The Giant Squirrel tattoo appeared on her back the day she scaled Raigad Fort at age fourteen, bare-handed, in the monsoon rain, to plant her clan's flag at the summit. The squirrel's tail wrapped around her neck that night, and she felt the mark warm against her skin like a living thing.
+He learned to climb before he learned to walk — his mother used to say he crawled up walls before he crawled on floors. The Giant Squirrel tattoo appeared on his back the day he scaled Raigad Fort at age fourteen, bare-handed, in the monsoon rain, to plant his clan's flag at the summit. The squirrel's tail wrapped around his neck that night, and he felt the mark warm against his skin like a living thing.
 
-Ranveer was twenty then, and already bitter. He had trained harder, climbed higher, fought longer — but the tattoo chose his younger sister. In Maharashtra, the squirrel chooses. You cannot earn it. You cannot demand it. And Ranveer could not accept it.
+Ranveer was twenty then, and already bitter. He had trained harder, climbed higher, fought longer — but the tattoo chose his younger brother. In Maharashtra, the squirrel chooses. You cannot earn it. You cannot demand it. And Ranveer could not accept it.
 
 He left on a morning so still that even the green pigeons stopped their cooing. He took his hooks, his knowledge of every secret passage in the Sahyadri forts, and his rage. Within a year, he had sold the location of three hidden armories to rival kingdoms. Within two years, two forts fell — not because their walls were breached, but because their secret entrances were revealed.
 
-Shivagati hunted him. She found him at Sindhudurg, the sea-fort that had never been taken. He was sitting on the highest wall, dangling his legs over the Arabian Sea, eating a mango.
+Shivagati hunted him, and found him at Sindhudurg, the sea-fort that had never been taken. Ranveer was sitting on the highest wall, dangling his legs over the Arabian Sea, eating a mango.
 
 "You're too late, little squirrel," he said. "I've already sold the maps."
 
@@ -1233,9 +1233,9 @@ He survived. He always survives.
 
 Now he operates from the shadows, selling fort-secrets to anyone who will pay. Shivagati has sealed thirty-seven secret passages and refortified nine compromised positions. But Maharashtra has three hundred and fifty forts, and Ranveer knows them all.
 
-The green pigeons have been seen carrying tiny scrolls in their beaks — messages from Samarth Ramdas's cave-echoes, warning Shivagati of the next betrayal. But the echoes speak in riddles, and by the time she decodes them, Ranveer has already moved on.
+The green pigeons have been seen carrying tiny scrolls in their beaks — messages from Samarth Ramdas's cave-echoes, warning Shivagati of the next betrayal. But the echoes speak in riddles, and by the time he decodes them, Ranveer has already moved on.
 
-She does not want to kill her brother. But the mountain demands it. And in the Sahyadris, the mountain always gets what it wants.`
+Shivagati does not want to kill his brother. But the mountain demands it. And in the Sahyadris, the mountain always gets what it wants.`
     }
   },
 
@@ -1398,12 +1398,12 @@ The gaur on his arm has grown — the horns now reach his shoulder. The half-bod
     hero: {
       name: "Mrigatrishna",
       title: "The Desert Mirage",
-      epithet: "She Who Is Never Where You Think",
-      gender: "female",
+      epithet: "He Who Is Never Where You Think",
+      gender: "male",
       age: 30,
       weapon: "Mirrored dagger called Maru-Maya (Desert Illusion) and a pouch of smoke bombs made from desert herbs",
-      tattoo: "Chinkara dissolving into sand across her right arm — leg mark, the gazelle appears to run when she moves",
-      description: "Mrigatrishna is a trickster, a spy, a thief, and a hero — though not necessarily in that order on any given day. She inherited the greatest intelligence network in India, built over centuries by her family, and uses it to protect Rajasthan through deception rather than direct combat. She has never won a fair fight because she has never fought one.",
+      tattoo: "Chinkara dissolving into sand across his right arm — leg mark, the gazelle appears to run when he moves",
+      description: "Mrigatrishna is a trickster, a spy, a thief, and a hero — though not necessarily in that order on any given day. He inherited the greatest intelligence network in India, built over centuries by his family, and uses it to protect Rajasthan through deception rather than direct combat. He has never won a fair fight because he has never fought one.",
       battleCry: "You're already beaten — you just don't know it yet."
     },
     villain: {
@@ -1431,21 +1431,21 @@ The gaur on his arm has grown — the horns now reach his shoulder. The half-bod
     ],
     saga: {
       title: "The War Against Sand Itself",
-      narrative: `There is a Rajasthani proverb: "The desert does not hate you. The desert does not love you. The desert does not know you exist." Mrigatrishna knows this is a lie. The desert knows exactly who she is, and it is coming for her.
+      narrative: `There is a Rajasthani proverb: "The desert does not hate you. The desert does not love you. The desert does not know you exist." Mrigatrishna knows this is a lie. The desert knows exactly who he is, and it is coming for him.
 
 Maru-Rakshasa first appeared during the longest drought in Rajasthan's recorded history. Wells dried. Rivers vanished. The chinkaras — those delicate desert gazelles that can survive on dew alone — began dying. When even the chinkara cannot survive, the desert has declared war on the living.
 
 He rose from a dune like a man standing up from a nap, except the man was twelve feet tall and made entirely of sand. His eyes were two smooth stones — the kind you find in riverbeds that no longer exist. He walked toward Jaisalmer and the sand walked with him, flowing around his feet like an obedient ocean.
 
-Mrigatrishna tried her tricks. Smoke bombs — the wind scattered them. Mirror daggers — sand has no reflection to confuse. Misdirection — the sandstorm sees in all directions simultaneously.
+Mrigatrishna tried his tricks. Smoke bombs — the wind scattered them. Mirror daggers — sand has no reflection to confuse. Misdirection — the sandstorm sees in all directions simultaneously.
 
-The Battle of the Glass Dunes was named for what happened when Maru-Rakshasa's sandstorm met the fire-arrows of the Jaisalmer garrison: the sand fused into glass in mid-air, creating a rain of razor-sharp shards that cut friend and foe alike. Mrigatrishna lost seventeen of her best spies that night. The Great Indian Bustard — the last male of the species in that region — was seen flying away from the battlefield, and the Bustard-Seeker wept, saying the omen was clear: retreat or die.
+The Battle of the Glass Dunes was named for what happened when Maru-Rakshasa's sandstorm met the fire-arrows of the Jaisalmer garrison: the sand fused into glass in mid-air, creating a rain of razor-sharp shards that cut friend and foe alike. Mrigatrishna lost seventeen of his best spies that night. The Great Indian Bustard — the last male of the species in that region — was seen flying away from the battlefield, and the Bustard-Seeker wept, saying the omen was clear: retreat or die.
 
-But retreat is not in the Rajput vocabulary. Mrigatrishna retreated anyway, because she is not a Rajput traditionalist — she is a survivor.
+But retreat is not in the Rajput vocabulary. Mrigatrishna retreated anyway, because he is not a Rajput traditionalist — he is a survivor.
 
-In the ruins of an abandoned haveli, she found Meera Bai's Ghost singing to an empty courtyard. The ghost sang of Krishna and devotion, but beneath the melody was a coded message: the sand has no power over water. Not literal water — the desert had none — but the memory of water. Every well in Rajasthan, even the dry ones, remembers being full. And memory, in this world of tattoos and sacred beasts, is power.
+In the ruins of an abandoned haveli, he found Meera Bai's Ghost singing to an empty courtyard. The ghost sang of Krishna and devotion, but beneath the melody was a coded message: the sand has no power over water. Not literal water — the desert had none — but the memory of water. Every well in Rajasthan, even the dry ones, remembers being full. And memory, in this world of tattoos and sacred beasts, is power.
 
-Mrigatrishna is now searching for the seven ancient stepwells of Rajasthan — the baolis built so deep they touched the underground rivers. If she can awaken the memory of water in those stones, the desert itself will remember what it was before it was sand: a green, living land.
+Mrigatrishna is now searching for the seven ancient stepwells of Rajasthan — the baolis built so deep they touched the underground rivers. If he can awaken the memory of water in those stones, the desert itself will remember what it was before it was sand: a green, living land.
 
 Maru-Rakshasa knows this and guards the baolis with sandstorms. The chinkara on Mrigatrishna's arm flickers between solid and dissolving — the tattoo itself caught between water's memory and sand's reality.
 
@@ -1475,12 +1475,12 @@ The war continues, and the desert watches.`
     hero: {
       name: "Sundarvani",
       title: "The Sundarban's Voice",
-      epithet: "She Who Speaks for the Swamp",
-      gender: "female",
+      epithet: "He Who Speaks for the Swamp",
+      gender: "male",
       age: 26,
       weapon: "A spear-net combination called Jal-Jaal (Water Trap) — the net entangles, the spear finishes",
-      tattoo: "Fishing cat crouching on her forearm, eyes reflecting water-light — leg mark",
-      description: "Quiet as still water, observant as the fishing cat that gives her name, and dangerous when cornered. Sundarvani was raised in the deepest Sundarbans, where the water is chest-high, the mud swallows footsteps, and tigers swim between the trees. She speaks to the mangroves, and the mangroves speak back.",
+      tattoo: "Fishing cat crouching on his forearm, eyes reflecting water-light — leg mark",
+      description: "Quiet as still water, observant as the fishing cat that gives him his name, and dangerous when cornered. Sundarvani was raised in the deepest Sundarbans, where the water is chest-high, the mud swallows footsteps, and tigers swim between the trees. He speaks to the mangroves, and the mangroves speak back.",
       battleCry: "The swamp remembers everything it swallows."
     },
     villain: {
@@ -1510,19 +1510,19 @@ The war continues, and the desert watches.`
       title: "The Swamp That Swallows",
       narrative: `Nothing in the Sundarbans is what it seems. The ground is water. The water is mud. The trees breathe through their roots and the roots reach upward like drowning hands. In this place, the fishing cat is king — not because it is the strongest, but because it is the only predator patient enough to hunt in water that has no bottom.
 
-Sundarvani learned patience the hard way. Her mother walked into the mangroves one morning when Sundarvani was seven, carrying nothing but a bowl of rice. She said she was going to feed the forest. She never came back. The villagers said the tigers took her. The tantrics said the forest took her. Sundarvani knows the truth is worse: her mother chose the forest over her family, drawn by the same pull that tugs at Sundarvani's own heart every time the tide whispers through the mangrove roots.
+Sundarvani learned patience the hard way. His mother walked into the mangroves one morning when Sundarvani was seven, carrying nothing but a bowl of rice. She said she was going to feed the forest. She never came back. The villagers said the tigers took her. The tantrics said the forest took her. Sundarvani knows the truth is worse: his mother chose the forest over her family, drawn by the same pull that tugs at Sundarvani's own heart every time the tide whispers through the mangrove roots.
 
 Kali-Tantrik arrived during the Great Flood — the one that submerged four villages and left three hundred dead. While rescue boats searched for survivors, the tantric walked through chest-deep water as if the flood made a path for him. He pulled corpses from the mud and pressed his skull-staff against their foreheads. They stood. They walked. They returned to their grieving families, who were so desperate for comfort that they did not ask how the dead could walk.
 
 By the time Sundarvani understood what was happening, half the Sundarbans' dead had been raised — not as zombies, but as something worse: people who looked and spoke normally but whose eyes held the flat emptiness of swamp water. They obeyed Kali-Tantrik not because he commanded them, but because he held the thread that connected them to the living world. Cut the thread, and they would dissolve back into the mud.
 
-The Battle of the Black Water was fought at the confluence of three rivers, on a moonless night. Sundarvani's Jal-Jaal caught three of the tantric's undead warriors, and as her net touched their skin, they wept — the first emotion any of them had shown since their return. The net, woven from mangrove bark and blessed by Bonbibi herself, was the one thing that could remind the dead what they had lost.
+The Battle of the Black Water was fought at the confluence of three rivers, on a moonless night. Sundarvani's Jal-Jaal caught three of the tantric's undead warriors, and as his net touched their skin, they wept — the first emotion any of them had shown since their return. The net, woven from mangrove bark and blessed by Bonbibi herself, was the one thing that could remind the dead what they had lost.
 
 But Kali-Tantrik escaped into the deepest swamp, where the water is black and the kingfishers refuse to dive. He took the rest of his undead army with him, and the white-throated kingfishers have been heard keening — a sound they make only when death walks the water.
 
-Sundarvani patrols the river-borders with her fishing cat beside her. Its eyes see in darkness that would blind a human. And sometimes, in the deepest part of the night, she sees a figure standing in the mangroves — a woman carrying a bowl of rice, watching her with eyes that might be alive and might not be.
+Sundarvani patrols the river-borders with his fishing cat beside him. Its eyes see in darkness that would blind a human. And sometimes, in the deepest part of the night, he sees a figure standing in the mangroves — a woman carrying a bowl of rice, watching him with eyes that might be alive and might not be.
 
-Her mother? Or one of the tantric's creations?
+His mother? Or one of the tantric's creations?
 
 The swamp does not answer. The swamp never answers. It only swallows.`
     }
@@ -1546,12 +1546,12 @@ The swamp does not answer. The swamp never answers. It only swallows.`
     hero: {
       name: "Jagannathi",
       title: "The Wheel Keeper",
-      epithet: "She Who Builds What War Destroyed",
-      gender: "female",
+      epithet: "He Who Builds What War Destroyed",
+      gender: "male",
       age: 41,
-      weapon: "A wheel-chakram called Ratha (Chariot) — spins with devastating force but always returns to her hand, like dharma returns to the just",
-      tattoo: "Sambar deer standing beneath a temple wheel on her shoulder — half-body mark, the wheel appears to turn",
-      description: "Jagannathi has never started a war. She has ended seven. Her philosophy is simple: it is easier to build a wall than to heal the wound a sword makes. She commands the greatest engineering corps in India, and her warriors are builders first, fighters only when the hammers aren't enough.",
+      weapon: "A wheel-chakram called Ratha (Chariot) — spins with devastating force but always returns to his hand, like dharma returns to the just",
+      tattoo: "Sambar deer standing beneath a temple wheel on his shoulder — half-body mark, the wheel appears to turn",
+      description: "Jagannathi has never started a war. He has ended seven. His philosophy is simple: it is easier to build a wall than to heal the wound a sword makes. He commands the greatest engineering corps in India, and his warriors are builders first, fighters only when the hammers aren't enough.",
       battleCry: "The wheel turns — and I am the axle!"
     },
     villain: {
@@ -1585,17 +1585,17 @@ But what about the dead?
 
 Kalinga-Yama rose from the battlefield two thousand years after the blood had seeped into the soil. He was not a ghost — ghosts are memories. He was something worse: he was the feeling of 100,000 deaths, concentrated into a single walking wound. He looked like a warrior but he was made of grief, and grief does not die. It just waits.
 
-Jagannathi was the first to face him, and the first to understand the horror of his power. The Grief Blade did not cut — it touched, and the person touched felt every sorrow they had ever suppressed crash over them like a tidal wave. Three of her best warriors dropped their weapons and wept. Two never recovered.
+Jagannathi was the first to face him, and the first to understand the horror of his power. The Grief Blade did not cut — it touched, and the person touched felt every sorrow they had ever suppressed crash over them like a tidal wave. Three of his best warriors dropped their weapons and wept. Two never recovered.
 
-But Jagannathi is a builder, not a fighter, and builders see problems differently. She understood that Kalinga-Yama was not an enemy to be defeated but a wound to be healed. The question was not "how do we kill grief?" but "how do we process grief so great that it took physical form?"
+But Jagannathi is a builder, not a fighter, and builders see problems differently. He understood that Kalinga-Yama was not an enemy to be defeated but a wound to be healed. The question was not "how do we kill grief?" but "how do we process grief so great that it took physical form?"
 
-She built the Wheel of Remembrance — a massive stone wheel modeled on the Konark Sun Temple's chariot wheels, erected on the exact spot where the Battle of Kalinga was fought. Every family in Odisha carved a name onto the wheel — not just the ancient dead, but their own dead. Parents who lost children to floods. Children who lost parents to illness. The wheel became a repository of acknowledged grief, and acknowledged grief is grief that begins to heal.
+He built the Wheel of Remembrance — a massive stone wheel modeled on the Konark Sun Temple's chariot wheels, erected on the exact spot where the Battle of Kalinga was fought. Every family in Odisha carved a name onto the wheel — not just the ancient dead, but their own dead. Parents who lost children to floods. Children who lost parents to illness. The wheel became a repository of acknowledged grief, and acknowledged grief is grief that begins to heal.
 
 Kalinga-Yama stood before the wheel and, for the first time, something other than grief crossed his face. Recognition. These people were not fighting him — they were seeing him. All he had ever wanted was for someone to understand the weight he carried.
 
 He has not attacked since. But he has not disappeared either. He sits at the base of the wheel, listening to the names being carved, and the Indian Rollers circle above him — tumbling through the sky, falling and rising, as if showing him that descent is not defeat.
 
-Jagannathi watches him carefully. Her twin daughters — born without the expected sambar deer tattoo — may be the key to either sealing Kalinga-Yama's power forever or releasing it. She has not decided which would be more merciful.
+Jagannathi watches him carefully. His twin daughters — born without the expected sambar deer tattoo — may be the key to either sealing Kalinga-Yama's power forever or releasing it. He has not decided which would be more merciful.
 
 The wheel turns. It always turns.`
     }
@@ -2146,12 +2146,12 @@ The Ganga flows between them and judges neither. The Ganga has seen empires rise
     hero: {
       name: "Kasturika",
       title: "The Musk Bearer",
-      epithet: "She Whose Scent Heals and Whose Blade Silences",
-      gender: "female",
+      epithet: "He Whose Scent Heals and Whose Blade Silences",
+      gender: "male",
       age: 14,
-      weapon: "Mountain knife called Kasturi-Khanjar and a tranquilizing blowpipe — she prefers to incapacitate rather than kill",
-      tattoo: "Alpine Musk Deer on her left wrist, so small it looks like a birthmark — footprint mark only",
-      description: "The youngest hero in the entire Hulmane-The-Saga at just fourteen, Kasturika carries a weight that would crush most adults. Her parents and siblings died in an avalanche when she was nine, and she survived by burying herself in the body of a dead musk deer, whose warmth kept her alive through the night. She emerged speaking in a language that only mountain animals understand.",
+      weapon: "Mountain knife called Kasturi-Khanjar and a tranquilizing blowpipe — he prefers to incapacitate rather than kill",
+      tattoo: "Alpine Musk Deer on his left wrist, so small it looks like a birthmark — footprint mark only",
+      description: "The youngest hero in the entire Hulmane-The-Saga at just fourteen, Kasturika carries a weight that would crush most adults. His parents and siblings died in an avalanche when he was nine, and he survived by burying himself in the body of a dead musk deer, whose warmth kept his alive through the night. He emerged speaking in a language that only mountain animals understand.",
       battleCry: "I survived the mountain. I can survive you."
     },
     villain: {
@@ -2183,11 +2183,11 @@ The Ganga flows between them and judges neither. The Ganga has seen empires rise
 
 Kasturika was nine when the mountain prayed back.
 
-The avalanche came without warning — a white wall traveling at two hundred kilometers per hour, carrying boulders, trees, and the screams of everything in its path. Her parents were ahead of her on the trail. Her siblings were behind. She was in the middle, in the one spot where the avalanche split around a rock outcrop and left a pocket of air.
+The avalanche came without warning — a white wall traveling at two hundred kilometers per hour, carrying boulders, trees, and the screams of everything in its path. His parents were ahead of him on the trail. His siblings were behind. He was in the middle, in the one spot where the avalanche split around a rock outcrop and left a pocket of air.
 
-She lay in darkness for sixteen hours. The temperature was minus twenty. She should have died — would have died — if the body of a musk deer, killed by the avalanche, had not fallen across her like a blanket. The deer's musk gland, crushed in death, released its scent — the most precious fragrance in the Himalayas — and the warmth of its body kept hers alive.
+He lay in darkness for sixteen hours. The temperature was minus twenty. He should have died — would have died — if the body of a musk deer, killed by the avalanche, had not fallen across him like a blanket. The deer's musk gland, crushed in death, released its scent — the most precious fragrance in the Himalayas — and the warmth of its body kept his alive.
 
-When rescuers found her, she was curled inside the deer's belly like a fawn in a womb. She had a tiny tattoo on her wrist that had not been there before: a musk deer, no larger than a thumbprint. The smallest tattoo in the Hulmane-The-Saga — and the most dearly paid for.
+When rescuers found him, he was curled inside the deer's belly like a fawn in a womb. He had a tiny tattoo on his wrist that had not been there before: a musk deer, no larger than a thumbprint. The smallest tattoo in the Hulmane-The-Saga — and the most dearly paid for.
 
 Kedar-Rakshasa's tragedy began differently but ended in the same mountains. The flood at Kedarnath in 2013 killed over five thousand pilgrims. The priest who survived — the man who would become Kedar-Rakshasa — was found clinging to the temple wall, still reciting prayers. His congregation had been swept away mid-prayer, their hands still folded, their eyes still closed.
 
@@ -2195,17 +2195,17 @@ He stopped praying that day.
 
 His first strike was at a small roadside temple — he shattered it with his pickaxe and stood in the rubble, weeping. His second was at a larger shrine. By the fifth, he had followers — people who had lost families to floods, earthquakes, and landslides, and who had prayed to gods that did not respond.
 
-Kasturika found him at the ruins of the sixth temple. She was fourteen, he was thirty-five. She carried a knife and a blowpipe. He carried an ice-axe that could trigger avalanches.
+Kasturika found him at the ruins of the sixth temple. Kasturika was fourteen, Kedar-Rakshasa was thirty-five. The boy carried a knife and a blowpipe. The man carried an ice-axe that could trigger avalanches.
 
-She did not fight him. She sat down in the rubble and told him about the night in the snow. About the musk deer that saved her. About the gods that she too had screamed at, alone in the dark, buried alive.
+Kasturika did not fight him. He sat down in the rubble and told him about the night in the snow. About the musk deer that saved him. About the gods that he too had screamed at, alone in the dark, buried alive.
 
-"The mountain did not save me because I prayed," she said. "The mountain saved me because a deer gave its warmth. The gods work through the living, not through miracles."
+"The mountain did not save me because I prayed," the boy said. "The mountain saved me because a deer gave its warmth. The gods work through the living, not through miracles."
 
-Kedar-Rakshasa looked at her — this child with her tiny tattoo and her enormous eyes — and for a moment, the rage faltered. But only for a moment.
+Kedar-Rakshasa looked at him — this child with his tiny tattoo and his enormous eyes — and for a moment, the rage faltered. But only for a moment.
 
-"Then why," he whispered, "did no living thing save my people?"
+"Then why," Kedar-Rakshasa whispered, "did no living thing save my people?"
 
-She had no answer. The Himalayan Monals called from the ridge above, their iridescent feathers catching light that the ruins below could not.
+Kasturika had no answer. The Himalayan Monals called from the ridge above, their iridescent feathers catching light that the ruins below could not.
 
 The war continues. It is the quietest war in India — fought with whispers, with pickaxes, with a child's patience against a man's grief. And the mountains watch, neither helping nor hindering, as they have watched for sixty million years.`
     }
@@ -2229,13 +2229,13 @@ The war continues. It is the quietest war in India — fought with whispers, wit
     hero: {
       name: "Himavati",
       title: "The Snow Ghost",
-      epithet: "She Who Walks Where Even Snow Leopards Hesitate",
-      gender: "female",
+      epithet: "He Who Walks Where Even Snow Leopards Hesitate",
+      gender: "male",
       age: 28,
       weapon: "Hooked climbing daggers called Himshool (Ice Needles) — used for climbing and for silent, devastating close-combat",
-      tattoo: "Snow leopard mid-leap across her back, tail curling around her waist — half-body mark",
-      description: "Solitary, fierce, and deeply conflicted between her duty to the kingdom and her love for her crippled father. Himavati is an assassin by training and a daughter by choice. She can cross a snowy ridge without leaving a footprint, and her daggers find throats as naturally as the snow leopard finds its prey.",
-      battleCry: "(silence — she never announces her presence)"
+      tattoo: "Snow leopard mid-leap across his back, tail curling around his waist — half-body mark",
+      description: "Solitary, fierce, and deeply conflicted between his duty to the kingdom and his love for his crippled father. Himavati is an assassin by training and a son by choice. He can cross a snowy ridge without leaving a footprint, and his daggers find throats as naturally as the snow leopard finds its prey.",
+      battleCry: "(silence — he never announces his presence)"
     },
     villain: {
       name: "Himaalaya-Rakshasa",
@@ -2261,29 +2261,29 @@ The war continues. It is the quietest war in India — fought with whispers, wit
     ],
     saga: {
       title: "The Ghost and the Fire",
-      narrative: `The snow leopard is called the "ghost of the mountains" because it is seen so rarely that its existence feels like a rumor. Himavati earned the same name by the time she was twenty — a shadow that moved through the Himachali peaks leaving no footprint, no sound, and no living enemy behind.
+      narrative: `The snow leopard is called the "ghost of the mountains" because it is seen so rarely that its existence feels like a rumor. Himavati earned the same name by the time he was twenty — a shadow that moved through the Himachali peaks leaving no footprint, no sound, and no living enemy behind.
 
-Her father was a mountaineer — the greatest climber Himachal had ever produced. He conquered fourteen peaks above 6,000 meters before the mountain took its payment: both his feet, claimed by frostbite on his final expedition. He sits now in their village home at 3,000 meters, carving wooden deities with hands that remember the grip of ice-axes, watching the peaks he can no longer climb.
+His father was a mountaineer — the greatest climber Himachal had ever produced. He conquered fourteen peaks above 6,000 meters before the mountain took its payment: both his feet, claimed by frostbite on his final expedition. He sits now in their village home at 3,000 meters, carving wooden deities with hands that remember the grip of ice-axes, watching the peaks he can no longer climb.
 
-Every year, Himavati descends from whatever mission the Hulmane-The-Saga has sent her on and spends one week with her father. They do not speak of her work. They carve wood together. It is the only time the Snow Ghost is not a ghost.
+Every year, Himavati descends from whatever mission the Hulmane-The-Saga has sent him on and spends one week with his father. They do not speak of his work. They carve wood together. It is the only time the Snow Ghost is not a ghost.
 
 Himaalaya-Rakshasa chose the worst possible time to strike — during Himavati's annual descent. His Agni-Danda pierced the Shigri Glacier, and the oldest ice in Himachal Pradesh began to weep. The meltwater became a river, then a flood, then a wall of water carrying boulders and trees and the frozen memories of ten thousand years.
 
 The flood reached Himavati's village.
 
-She was carving a snow leopard for her father when she heard the sound — a roar that was not thunder, not avalanche, but water moving with the weight of a glacier behind it. She grabbed her father, threw him over her shoulders, and ran. The Snow Ghost, who never runs from anything, ran.
+He was carving a snow leopard for his father when he heard the sound — a roar that was not thunder, not avalanche, but water moving with the weight of a glacier behind it. He grabbed his father, threw him over his shoulders, and ran. The Snow Ghost, who never runs from anything, ran.
 
-She set her father down on high ground and turned back to face the flood. The climbing daggers in her hands were useless against water — but they were not useless against the man commanding it. She found Himaalaya-Rakshasa standing in the steam of his own making, his fire-staff turning the flood to vapor around him like a god standing in a cloud.
+He set his father down on high ground and turned back to face the flood. The climbing daggers in his hands were useless against water — but they were not useless against the man commanding it. He found Himaalaya-Rakshasa standing in the steam of his own making, his fire-staff turning the flood to vapor around him like a god standing in a cloud.
 
-"I am saving them," he said, gesturing at the destruction. "You do not save people by drowning them," she replied.
+"I am saving them," Himaalaya-Rakshasa said, gesturing at the destruction. "You do not save people by drowning them," Himavati replied.
 
 "I save the planet," he corrected. "People are a detail."
 
-She attacked in silence — the Snow Ghost has no battle cry. Her daggers found his shoulder, his thigh, but the heat radiating from his staff blistered her hands. She retreated, skin peeling, and the Western Tragopan — the rarest bird in the Himalayas — landed on a rock between them. It looked at the fire-man and the ice-woman, and it was not afraid.
+Himavati attacked in silence — the Snow Ghost has no battle cry. The daggers found the villain's shoulder, his thigh, but the heat radiating from his staff blistered Himavati's hands. Himavati retreated, skin peeling, and the Western Tragopan — the rarest bird in the Himalayas — landed on a rock between them. It looked at the fire-man and the ice-man, and it was not afraid.
 
-Himavati understood. The tragopan survives not because it fights the mountain — but because it knows where to be when the mountain rages. She withdrew, carrying her father, and let the flood spend its fury on empty ground.
+Himavati understood. The tragopan survives not because it fights the mountain — but because it knows where to be when the mountain rages. He withdrew, carrying his father, and let the flood spend its fury on empty ground.
 
-Himaalaya-Rakshasa called it a victory. Himavati calls it a strategic retreat. Her father, on the high ground, finished carving the snow leopard by touch alone. It looks exactly like his daughter — solitary, patient, and waiting for the right moment to strike.`
+Himaalaya-Rakshasa called it a victory. Himavati calls it a strategic retreat. His father, on the high ground, finished carving the snow leopard by touch alone. It looks exactly like his son — solitary, patient, and waiting for the right moment to strike.`
     }
   },
 
@@ -2384,12 +2384,12 @@ The five rivers hold their breath.`
     hero: {
       name: "Kurukshetraa",
       title: "The Sacred Field Warrior",
-      epithet: "She Who Was Born from Lightning on the Battlefield",
-      gender: "female",
+      epithet: "He Who Was Born from Lightning on the Battlefield",
+      gender: "male",
       age: 31,
       weapon: "An ancient iron mace called Bhumi-Garjana (Earth Thunder) — found buried in the Kurukshetra battlefield, still warm after five thousand years",
       tattoo: "Blackbuck standing alert on the Kurukshetra field, surrounded by ghostly warriors — half-body mark",
-      description: "Born during a lightning storm directly on the Kurukshetra battlefield, Kurukshetraa is haunted by the voices of warriors who died five thousand years ago. She can hear them — advising, arguing, and sometimes screaming. Her mace came from the same soil, and it hums with the memory of the Mahabharata war.",
+      description: "Born during a lightning storm directly on the Kurukshetra battlefield, Kurukshetraa is haunted by the voices of warriors who died five thousand years ago. He can hear them — advising, arguing, and sometimes screaming. His mace came from the same soil, and it hums with the memory of the Mahabharata war.",
       battleCry: "Dharma-Yuddha! (Righteous War!)"
     },
     villain: {
@@ -2418,23 +2418,23 @@ The five rivers hold their breath.`
       title: "The Field That Never Forgets",
       narrative: `The soil of Kurukshetra has never been tested for its mineral content — the scientists are afraid of what they might find. Five thousand years ago, eighteen armies met on this field and fought for eighteen days, and the blood of millions seeped into the earth. The soil should be the most fertile in India. Instead, it grows warriors.
 
-Kurukshetraa was born during a lightning strike so powerful it created a crater on the battlefield. Her mother, a farmer's wife who had wandered onto the field during her labor (drawn, she said, by voices), delivered the child in the crater while lightning struck three more times around them. The baby did not cry. She screamed — a battle cry so fierce that the Black Francolins, who normally only call at dawn, erupted in alarm at midnight.
+Kurukshetraa was born during a lightning strike so powerful it created a crater on the battlefield. His mother, a farmer's wife who had wandered onto the field during her labor (drawn, she said, by voices), delivered the child in the crater while lightning struck three more times around them. The baby did not cry. He screamed — a battle cry so fierce that the Black Francolins, who normally only call at dawn, erupted in alarm at midnight.
 
-The mace she carries — Bhumi-Garjana — was pulled from the earth when she was twelve. She was digging in the field for arrowheads (a hobby of Haryana children, who find Mahabharata relics the way other children find coins) when her shovel struck something that shouted. Not metal ringing — a human voice, muffled by five thousand years of soil, shouting a single word: DHARMA.
+The mace he carries — Bhumi-Garjana — was pulled from the earth when he was twelve. He was digging in the field for arrowheads (a hobby of Haryana children, who find Mahabharata relics the way other children find coins) when his shovel struck something that shouted. Not metal ringing — a human voice, muffled by five thousand years of soil, shouting a single word: DHARMA.
 
-Kali-Yoddha has walked Kurukshetra for millennia, but he has been waiting for this moment — the moment a warrior is born from the same soil he was born from, carrying a weapon forged in the same blood. He does not want to fight her. He wants to convert her. Because if the hero of Kurukshetra — the living embodiment of dharma-yuddha — can be shown that dharma is a lie, then the last light in the Kali Yuga goes out.
+Kali-Yoddha has walked Kurukshetra for millennia, but he has been waiting for this moment — the moment a warrior is born from the same soil he was born from, carrying a weapon forged in the same blood. Kali-Yoddha does not want to fight him. He wants to convert him. Because if the hero of Kurukshetra — the living embodiment of dharma-yuddha — can be shown that dharma is a lie, then the last light in the Kali Yuga goes out.
 
-His method is not combat. It is conversation. He walks beside her on the battlefield at dawn, when Bhishma's shadow appears, and he asks the questions that Bhishma's wisdom cannot answer:
+His method is not combat. It is conversation. He walks beside Kurukshetraa on the battlefield at dawn, when Bhishma's shadow appears, and he asks the questions that Bhishma's wisdom cannot answer:
 
 "If dharma governed the Mahabharata, why did the righteous Pandavas cheat to win?"
 "If Krishna was God, why did He need to lie?"
 "If the war was just, why do the dead still scream?"
 
-Kurukshetraa hears the screams. They have been her companions since birth. And she knows — with the terrible clarity of someone who carries a weapon that remembers everything — that Kali-Yoddha's questions have no clean answers.
+Kurukshetraa hears the screams. They have been his companions since birth. And he knows — with the terrible clarity of someone who carries a weapon that remembers everything — that Kali-Yoddha's questions have no clean answers.
 
 The Battle of the Dawn Fields happens every morning. Not with weapons — with words. Kurukshetraa stands at one end of the battlefield. Kali-Yoddha stands at the other. Bhishma's shadow lies between them. And they argue about dharma while the Black Francolins call the sun up from behind the horizon.
 
-One morning, Kurukshetraa will either answer Kali-Yoddha's questions or admit that she cannot. On that morning, the Kali Yuga will either end or deepen.
+One morning, Kurukshetraa will either answer Kali-Yoddha's questions or admit that he cannot. On that morning, the Kali Yuga will either end or deepen.
 
 The blackbucks watch from the field's edge, as they have watched for five thousand years, waiting to see which way the wind of dharma blows.`
     }
@@ -2773,12 +2773,12 @@ What is written in snow is written in time. And what is read aloud cannot be bur
     hero: {
       name: "Kamalavarna",
       title: "The Lotus Shield",
-      epithet: "She Who Stands Where the Rhino Stands",
-      gender: "female",
+      epithet: "He Who Stands Where the Rhino Stands",
+      gender: "male",
       age: 38,
       weapon: "A tower shield called Kavach (Armor) and a rhino-horn mace — the shield can absorb any blow, the mace delivers one",
-      tattoo: "One-horned Rhinoceros in full charge across her back and right arm — half-body mark, achieved overnight when her rhino companion was shot by poachers",
-      description: "Immovable in defense and devastating in counterattack, Kamalavarna is the shield that protects the entire Northeast. She bonded with a wild rhinoceros named Vajrakavacha at the age of fifteen, and together they patrol Kaziranga like armored sentinels. She is warm, maternal, and absolutely unforgiving toward anyone who threatens the wild.",
+      tattoo: "One-horned Rhinoceros in full charge across his back and right arm — half-body mark, achieved overnight when his rhino companion was shot by poachers",
+      description: "Immovable in defense and devastating in counterattack, Kamalavarna is the shield that protects the entire Northeast. He bonded with a wild rhinoceros named Vajrakavacha at the age of fifteen, and together they patrol Kaziranga like armored sentinels. He is warm, fatherly, and absolutely unforgiving toward anyone who threatens the wild.",
       battleCry: "Behind my shield, nothing falls!"
     },
     villain: {
@@ -2808,23 +2808,23 @@ What is written in snow is written in time. And what is read aloud cannot be bur
       title: "The Rhino Knight of Kaziranga",
       narrative: `When Kamalavarna was born, the Brahmaputra flooded — as it does every year. But that year, the flood carried something unusual to the village doorstep: a baby rhinoceros, separated from its mother, lying in the mud like a grey boulder with legs. Kamalavarna's mother, who had just given birth herself, did the only thing that made sense to her: she fed the rhino calf alongside her own child.
 
-Vajrakavacha — the name means "diamond armor" — grew up beside Kamalavarna. By the time she was ten, the rhino was fully grown and terrifying to everyone except the girl who had shared her mother's milk with him. They communicated without words — a touch, a shift in weight, a particular huffing sound that meant everything from "danger" to "I'm hungry" to "that person is lying."
+Vajrakavacha — the name means "diamond armor" — grew up beside Kamalavarna. By the time he was ten, the rhino was fully grown and terrifying to everyone except the boy who had shared his mother's milk with him. They communicated without words — a touch, a shift in weight, a particular huffing sound that meant everything from "danger" to "I'm hungry" to "that person is lying."
 
-The rhino tattoo appeared on her back the night of the Elephant Moon — the one night each year when the moon is so bright that Kaziranga's grass casts shadows. She was fifteen, sleeping against Vajrakavacha's flank, and she dreamed of a rhino so vast that it carried the entire Brahmaputra on its back. When she woke, the tattoo was there.
+The rhino tattoo appeared on his back the night of the Elephant Moon — the one night each year when the moon is so bright that Kaziranga's grass casts shadows. He was fifteen, sleeping against Vajrakavacha's flank, and he dreamed of a rhino so vast that it carried the entire Brahmaputra on its back. When he woke, the tattoo was there.
 
 Mrityu-Sarpa's first attempt to kill Vajrakavacha came when Kamalavarna was twenty. A paid sniper, positioned in the tall grass, fired a heavy-caliber round at the rhino's neck. The bullet struck the skin and bounced. The rhino's armor, legendary among biologists, proved stronger than steel.
 
-The second attempt used poison — dropped into the waterhole where Vajrakavacha drank. The white-winged ducks, the rare birds that nested near the waterhole, died first. Fourteen ducks. Kamalavarna found them floating, their white wings stained with poison-bloom, and she knew.
+The second attempt used poison — dropped into the waterhole where Vajrakavacha drank. The white-winged ducks, the rare birds that nested near the waterhole, died first. Fourteen ducks. Kamalavarna found them floating, their white wings stained with poison-bloom, and he knew.
 
-The third attempt succeeded — partially. A coordinated assault by thirty of Mrityu-Sarpa's men, armed with armor-piercing rounds, caught Vajrakavacha in open ground. Seven bullets penetrated. The rhino fell, and Kamalavarna felt each bullet as if it had struck her own body.
+The third attempt succeeded — partially. A coordinated assault by thirty of Mrityu-Sarpa's men, armed with armor-piercing rounds, caught Vajrakavacha in open ground. Seven bullets penetrated. The rhino fell, and Kamalavarna felt each bullet as if it had struck his own body.
 
-That night, her tattoo changed. In a single dark hour, the half-body mark completed itself — the rhino on her skin charging, horns lowered, silver scars appearing on its flanks that matched Vajrakavacha's wounds exactly. She rose from the ground shaking with power and rage, and she ran to Kaziranga.
+That night, his tattoo changed. In a single dark hour, the half-body mark completed itself — the rhino on his skin charging, horns lowered, silver scars appearing on its flanks that matched Vajrakavacha's wounds exactly. He rose from the ground shaking with power and rage, and he ran to Kaziranga.
 
-The poachers were still there, sawing at the horn of a dead female rhino. Kamalavarna's mace shattered three rifles before they understood what was happening. Her shield blocked the remaining bullets. And her scream — not a battle cry but a pure sound of grief and fury — scattered the serpent-spies that Mrityu-Sarpa had planted in the grass.
+The poachers were still there, sawing at the horn of a dead female rhino. Kamalavarna's mace shattered three rifles before they understood what was happening. His shield blocked the remaining bullets. And his scream — not a battle cry but a pure sound of grief and fury — scattered the serpent-spies that Mrityu-Sarpa had planted in the grass.
 
-She carried Vajrakavacha (who survived — rhinos are tougher than bullets) to the river, where Ma Kamakhya's priestesses healed him with tantric chants and Brahmaputra mud.
+He carried Vajrakavacha (who survived — rhinos are tougher than bullets) to the river, where Ma Kamakhya's priestesses healed him with tantric chants and Brahmaputra mud.
 
-The war between Kamalavarna and Mrityu-Sarpa is now in its eighteenth year. He hides in the Brahmaputra's shifting sandbars, surrounded by serpents. She patrols Kaziranga on Vajrakavacha's back, listening for the sound of gunshots over the river's roar.
+The war between Kamalavarna and Mrityu-Sarpa is now in its eighteenth year. Mrityu-Sarpa hides in the Brahmaputra's shifting sandbars, surrounded by serpents. Kamalavarna patrols Kaziranga on Vajrakavacha's back, listening for the sound of gunshots over the river's roar.
 
 The white-winged ducks have learned to call a specific alarm when they see strangers near the waterholes. It sounds almost like the word "sarpa" — serpent.
 
@@ -3002,12 +3002,12 @@ The phumdi float. The lake waits. And somewhere in the mist, antlered shadows mo
     hero: {
       name: "Meghanadi",
       title: "Cloud Thunder",
-      epithet: "She Whose Voice Echoes in the Wettest Place on Earth",
-      gender: "female",
+      epithet: "He Whose Voice Echoes in the Wettest Place on Earth",
+      gender: "male",
       age: 35,
       weapon: "A bamboo staff called Megha-Dand (Cloud Staff) — can channel lightning from the perpetual storm-clouds above Meghalaya",
-      tattoo: "Clouded Leopard coiled in the branches of a living root bridge across her back — half-body mark",
-      description: "Commanding, matriarchal, and deeply connected to the living root bridges that define Meghalaya's genius. Meghanadi fights with cloud and water — in the wettest place on Earth, water is never far from her command. Her bamboo staff conducts lightning, and the clouds obey her voice.",
+      tattoo: "Clouded Leopard coiled in the branches of a living root bridge across his back — half-body mark",
+      description: "Commanding, his clan's maternal uncle (u kñi), and deeply connected to the living root bridges that define Meghalaya's genius. Meghanadi fights with cloud and water — in the wettest place on Earth, water is never far from his command. His bamboo staff conducts lightning, and the clouds obey his voice.",
       battleCry: "The clouds have teeth!"
     },
     villain: {
@@ -3048,13 +3048,13 @@ Meghanadi met him at the longest root bridge in Meghalaya — a structure that h
 
 "Join me," he whispered. "Your matriarchy is beautiful, but it is slow. I can make Meghalaya the richest kingdom in India by morning."
 
-Meghanadi's answer was lightning. Her cloud-staff drew a bolt from the perpetual storm-clouds above, and the bolt struck U Thlen's head — but the serpent's scales, made from human blood, absorbed the electricity. He laughed, and the laugh echoed through the gorge like the sound of bones breaking.
+Meghanadi's answer was lightning. His cloud-staff drew a bolt from the perpetual storm-clouds above, and the bolt struck U Thlen's head — but the serpent's scales, made from human blood, absorbed the electricity. The serpent laughed, and the laugh echoed through the gorge like the sound of bones breaking.
 
-The root bridge itself saved her. Fifty years of growth, five hundred years of patience, channeled through living wood that had never asked for anything and never taken a life. The roots moved. Not fast — roots never move fast — but inevitably. They wrapped around U Thlen's body and held him, not crushing but simply containing, the way a grandmother holds a screaming child.
+The root bridge itself saved him. Fifty years of growth, five hundred years of patience, channeled through living wood that had never asked for anything and never taken a life. The roots moved. Not fast — roots never move fast — but inevitably. They wrapped around U Thlen's body and held him, not crushing but simply containing, the way a grandmother holds a screaming child.
 
 U Thlen thrashes still. The root bridge holds. And Meghanadi plants new roots every morning, growing the bridge stronger, inch by patient inch.
 
-Her daughter wants to leave Meghalaya for Nagaland. In a matrilineal society, a daughter's departure is not just personal — it is a potential end of the line. Meghanadi must choose between holding her daughter and holding U Thlen.
+His sister's daughter wants to leave Meghalaya for Nagaland. In a matrilineal society, a daughter's departure is not just personal — it is a potential end of the line. Meghanadi must choose between holding his niece and holding U Thlen.
 
 The clouds gather. The Hill Mynas repeat whatever they hear. And in the gorge, the root bridge grows.`
     }
@@ -3152,12 +3152,12 @@ If you are made of the right material.`
     hero: {
       name: "Dzulevira",
       title: "The Valley Spirit",
-      epithet: "She Who Carries the Dao and the Dream",
-      gender: "female",
+      epithet: "He Who Carries the Dao and the Dream",
+      gender: "male",
       age: 34,
-      weapon: "Traditional Naga dao (machete-sword) called Dzukou and a woven shield — the dao was her grandmother's",
-      tattoo: "Gayal with traditional Naga geometric patterns on its hide, across her entire body — full-body mark achieved without a single kill",
-      description: "Fierce as a headhunter, gentle as the morning lily in the Dzukou Valley. Dzulevira bridges the gap between Nagaland's warrior past and its peaceful present. She earned the full-body mark not through killing but through something the Hulmane-The-Saga had never seen before: uniting all sixteen Naga tribes under one council for the first time in recorded history.",
+      weapon: "Traditional Naga dao (machete-sword) called Dzukou and a woven shield — the dao was his grandmother's",
+      tattoo: "Gayal with traditional Naga geometric patterns on its hide, across his entire body — full-body mark achieved without a single kill",
+      description: "Fierce as a headhunter, gentle as the morning lily in the Dzukou Valley. Dzulevira bridges the gap between Nagaland's warrior past and its peaceful present. He earned the full-body mark not through killing but through something the Hulmane-The-Saga had never seen before: uniting all sixteen Naga tribes under one council for the first time in recorded history.",
       battleCry: "Sixteen tribes! One voice!"
     },
     villain: {
@@ -3186,23 +3186,23 @@ If you are made of the right material.`
       title: "The Dao and the Dream",
       narrative: `Nagaland's history is written in headhunting tattoos. Before the missionaries came, before the British drew borders, the Naga tribes measured a man's worth by the heads on his wall. Each head was a battle won, a village defended, a youth's passage into adulthood. The tattoos recorded these achievements — and to this day, the oldest Naga elders carry facial tattoos that are maps of kills they made in their youth.
 
-Dzulevira's father wanted a son. He wanted a warrior who would carry the dao and the skull-necklace. He got a daughter instead — and Dzulevira spent her first twenty years proving that a daughter could carry the dao better than any son. She mastered all sixteen tribal fighting styles, learned the ancient art of head-taking (in theory, never in practice), and became the finest warrior in Nagaland.
+Dzulevira's father wanted a warrior son. He wanted a warrior who would carry the dao and the skull-necklace. He got a dreamer instead — and Dzulevira spent his first twenty years proving that a dreamer could carry the dao better than any warrior. He mastered all sixteen tribal fighting styles, learned the ancient art of head-taking (in theory, never in practice), and became the finest warrior in Nagaland.
 
-Then she did something no warrior had done before: she refused to kill.
+Then he did something no warrior had done before: he refused to kill.
 
-Her full-body tattoo — the gayal in geometric Naga patterns covering her from neck to ankle — was granted not by the tattoo council but by the tattoo itself. It appeared overnight, the night she united the sixteen tribes. For the first time, Ao, Angami, Konyak, Sema, Lotha, Chakhesang, Rengma, Zeliang, Chang, Khiamniungan, Yimchunger, Sangtam, Pochury, Phom, Kuki, and Zeme-Liangmai representatives sat in one council and spoke as one.
+His full-body tattoo — the gayal in geometric Naga patterns covering him from neck to ankle — was granted not by the tattoo council but by the tattoo itself. It appeared overnight, the night he united the sixteen tribes. For the first time, Ao, Angami, Konyak, Sema, Lotha, Chakhesang, Rengma, Zeliang, Chang, Khiamniungan, Yimchunger, Sangtam, Pochury, Phom, Kuki, and Zeme-Liangmai representatives sat in one council and spoke as one.
 
 Ao-Rakshas watched this unity and seethed. Unity through peace meant the death of the old warrior identity. If the Nagas no longer take heads, what are they? Farmers? Office workers? The ghost of every headhunter who died proud screamed in protest.
 
 His first strike was subtle. He touched a young Konyak warrior's shoulder at the Hornbill Festival, and the young man felt something ancient surge through him — the urge to fight, to take, to prove. The warrior attacked a rival tribe's dancer, and the ensuing brawl nearly destroyed the festival.
 
-Dzulevira stopped it by standing between the two groups, dao sheathed, arms open. She took a blow meant for someone else — and did not retaliate. The shock of a full-body-marked warrior choosing to bleed rather than fight broke the frenzy.
+Dzulevira stopped it by standing between the two groups, dao sheathed, arms open. He took a blow meant for someone else — and did not retaliate. The shock of a full-body-marked warrior choosing to bleed rather than fight broke the frenzy.
 
-Her father, watching from the crowd, finally understood. His daughter had not rejected the warrior way — she had evolved it. Taking a head proves you can kill. Taking a blow proves you can endure. The second requires more courage.
+His father, watching from the crowd, finally understood. His son had not rejected the warrior way — he had evolved it. Taking a head proves you can kill. Taking a blow proves you can endure. The second requires more courage.
 
 Ao-Rakshas retreated to the Saramati peak, where the skull-trees grow — trees draped with the skulls of ancient kills, each one whispering the pride of the old ways. He is building an army of ghosts — warriors who died believing their way was right, and who will fight to prove it.
 
-Dzulevira sharpens her dao each evening. She has never used it on a person. She hopes she never will. But the Dzukou Valley lilies are blooming late this year, and Liyaba's ghost walks with heavier steps.
+Dzulevira sharpens his dao each evening. He has never used it on a person. He hopes he never will. But the Dzukou Valley lilies are blooming late this year, and Liyaba's ghost walks with heavier steps.
 
 The old ways do not die easily. They haunt.`
     }
@@ -3481,12 +3481,12 @@ He has not said who.`
     hero: {
       name: "Dandakarni",
       title: "The Forest Fury",
-      epithet: "She Who Is Half Woman, Half Jungle",
-      gender: "female",
+      epithet: "He Who Is Half Man, Half Jungle",
+      gender: "male",
       age: 29,
       weapon: "A war hammer called Vana-Garjana (Forest Thunder) — forged from the iron ore that runs through Chhattisgarh's sacred soil",
-      tattoo: "Wild Buffalo in full charge across her torso, horns rising to her shoulders — half-body mark, the buffalo appears to breathe when she does",
-      description: "Unapologetically feral. Dandakarni was raised by the forest — not metaphorically. Abandoned as an infant (or perhaps offered), she was found by a tribal family at the edge of the Dandakaranya forest, living among wild buffalo calves. She fights like a buffalo charges: head down, no retreat, no mercy, no strategy beyond overwhelming force. She is terrifying, magnificent, and completely untameable.",
+      tattoo: "Wild Buffalo in full charge across his torso, horns rising to his shoulders — half-body mark, the buffalo appears to breathe when he does",
+      description: "Unapologetically feral. Dandakarni was raised by the forest — not metaphorically. Abandoned as an infant (or perhaps offered), he was found by a tribal family at the edge of the Dandakaranya forest, living among wild buffalo calves. He fights like a buffalo charges: head down, no retreat, no mercy, no strategy beyond overwhelming force. He is terrifying, magnificent, and completely untameable.",
       battleCry: "THE FOREST CHARGES! (screamed while running at full speed)"
     },
     villain: {
@@ -3516,15 +3516,15 @@ He has not said who.`
       title: "Blood and Iron",
       narrative: `Chhattisgarh's forests are ancient beyond measure. The Dandakaranya — the Punished Forest of Ramayana fame, where Rama wandered in exile — stretches across the state like a green lung breathing for the entire subcontinent. The tribal people of Bastar have lived here since before history began keeping records, and their relationship with the forest is not stewardship — it is kinship.
 
-Dandakarni was found at the forest's edge by a Gond tribal family. She was perhaps two years old, covered in mud, sitting among wild buffalo calves with the calm expression of a child who has been exactly where she belongs. No one knew where she came from. The tribal elders said the forest had made her. Looking at how she fights — with the raw, unstoppable fury of a wild buffalo charge — they may be right.
+Dandakarni was found at the forest's edge by a Gond tribal family. He was perhaps two years old, covered in mud, sitting among wild buffalo calves with the calm expression of a child who has been exactly where he belongs. No one knew where he came from. The tribal elders said the forest had made him. Looking at how he fights — with the raw, unstoppable fury of a wild buffalo charge — they may be right.
 
-The wild buffalo tattoo appeared on her chest the first time she defended the forest. Miners had come with machines and documents, and the tribal leaders had signed papers they could not read. Dandakarni did not sign anything. She charged the lead excavator, war hammer swinging, and the impact crumpled the machine's arm like paper. She was sixteen.
+The wild buffalo tattoo appeared on his chest the first time he defended the forest. Miners had come with machines and documents, and the tribal leaders had signed papers they could not read. Dandakarni did not sign anything. He charged the lead excavator, war hammer swinging, and the impact crumpled the machine's arm like paper. He was sixteen.
 
 Loh-Rakshasa took notice. Here was a force that could not be bought, reasoned with, or ignored. He came to the forest himself — a massive man with his excavator-arm grafted to his right shoulder, walking through the trees like a monster from the industrial age invading the age of nature.
 
 Their first battle — at the edge of the Indravati River — lasted eleven hours. The earth itself seemed to take sides: where Dandakarni stood, roots rose to trip the Iron Demon. Where Loh-Rakshasa walked, iron ore burst from the ground like teeth. The river ran red — not with blood, but with iron oxide disturbed from the riverbed.
 
-Her brother — her actual brother, blood-kin, raised in the same tribal village — defected to Loh-Rakshasa's side, believing that mining could bring prosperity to the impoverished tribals. They have fought twice since then. Both times ended in draws, because neither sibling can bring themselves to deliver the final blow.
+His brother — his actual brother, blood-kin, raised in the same tribal village — defected to Loh-Rakshasa's side, believing that mining could bring prosperity to the impoverished tribals. They have fought twice since then. Both times ended in draws, because neither sibling can bring themselves to deliver the final blow.
 
 The Hill Mynas of Chhattisgarh have been repeating a single phrase throughout the forest, a phrase they heard from Vanvasi Mata: "The iron in your blood is the same iron in the earth." No one knows if the mynas understand what they're saying. But the forest listens, and the wild buffalo raise their heads when they hear it, and the tribal drums beat a rhythm that sounds like a heartbeat — the heartbeat of a forest that refuses to be mined.
 

@@ -9,7 +9,7 @@
 
 **Totems — no repeats:** Gandabherunda · elephant · rock bee · blackbuck · bat · monitor lizard · lion · great Indian bustard · whale shark · tiger · dhole pack · olive ridley turtle · fishing cat · gaur · hill myna · dugong · river dolphin · musk deer · snow leopard · Murrah buffalo · baaz · hangul · rhinoceros · great hornbill · Amur falcon · sangai · clouded leopard · serow · Phayre's langur · red panda
 
-**Female-led (5 only):** Tamil Nadu · Andhra Pradesh · Uttarakhand · Himachal Pradesh · Meghalaya
+**Female-led: none.** Rule R8 changed on 2026-11-30 — all thirty heroes are male. The five rows still marked ♀ below (Tamil Nadu · Andhra Pradesh · Uttarakhand · Himachal Pradesh · Meghalaya) were designed around a woman and **need a redesign before their legends are written.**
 
 **Ages spread 17 → 62.** No two heroes share a profession, a rise-shape, or a totem *mode*.
 

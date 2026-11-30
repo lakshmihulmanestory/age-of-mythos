@@ -21,7 +21,7 @@
 | Publish-readiness | 6 | Poignant; needs the antagonist & confidante developed |
 
 ### 2. Cast (depth & web)
-- **Himavati** — the Snow Ghost; speaks her confidante's name, dies 16 days later.
+- **Himavati** — the Snow Ghost; speaks his confidante's name, dies 16 days later.
 - **The confidante** — introduce earlier (Ch1) so the loss lands.
 - **The Lama-brother** — inherits the bond/role.
 - **The father** — the footless mountaineer (continue from Ch1).

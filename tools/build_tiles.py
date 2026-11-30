@@ -28,9 +28,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
-# shared pool, used by the kingdoms that have no media/ folder of their own
-POOL_SRC = ROOT / "targets" / "story-images"
-POOL_OUT = ROOT / "targets" / "story-tiles"
+# generated art sits in <kingdom>/media/generated/, its crops in generated-tiles/
 MODELS = Path(__file__).resolve().parent / ".models"
 
 IMG_EXT = (".png", ".jpg", ".jpeg", ".webp")
@@ -192,13 +190,15 @@ def build(kingdom_filter: str | None, force: bool, dry_run: bool) -> int:
 
     made = skipped = blind = 0
 
-    # every kingdom's own art, plus the shared pool the media-less kingdoms use
+    # every kingdom's curated art, plus its generated art
     jobs: list[tuple[str, Path, Path]] = [
         (d.parent.parent.name, d, d.parent / "tiles")
         for d in sorted(CONTENT.glob("**/media/kingdoms"))
     ]
-    if POOL_SRC.is_dir():
-        jobs.append(("pool", POOL_SRC, POOL_OUT))
+    jobs += [
+        (d.parent.parent.name, d, d.parent / "generated-tiles")
+        for d in sorted(CONTENT.glob("**/media/generated"))
+    ]
 
     for label, src_dir, out_dir in jobs:
         if kingdom_filter and kingdom_filter != label:

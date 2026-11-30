@@ -23,12 +23,12 @@ Meghanadi met him at the longest root bridge in Meghalaya — a structure that h
 
 "Join me," he whispered. "Your matriarchy is beautiful, but it is slow. I can make Meghalaya the richest kingdom in India by morning."
 
-Meghanadi's answer was lightning. Her cloud-staff drew a bolt from the perpetual storm-clouds above, and the bolt struck U Thlen's head — but the serpent's scales, made from human blood, absorbed the electricity. He laughed, and the laugh echoed through the gorge like the sound of bones breaking.
+Meghanadi's answer was lightning. His cloud-staff drew a bolt from the perpetual storm-clouds above, and the bolt struck U Thlen's head — but the serpent's scales, made from human blood, absorbed the electricity. He laughed, and the laugh echoed through the gorge like the sound of bones breaking.
 
-The root bridge itself saved her. Fifty years of growth, five hundred years of patience, channeled through living wood that had never asked for anything and never taken a life. The roots moved. Not fast — roots never move fast — but inevitably. They wrapped around U Thlen's body and held him, not crushing but simply containing, the way a grandmother holds a screaming child.
+The root bridge itself saved him. Fifty years of growth, five hundred years of patience, channeled through living wood that had never asked for anything and never taken a life. The roots moved. Not fast — roots never move fast — but inevitably. They wrapped around U Thlen's body and held him, not crushing but simply containing, the way a grandmother holds a screaming child.
 
 U Thlen thrashes still. The root bridge holds. And Meghanadi plants new roots every morning, growing the bridge stronger, inch by patient inch.
 
-Her daughter wants to leave Meghalaya for Nagaland. In a matrilineal society, a daughter's departure is not just personal — it is a potential end of the line. Meghanadi must choose between holding her daughter and holding U Thlen.
+His sister's daughter wants to leave Meghalaya for Nagaland. In a matrilineal society, a daughter's departure is not just personal — it is a potential end of the line. Meghanadi, her maternal uncle, must choose between holding his niece and holding U Thlen.
 
 The clouds gather. The Hill Mynas repeat whatever they hear. And in the gorge, the root bridge grows.

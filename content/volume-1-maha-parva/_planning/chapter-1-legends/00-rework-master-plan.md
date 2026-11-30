@@ -36,8 +36,8 @@ No two kingdoms share an animal. **And no two kingdoms use the animal the same w
 ### R7 — Thirty different lives
 Every hero has a **different profession and starting station** — sculptor, fisherman, farmer, weaver, professor, athlete, coder, mahout, nurse, tribal forest-guard, truck driver, wrestler, student, beekeeper, ferryman… No repeats. Different ages too (17 to 62).
 
-### R8 — 25 male-led, 5 female-led
-The five female-led kingdoms are fixed: **Tamil Nadu, Uttarakhand, Andhra Pradesh, Himachal Pradesh, Meghalaya.** All others male-led.
+### R8 — All thirty male-led
+**Changed 2026-11-30 by the Lore Master:** every one of the thirty heroes is male. (Before this date the rule was "25 male-led, 5 female-led", with Tamil Nadu, Uttarakhand, Andhra Pradesh, Himachal Pradesh and Meghalaya female-led.) The rules for the change are in `../08-all-male-heroes-rewrite.md`. The design rows for those five kingdoms in `01-kingdom-slate.md` still describe a woman and must be redesigned before their legends are written.
 
 ### R9 — Completely unrelated to each other
 Chapter 1 stories **do not cross over**. No shared characters, no shared villains, no "meanwhile in Kerala." Each is a closed book. (They converge only in Chapter 2, when the 30 come under one roof.) The *only* permitted shared thread is a single unexplained sign in the sky/earth in the final pages — the seed of Chapter 2 — worded differently in every story.

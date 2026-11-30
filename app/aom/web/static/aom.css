@@ -328,7 +328,18 @@ h1.page {
 /* ---------- lightbox ---------- */
 .lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.94); display: none; place-items: center; z-index: 100; cursor: zoom-out; padding: 2rem; backdrop-filter: blur(8px); }
 .lightbox.open { display: grid; }
-.lightbox img { max-height: 92vh; border-radius: var(--radius-sm); }
+/* the picture fills the screen, whatever its own size */
+.lightbox img { width: 94vw; height: 86vh; object-fit: contain; }
+.lightbox.open { grid-template-rows: 1fr auto; gap: .9rem; }
+.lightbox .lb-cap { color: #e8e8ed; font-family: var(--sans); font-size: .95rem; text-align: center; max-width: 70ch; }
+.lightbox .lb-cap:empty { display: none; }
+/* every picture that opens big says so with the cursor */
+.mimg img, .sb-portrait, .khead-emblem, .story-fig img { cursor: zoom-in; }
+a .mimg img { cursor: pointer; }
+/* a picture placed in a story, with its caption */
+.story-fig { margin: 2rem auto; text-align: center; }
+.story-fig .story-img { margin: 0 auto; display: block; }
+.story-fig figcaption { margin-top: .6rem; color: var(--ink-dim); font-family: var(--sans); font-size: .88rem; font-style: italic; line-height: 1.4; }
 
 footer.foot { text-align: center; color: var(--ink-dim); padding: 3.5rem 1rem; font-size: .82rem; border-top: 1px solid var(--line-soft); margin-top: 3rem; }
 
@@ -414,3 +425,41 @@ footer.foot { text-align: center; color: var(--ink-dim); padding: 3.5rem 1rem; f
 .godcard .god-role.light { color: var(--brand); }
 .godcard .god-role.dark { color: #ff6b6b; }
 .godcard figcaption b { font-family: var(--display); font-weight: 600; font-size: 1.25rem; letter-spacing: .01em; }
+
+/* --- sub-stories: a kingdom is the main story, these hang off it ---------- */
+.scard.upcoming { opacity: .62; cursor: default; border-style: dashed; }
+.scard.upcoming:hover { transform: none; background: var(--card); }
+.substory-box { margin: 2.2rem 0 0; padding: 1.2rem 1.4rem; background: var(--card);
+  border: 1px solid var(--line-soft); border-radius: var(--radius); font-family: var(--sans); }
+.substory-box .sb-label { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--ink-dim); font-weight: 600; margin-bottom: .7rem; }
+.substory-box .sb-label a { color: var(--accent); }
+.substory-box h3 { margin: 0 0 .15rem; font-size: 1.25rem; letter-spacing: -.02em; }
+.substory-box p { margin: .4rem 0 .6rem; color: var(--ink-soft); font-size: .98rem; }
+.substory-box .sb-title { color: var(--ink-dim); font-style: italic; font-size: .92rem; }
+.sb-char { display: flex; gap: 1.1rem; align-items: flex-start; }
+.sb-portrait { width: 112px; height: 112px; object-fit: cover; border-radius: 14px; flex: none; }
+.sb-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.sb-list a { color: var(--accent); font-weight: 600; }
+.sb-list span { color: var(--ink-dim); font-size: .9rem; }
+.sb-list .soon { color: var(--ink-dim); }
+
+/* --- cast colours in the Chapter 1 legends --------------------------------
+   The role colours are chosen for paper. On the dark theme they are lifted so
+   they stay readable; the near-black "bigger villain" colour becomes pale grey. */
+.prose .cast { font-weight: 600; }
+:root:not([data-theme="light"]) .prose .cast { filter: brightness(1.75) saturate(.85); }
+:root:not([data-theme="light"]) .prose .cast[style*="1B1B1B"],
+:root:not([data-theme="light"]) .prose .cast[style*="1b1b1b"] { color: #c9c9cf !important; filter: none; }
+
+/* --- characters page: every hero and villain with a face ------------------ */
+.castcard { display: flex; flex-direction: column; padding: 0; color: inherit; text-decoration: none; transition: transform .2s; }
+.castcard:hover { transform: translateY(-4px); }
+.castcard .mimg { aspect-ratio: 16 / 9; overflow: hidden; background: var(--card-2); }
+.castcard .mimg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.castcard .mimg.noart { display: grid; place-items: center; }
+.castcard .mimg.noart span { font-family: var(--serif, serif); font-size: 3rem; color: var(--ink-dim); }
+.castcard .cc-body { padding: 1rem 1.2rem 1.2rem; }
+.castcard .kv { font-size: .86rem; color: var(--ink-soft); margin-top: .25rem; }
+.castcard .kv b { color: var(--ink-dim); font-weight: 500; }
+.castcard .artnote { font-style: italic; color: var(--ink-dim); margin-top: .6rem; }

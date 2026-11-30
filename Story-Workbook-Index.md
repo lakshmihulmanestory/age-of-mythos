@@ -23,7 +23,7 @@
 **North:** The Child Who Survived the Mountain (Kasturika) · The Son the River Claimed (Gangaputra) · The Ghost and the Fire (Himavati) · The Field That Never Forgets (Kurukshetraa) · The Man Who Could Not Lose (Panchanada) · The Snow Library (Sharad-Pandit)
 **Northeast:** The War Between Dawn and Night (Udayagiri) · The Monk, the Mountain, and the Thief (Kanchenjunga) · The Dao and the Dream (Dzulevira) · The Serpent and the Root Bridge (Meghanadi) · The Last Dance of the Sangai (Moirangthem) · The Man Who Could Not Refuse (Tlangvala) · The Engineer and the Flying Cities (Tripurari)
 **South:** The War of Mirrors (Chittaranga) · The River's Oath (Krishnaveni) · The 109th Form (Parashurama VII)
-**West:** The War Against Sand Itself (Mrigatrishna) · The Fleet of the Drowned (Sagaradeva) · Two Lions, One Throne (Simhavikrama) · The War of Brother and Sister (Shivagati)
+**West:** The War Against Sand Itself (Mrigatrishna) · The Fleet of the Drowned (Sagaradeva) · Two Lions, One Throne (Simhavikrama) · The War of Two Brothers (Shivagati)
 
 ---
 
@@ -41,8 +41,8 @@
 ### B. Threads that must be planted in Chapter 1 (for later payoff)
 - **"What is read aloud cannot be burned"** (*The Snow Library*) = the literal cure for the **Maw** in Ch 4. This is the volume's thematic root — keep it sacred.
 - **The Maha-Adhipati seed:** Krishnadevaraya-Bhrata and his villain-twin Bhoomi-Takshaka; the orphan **Hampi-of-the-Bronze**.
-- **Krishnaveni's bond** to the future king — her death is named first inside the Maw (Ch4).
-- **The Goan gaur migration** (*Fleet of the Drowned* → *Two Lions* / *Brother and Sister*) fuses the West.
+- **Krishnaveni's bond** to the future king — his death is named first inside the Maw (Ch4).
+- **The Goan gaur migration** (*Fleet of the Drowned* → *Two Lions* / *Two Brothers*) fuses the West.
 - **Krodha** of Sikkim (plant in *The Monk…*) → a Maw-Herald who walks *back into the Maw* (Ch4).
 - **Sutrakara** (plant in *The Twelve-Move War*) → the youngest at the Sanctuary; poisoned in Ch4.
 - **The "Pause"** (plant in *The Last Dance of the Sangai*) → Moirangthem's dissent at the Sanctuary.

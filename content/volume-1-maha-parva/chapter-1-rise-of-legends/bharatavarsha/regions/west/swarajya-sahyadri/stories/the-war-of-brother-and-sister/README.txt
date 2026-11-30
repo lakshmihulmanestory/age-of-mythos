@@ -1,5 +1,5 @@
-The War of Brother and Sister
-=============================
+The War of Two Brothers
+=======================
 
 HOW TO EDIT THIS STORY  (no computer knowledge needed):
 

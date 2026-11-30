@@ -1,5 +1,5 @@
 # Deep-Dive — *The War Against Grief Itself*
-**Kingdom:** Kalinga-Chakra (Odisha) · **Region:** East · **Hero:** Jagannathi (builder-queen) · **Villain:** Kalinga-Yama (the walking grief of 100,000 dead)
+**Kingdom:** Kalinga-Chakra (Odisha) · **Region:** East · **Hero:** Jagannathi (builder-king) · **Villain:** Kalinga-Yama (the walking grief of 100,000 dead)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -13,19 +13,19 @@
 | Intelligence / strategy | 8 | Solves grief as an engineering/design problem |
 | Creativity / originality | 10 | The Wheel of Remembrance; grief-blade that floods sorrow |
 | Real-world connection | 10 | Ashoka & the Kalinga War, Konark Sun Temple, Jagannath |
-| Mother sentiment | 6 | Her twin daughters; mothers carving the dead's names |
+| Mother sentiment | 6 | His twin daughters; mothers carving the dead's names |
 | Father sentiment | 3 | Underused |
 | Family / sibling bonding | 7 | The twin daughters (one may seal/free Kalinga-Yama) |
-| Volume interconnection | 9 | East cluster; her line → Jagannath-Bandhu (Ch3–4 Dominant) |
+| Volume interconnection | 9 | East cluster; his line → Jagannath-Bandhu (Ch3–4 Dominant) |
 | Film / visual potential | 9 | The great stone wheel, names carved by thousands, rollers tumbling |
 | Publish-readiness | 7 | Thematically rich; needs more scenes & a ticking clock |
 
 ### 2. Cast (depth & web)
-- **Jagannathi** — builder-queen; sees wounds, not enemies.
+- **Jagannathi** — builder-king; sees wounds, not enemies.
 - **Kalinga-Yama** — the concentrated grief of the Kalinga War.
-- **Her twin daughters** — one untattooed; key/lock to his power.
+- **Jagannathi's twin daughters** — one untattooed; key/lock to his power.
 - **The families of Odisha** — chorus carving their own dead.
-- *Gaps:* a **father/husband** figure; a sceptic who wants Kalinga-Yama destroyed.
+- *Gaps:* a **mother/wife** figure; a sceptic who wants Kalinga-Yama destroyed.
 
 ### 3. What to Add (publishable & filmable)
 - A **rival faction** that demands they *kill* the grief, not heal it — gives conflict.
@@ -42,7 +42,7 @@ Kalinga War (261 BCE) & Ashoka's edicts · Konark Sun Temple wheels · Jagannath
 - [ ] Develop the **twin daughters** (names, arcs, the choice)
 - [ ] Add a **deadline/ticking clock** to the wheel's completion
 - [ ] One **defensive battle** scene (grief flooding a town)
-- [ ] Add a **father/husband** thread
+- [ ] Add a **mother/wife** thread
 - [ ] Connect explicitly to **Ashoka** (relic/lineage)
 - [ ] **Volume link:** plant Jagannath-Bandhu / East-cluster seed
 - [ ] Polish to ~6,000 words

@@ -9,9 +9,9 @@ window.HEROES = [
     region: "south",
     hero: {
       name: "Krishnaveni",
-      gender: "female",
-      title: "The River's Daughter",
-      epithet: "She Who Runs Like the Wind",
+      gender: "male",
+      title: "The River's Son",
+      epithet: "He Who Runs Like the Wind",
       age: 24
     },
     animal: {
@@ -21,21 +21,21 @@ window.HEROES = [
     },
     tattoo: {
       stages: [
-        { level: 1, name: "Hoofprint", milestone: "Outran a wildfire at age 10 to warn her village" },
+        { level: 1, name: "Hoofprint", milestone: "Outran a wildfire at age 10 to warn his village" },
         { level: 2, name: "Foreleg", milestone: "Defeated three river pirates single-handedly" },
         { level: 3, name: "Half Body", milestone: "Won the River Crossing trial against 200 warriors" },
         { level: 4, name: "Full Body", milestone: "United the five Telugu clans under one banner" }
       ],
       currentLevel: 4
     },
-    appearance: "Tall and lean with dark skin that gleams like polished river stone. Her hair is braided with freshwater pearls and indigo thread. She wears a battle-saree of deep blue silk with golden Kalamkari borders, and her eyes reflect moonlight like the Krishna River at dusk.",
-    personality: "Fiercely loyal and impossibly calm under pressure. She speaks rarely, but every word lands like an arrow. Known for reading terrain the way poets read verse — instinctively, completely. Her flaw is a ruthless pragmatism that sometimes sacrifices individuals for the greater good.",
-    fightingStyle: "Dual-wielding curved Urumi whip-swords, mimicking the blackbuck's zigzag evasion pattern. She never stands still in combat — opponents describe fighting her as trying to catch flowing water.",
+    appearance: "Tall and lean with dark skin that gleams like polished river stone. His hair is tied back in a warrior's knot with indigo thread, a strand of freshwater pearls at his throat. He wears a battle-dhoti and angavastram of deep blue silk with golden Kalamkari borders, and his eyes reflect moonlight like the Krishna River at dusk.",
+    personality: "Fiercely loyal and impossibly calm under pressure. He speaks rarely, but every word lands like an arrow. Known for reading terrain the way poets read verse — instinctively, completely. His flaw is a ruthless pragmatism that sometimes sacrifices individuals for the greater good.",
+    fightingStyle: "Dual-wielding curved Urumi whip-swords, mimicking the blackbuck's zigzag evasion pattern. He never stands still in combat — opponents describe fighting him as trying to catch flowing water.",
     weapon: "Twin Urumi whip-swords named Vega and Tara",
     backstory: {
       timespan: "200 years",
-      summary: "Born during the Great Drought when the Krishna River ran dry for the first time in living memory. Her birth coincided with the river's miraculous return — the elders saw her as the river's human vessel. She grew up navigating the treacherous river trade routes, learning to read currents and people with equal skill. By 18, she controlled the most vital trade artery in the south.",
-      familyDrama: "Her grandmother Yamunai was once the most celebrated warrior in Andhra Pradesh, but she secretly sold river navigation maps to enemy kingdoms for gold. When the betrayal was discovered, the family was exiled. Krishnaveni spent her childhood in disgrace, driven by the need to restore her family's honor. She has never forgiven her grandmother, who still lives in exile.",
+      summary: "Born during the Great Drought when the Krishna River ran dry for the first time in living memory. His birth coincided with the river's miraculous return — the elders saw him as the river's human vessel. He grew up navigating the treacherous river trade routes, learning to read currents and people with equal skill. By 18, he controlled the most vital trade artery in the south.",
+      familyDrama: "His grandmother Yamunai was once the most celebrated warrior in Andhra Pradesh, but Yamunai secretly sold river navigation maps to enemy kingdoms for gold. When the betrayal was discovered, the family was exiled. Krishnaveni spent his childhood in disgrace, driven by the need to restore his family's honor. He has never forgiven his grandmother, who still lives in exile.",
       origin: "The Krishnaveni clan has guarded the river crossings of the Krishna and Godavari for two centuries. They believe the river speaks to those pure enough to listen."
     },
     colors: { primary: "#44ff88", background: "#003a1a", text: "#aaffcc" }
@@ -83,9 +83,9 @@ window.HEROES = [
     region: "south",
     hero: {
       name: "Kurinjiselvi",
-      gender: "female",
+      gender: "male",
       title: "The Mountain Bloom",
-      epithet: "She Who Flowers Once in Twelve Years",
+      epithet: "He Who Flowers Once in Twelve Years",
       age: 28
     },
     animal: {
@@ -102,14 +102,14 @@ window.HEROES = [
       ],
       currentLevel: 4
     },
-    appearance: "Compact and muscular with calloused hands from a lifetime of climbing. Her dark hair is cut short and practical. Her skin is weathered bronze from mountain sun and wind. She wears armor fashioned from mountain goat hide, reinforced with Nilgiri iron, and carries herself with the quiet confidence of someone who has never fallen.",
-    personality: "Patient as stone and twice as stubborn. Kurinjiselvi speaks in the Tamil of the hill tribes — poetic, precise, and laden with nature metaphors. She has an uncanny ability to wait for the perfect moment to act. Her weakness is pride — she refuses help even when she desperately needs it.",
+    appearance: "Compact and muscular with calloused hands from a lifetime of climbing. His dark hair is cut short and practical. His skin is weathered bronze from mountain sun and wind. He wears armor fashioned from mountain goat hide, reinforced with Nilgiri iron, and carries himself with the quiet confidence of someone who has never fallen.",
+    personality: "Patient as stone and twice as stubborn. Kurinjiselvi speaks in the Tamil of the hill tribes — poetic, precise, and laden with nature metaphors. He has an uncanny ability to wait for the perfect moment to act. His weakness is pride — he refuses help even when he desperately needs it.",
     fightingStyle: "Mountain combat specialist. Uses the terrain itself as a weapon — rockslides, narrow passes, high-ground advantage. Fights with a style that mimics the Nilgiri Tahr's ability to navigate impossibly steep surfaces.",
     weapon: "A crescent-bladed staff called Kurinji, named after the flower that blooms once every twelve years",
     backstory: {
       timespan: "1000 years",
-      summary: "The Tamil mountains have produced warriors for a millennium. Kurinjiselvi was born during a rare bloom of the Kurinji flower — an event that occurs once every twelve years and covers the mountains in purple. The shamans declared her destined. She was raised by the hill tribes in complete isolation, learning the mountain's language before she learned human speech.",
-      familyDrama: "Her father was a lowland merchant who fell in love with a hill-tribe woman. The tribes considered the union forbidden — mountain blood should not mix with plains blood. When Kurinjiselvi was born, her father was banished. She has never met him, though he sends gifts every year through intermediaries. She always returns them unopened.",
+      summary: "The Tamil mountains have produced warriors for a millennium. Kurinjiselvi was born during a rare bloom of the Kurinji flower — an event that occurs once every twelve years and covers the mountains in purple. The shamans declared him destined. He was raised by the hill tribes in complete isolation, learning the mountain's language before he learned human speech.",
+      familyDrama: "His father was a lowland merchant who fell in love with a hill-tribe woman. The tribes considered the union forbidden — mountain blood should not mix with plains blood. When Kurinjiselvi was born, his father was banished. Kurinjiselvi has never met him, though he sends gifts every year through intermediaries. He always returns them unopened.",
       origin: "The Kurinji line traces back to the Sangam-era warriors who believed the mountains were sleeping gods, and their sacred Tahr were the gods' messengers."
     },
     colors: { primary: "#44ff88", background: "#003a1a", text: "#aaffcc" }
@@ -157,9 +157,9 @@ window.HEROES = [
     region: "south",
     hero: {
       name: "Tungabhadra",
-      gender: "female",
-      title: "The River Queen",
-      epithet: "Mother of the Southern Fortress",
+      gender: "male",
+      title: "The River King",
+      epithet: "Father of the Southern Fortress",
       age: 35
     },
     animal: {
@@ -176,25 +176,25 @@ window.HEROES = [
       ],
       currentLevel: 4
     },
-    appearance: "Broad-shouldered and tall, with warm brown skin and kind eyes that harden to granite in battle. She wears ornate gold jewelry in the Vijayanagara style — arm bands, anklets, and a distinctive forehead chain. Her battle armor is bronze-plated, shaped to echo an elephant's thick hide, and she braids jasmine flowers into her hair even before combat.",
-    personality: "The most beloved of the southern heroes. Tungabhadra leads through love rather than fear — her warriors would die for her not because she commands it, but because she would die for them first. She is a master strategist who prefers building to destroying. Her flaw is that she trusts too deeply, and has been betrayed more than once.",
-    fightingStyle: "Fights like an elephant charges — slow to anger, but when she moves, nothing stops her. Uses a combination of wrestling and weapon combat. She can read the battlefield the way elephants read the earth — through vibrations, sensing movement before she sees it.",
+    appearance: "Broad-shouldered and tall, with warm brown skin and kind eyes that harden to granite in battle. He wears gold in the Vijayanagara style — armlets, a heavy kanthi necklace, and the brocade kullayi cap. His battle armor is bronze-plated, shaped to echo an elephant's thick hide, and he keeps the kullayi on his head even into combat.",
+    personality: "The most beloved of the southern heroes. Tungabhadra leads through love rather than fear — his warriors would die for him not because he commands it, but because he would die for them first. He is a master strategist who prefers building to destroying. His flaw is that he trusts too deeply, and has been betrayed more than once.",
+    fightingStyle: "Fights like an elephant charges — slow to anger, but when he moves, nothing stops him. Uses a combination of wrestling and weapon combat. He can read the battlefield the way elephants read the earth — through vibrations, sensing movement before he sees it.",
     weapon: "A war mace called Gajadanda — the Elephant's Trunk — topped with a bronze elephant head",
     backstory: {
       timespan: "600 years",
-      summary: "Born on the banks of the Tungabhadra River during a rare alignment of planets that the astrologers called 'The Elephant's Eye.' She was raised in the ruins of the Vijayanagara Empire, playing among fallen pillars and broken statues of gods. Her defining moment came when her expedition team tracked the cunning king cobras of the Western Ghats deep into the forest — the snakes kept disappearing into the earth. They discovered a hidden tunnel system leading to a massive ancient temple, buried for centuries and guarded by colonies of serpents. Inside, they found inscriptions in a forgotten script and two artifacts — one bearing a serpent sigil of devastating power. The temple had been deliberately buried by an ancient civilization to hide it from a monster kingdom that sought its golden treasures. Tungabhadra's discovery of this lost temple — and her decision to protect it rather than plunder it — earned her the full-body mark.",
-      familyDrama: "Her mother was the previous champion who died defending the kingdom from a western invasion. Tungabhadra was only seven. She was raised by her mother's elephant companion — literally growing up in the herd. When she finally returned to human society at fifteen, she understood elephants better than people. The underground temple discovery complicated everything — a monster faction emerged seeking the artifacts, and Tungabhadra had to fight a war both above ground and below, protecting the buried temple while keeping its secrets from those who would weaponize them.",
+      summary: "Born on the banks of the Tungabhadra River during a rare alignment of planets that the astrologers called 'The Elephant's Eye.' He was raised in the ruins of the Vijayanagara Empire, playing among fallen pillars and broken statues of gods. His defining moment came when his expedition team tracked the cunning king cobras of the Western Ghats deep into the forest — the snakes kept disappearing into the earth. They discovered a hidden tunnel system leading to a massive ancient temple, buried for centuries and guarded by colonies of serpents. Inside, they found inscriptions in a forgotten script and two artifacts — one bearing a serpent sigil of devastating power. The temple had been deliberately buried by an ancient civilization to hide it from a monster kingdom that sought its golden treasures. Tungabhadra's discovery of this lost temple — and his decision to protect it rather than plunder it — earned him the full-body mark.",
+      familyDrama: "His mother was the previous champion who died defending the kingdom from a western invasion. Tungabhadra was only seven. He was raised by his mother's elephant companion — literally growing up in the herd. When he finally returned to human society at fifteen, he understood elephants better than people. The underground temple discovery complicated everything — a monster faction emerged seeking the artifacts, and Tungabhadra had to fight a war both above ground and below, protecting the buried temple while keeping its secrets from those who would weaponize them.",
       origin: "The Tungabhadra line claims descent from the builders of the original Vijayanagara Empire — not the kings, but the architects and engineers who raised the city from nothing. The discovery of the buried temple suggests their ancestors knew of this hidden place and built Vijayanagara as a decoy to draw attention away from the real treasure beneath the Western Ghats."
     },
     extendedStory: {
       title: "The Buried Temple of the Western Ghats",
       chapters: [
         "In the thick forests of the Western Ghats, where sunlight barely penetrates the canopy, Tungabhadra's scouts reported something strange — the great king cobras were vanishing. Not dying, not migrating. Vanishing. One by one, the largest snakes in the forest were slithering toward a specific point and disappearing into the earth.",
-        "She assembled a team of trackers and descended into the forest. For days they followed the snake trails, cameras mounted on their equipment. Each time they found a snake, it would lead them deeper before vanishing at the same spot — a barely visible fissure in the rock at the base of an ancient tree.",
+        "He assembled a team of trackers and descended into the forest. For days they followed the snake trails, cameras mounted on their equipment. Each time they found a snake, it would lead them deeper before vanishing at the same spot — a barely visible fissure in the rock at the base of an ancient tree.",
         "They dug. What they found was not a burrow but a tunnel — ancient, carved with precision, descending at a gentle angle into darkness. The air that rose from it was warm and carried the scent of sandalwood, impossibly, from deep underground.",
         "The experts went in first. After hours of descent, the tunnel opened into a vast cavern — and there, preserved in perfect darkness for centuries, stood a temple of breathtaking beauty. Its walls were covered in gold leaf. Its pillars were carved with scenes from an unknown mythology. And every surface crawled with snakes — hundreds of them, the guardians of this buried sanctuary.",
         "Two artifacts were found at the temple's heart. One was a stone tablet bearing a serpent sigil of immense power — it hummed when touched, and the snakes grew agitated in its presence. The other was a broken inscription that told the temple's story: a great civilization had built it, a monster kingdom had come to destroy them and seize its power, and in their final hour, the people had buried everything — temple, treasures, knowledge — and set the snakes to guard it forever.",
-        "Tungabhadra made the decision that defined her: she sealed the tunnel. The artifacts were too dangerous, the knowledge too powerful. She stationed her most trusted warriors at the entrance, disguised as forest rangers, and let the snakes continue their eternal vigil. The monster kingdom's descendants still search for the temple. They will never find it."
+        "Tungabhadra made the decision that defined him: he sealed the tunnel. The artifacts were too dangerous, the knowledge too powerful. He stationed his most trusted warriors at the entrance, disguised as forest rangers, and let the snakes continue their eternal vigil. The monster kingdom's descendants still search for the temple. They will never find it."
       ]
     },
     colors: { primary: "#44ff88", background: "#003a1a", text: "#aaffcc" }
@@ -207,7 +207,7 @@ window.HEROES = [
     region: "west",
     hero: {
       name: "Shivagati",
-      gender: "female",
+      gender: "male",
       title: "The Mountain Dancer",
       epithet: "Fortress of the Western Ghats",
       age: 27
@@ -226,14 +226,14 @@ window.HEROES = [
       ],
       currentLevel: 4
     },
-    appearance: "Small and compact with explosive energy coiled in every muscle. Her hair is a wild cascade of dark curls streaked with the russet-orange of the giant squirrel. She wears light, flexible armor dyed in the malabar squirrel's distinctive tri-color — maroon, orange, and cream. Her face is sharp-featured with mischievous eyes.",
-    personality: "Irrepressible, chaotic, and brilliant. Shivagati treats fortress walls like jungle canopy — obstacles to leap over, not barriers. She laughs in combat and sings while climbing. Beneath the chaos is a fierce tactical mind that sees paths others miss. Her flaw is recklessness — she acts before thinking and trusts her reflexes to save her.",
-    fightingStyle: "Extreme vertical combat. She fights in three dimensions — running up walls, leaping between pillars, swinging from ropes. Her style mirrors the giant squirrel's arboreal acrobatics. Opponents find it nearly impossible to land a hit on someone who is never where she was a moment ago.",
+    appearance: "Small and compact with explosive energy coiled in every muscle. His hair is a wild cascade of dark curls streaked with the russet-orange of the giant squirrel. He wears light, flexible armor dyed in the malabar squirrel's distinctive tri-color — maroon, orange, and cream. His face is sharp-featured with mischievous eyes.",
+    personality: "Irrepressible, chaotic, and brilliant. Shivagati treats fortress walls like jungle canopy — obstacles to leap over, not barriers. He laughs in combat and sings while climbing. Beneath the chaos is a fierce tactical mind that sees paths others miss. His flaw is recklessness — he acts before thinking and trusts his reflexes to save him.",
+    fightingStyle: "Extreme vertical combat. He fights in three dimensions — running up walls, leaping between pillars, swinging from ropes. His style mirrors the giant squirrel's arboreal acrobatics. Opponents find it nearly impossible to land a hit on someone who is never where he was a moment ago.",
     weapon: "A pair of climbing hooks called Vanara (Monkeys) that double as slashing weapons",
     backstory: {
       timespan: "350 years",
-      summary: "Born in a tiny village clinging to the side of a cliff in the Western Ghats. The village had no roads — every journey required climbing. Shivagati could climb before she could walk. She discovered the giant squirrel colonies that lived in the upper canopy and spent years among them, learning their impossible acrobatics. When bandits attacked her village, she used the canopy itself as a battlefield.",
-      familyDrama: "Her elder brother Ranveer was the expected champion — stronger, bigger, a traditional warrior. When Shivagati's tattoo grew faster than his, it shattered him. He left Maharashtra and now serves as a mercenary in the northern kingdoms, nursing a bitter rivalry. They have not spoken in five years, but family spies report he is gathering power.",
+      summary: "Born in a tiny village clinging to the side of a cliff in the Western Ghats. The village had no roads — every journey required climbing. Shivagati could climb before he could walk. He discovered the giant squirrel colonies that lived in the upper canopy and spent years among them, learning their impossible acrobatics. When bandits attacked his village, he used the canopy itself as a battlefield.",
+      familyDrama: "His elder brother Ranveer was the expected champion — stronger, bigger, a traditional warrior. When Shivagati's tattoo grew faster than his, it shattered him. He left Maharashtra and now serves as a mercenary in the northern kingdoms, nursing a bitter rivalry. They have not spoken in five years, but family spies report he is gathering power.",
       origin: "The Shivagati clan are the traditional fort-keepers of Maharashtra — they maintain and defend the network of hill forts that are the kingdom's true strength."
     },
     colors: { primary: "#ff8c00", background: "#3a1a00", text: "#ffd580" }
@@ -318,9 +318,9 @@ window.HEROES = [
     region: "west",
     hero: {
       name: "Mrigatrishna",
-      gender: "female",
+      gender: "male",
       title: "The Desert Mirage",
-      epithet: "She Who Cannot Be Caught",
+      epithet: "He Who Cannot Be Caught",
       age: 26
     },
     animal: {
@@ -330,21 +330,21 @@ window.HEROES = [
     },
     tattoo: {
       stages: [
-        { level: 1, name: "Hoofprint", milestone: "Survived three days alone in the Thar Desert at age 8 after a sandstorm separated her from her caravan" },
+        { level: 1, name: "Hoofprint", milestone: "Survived three days alone in the Thar Desert at age 8 after a sandstorm separated him from his caravan" },
         { level: 2, name: "Foreleg", milestone: "Tricked a warlord into surrendering by making him believe his own fortress was besieged" },
         { level: 3, name: "Half Body", milestone: "Won the Mirage Tournament without fighting a single opponent — all surrendered or disqualified themselves" },
         { level: 4, name: "Full Body", milestone: "Ended a water war between desert kingdoms through an elaborate deception that made both sides believe they had won" }
       ],
       currentLevel: 4
     },
-    appearance: "Slender and elusive, with sand-colored skin that seems to shimmer in heat. Her eyes are the amber-gold of desert dusk. She wears flowing desert robes that shift color in different light — an ancestral fabric technique. Her face is often veiled, and even her allies are unsure what she truly looks like, as she employs body doubles.",
-    personality: "Mrigatrishna is a trickster-hero. She won every advancement not through strength but through intelligence, deception, and psychological warfare. She finds brute force distasteful and considers direct combat a failure of imagination. Her flaw is a growing disconnection from reality — she has worn so many masks that she is losing track of who she truly is.",
-    fightingStyle: "Deception-based combat. Smoke bombs, mirrors, decoys, misdirection. She fights like a mirage — you see her where she isn't, and by the time you realize, the knife is already at your throat. In the rare moments she fights directly, she uses the chinkara's explosive speed to strike and vanish.",
+    appearance: "Slender and elusive, with sand-colored skin that seems to shimmer in heat. His eyes are the amber-gold of desert dusk. He wears a flowing saffron angarkha that shifts color in different light — an ancestral fabric technique. His face is often hidden behind the tail of his vermillion safa, and even his allies are unsure what he truly looks like, as he employs body doubles.",
+    personality: "Mrigatrishna is a trickster-hero. He won every advancement not through strength but through intelligence, deception, and psychological warfare. He finds brute force distasteful and considers direct combat a failure of imagination. His flaw is a growing disconnection from reality — he has worn so many masks that he is losing track of who he truly is.",
+    fightingStyle: "Deception-based combat. Smoke bombs, mirrors, decoys, misdirection. He fights like a mirage — you see him where he isn't, and by the time you realize, the knife is already at your throat. In the rare moments he fights directly, he uses the chinkara's explosive speed to strike and vanish.",
     weapon: "A mirrored dagger called Maru-Maya (Desert Illusion) and a pouch of alchemical smoke powders",
     backstory: {
       timespan: "700 years",
-      summary: "The Mrigatrishna line began with a spy, not a warrior. Seven centuries ago, a desert nomad woman infiltrated an invading army by disguising herself as a camp follower and fed intelligence to the Rajasthani defense. The family has served as the kingdom's intelligence arm ever since. The current Mrigatrishna was identified as a prodigy of deception at age five, when she convinced her entire village that a sandstorm was coming — there was no storm, but the village's evacuation revealed a nest of scorpions that would have killed dozens.",
-      familyDrama: "She was raised by her aunt after her parents were killed by a rival spy network. The aunt trained her mercilessly — but Mrigatrishna recently discovered that her aunt orchestrated her parents' deaths to gain control of the family's spy network. She is now engaged in a shadow war with the woman who raised her.",
+      summary: "The Mrigatrishna line began with a spy, not a warrior. Seven centuries ago, a desert nomad woman infiltrated an invading army by disguising herself as a camp follower and fed intelligence to the Rajasthani defense. The family has served as the kingdom's intelligence arm ever since. The current Mrigatrishna was identified as a prodigy of deception at age five, when he convinced his entire village that a sandstorm was coming — there was no storm, but the village's evacuation revealed a nest of scorpions that would have killed dozens.",
+      familyDrama: "He was raised by his aunt after his parents were killed by a rival spy network. The aunt trained him mercilessly — but Mrigatrishna recently discovered that his aunt orchestrated his parents' deaths to gain control of the family's spy network. He is now engaged in a shadow war with the woman who raised him.",
       origin: "The Desert Mirage clan are nomads who follow the chinkara herds across the Thar, living in the spaces between kingdoms where no one thinks to look."
     },
     colors: { primary: "#ff8c00", background: "#3a1a00", text: "#ffd580" }
@@ -357,7 +357,7 @@ window.HEROES = [
     region: "east",
     hero: {
       name: "Sundarvani",
-      gender: "female",
+      gender: "male",
       title: "The Sundarban's Voice",
       epithet: "Whisperer of Tides",
       age: 29
@@ -376,14 +376,14 @@ window.HEROES = [
       ],
       currentLevel: 4
     },
-    appearance: "Wiry and compact with skin tanned to a warm brown by sun and salt water. Her hair is kept in tight functional braids. Her eyes are a startling green — a rare trait in her family line said to come from the fishing cat's bond. She wears practical clothing adapted for water and mud, with waterproof boots and a hooded mangrove-fiber cloak.",
-    personality: "Quiet, observant, and extraordinarily patient. Sundarvani can sit motionless for hours waiting for the right moment — like the fishing cat watching the water's surface. She is the de facto diplomat of the eastern heroes because she listens more than she speaks. Her flaw is emotional detachment; she sometimes treats people like chess pieces.",
-    fightingStyle: "Ambush and water combat. She fights best in swamps, rivers, and coastal environments. Like the fishing cat, she can strike from water with explosive speed. She uses the tide and terrain to trap opponents and prefers ending fights before they begin through superior positioning.",
+    appearance: "Wiry and compact with skin tanned to a warm brown by sun and salt water. His hair is cropped close and functional. His eyes are a startling green — a rare trait in his family line said to come from the fishing cat's bond. He wears practical clothing adapted for water and mud, with waterproof boots and a hooded mangrove-fiber cloak.",
+    personality: "Quiet, observant, and extraordinarily patient. Sundarvani can sit motionless for hours waiting for the right moment — like the fishing cat watching the water's surface. He is the de facto diplomat of the eastern heroes because he listens more than he speaks. His flaw is emotional detachment; he sometimes treats people like chess pieces.",
+    fightingStyle: "Ambush and water combat. He fights best in swamps, rivers, and coastal environments. Like the fishing cat, he can strike from water with explosive speed. He uses the tide and terrain to trap opponents and prefers ending fights before they begin through superior positioning.",
     weapon: "A retractable spear-net combination called Jal-Jaal (Water Web)",
     backstory: {
       timespan: "300 years",
-      summary: "Born on a houseboat in the deepest part of the Sundarbans, where the mangrove roots are so thick that sunlight never reaches the water. Her family are the traditional guardians of the mangrove ecosystem. She was the smallest child in her village but showed an uncanny ability to communicate with the mangrove wildlife from infancy.",
-      familyDrama: "Her mother chose the mangroves over her children, disappearing into the deepest swamps to commune with the fishing cats and never returning. Sundarvani was raised by her grandmother, who warned her that the bond with the animal could consume you if you let it. Sundarvani feels the pull of the wild growing stronger each year and fears she will follow her mother's path.",
+      summary: "Born on a houseboat in the deepest part of the Sundarbans, where the mangrove roots are so thick that sunlight never reaches the water. His family are the traditional guardians of the mangrove ecosystem. He was the smallest child in his village but showed an uncanny ability to communicate with the mangrove wildlife from infancy.",
+      familyDrama: "His mother chose the mangroves over her children, disappearing into the deepest swamps to commune with the fishing cats and never returning. Sundarvani was raised by his grandmother, who warned him that the bond with the animal could consume you if you let it. Sundarvani feels the pull of the wild growing stronger each year and fears he will follow his mother's path.",
       origin: "The Sundarvani clan are the Mangrove Keepers — amphibious people who live between land and water, belonging fully to neither."
     },
     colors: { primary: "#44aaff", background: "#001a3a", text: "#aaddff" }
@@ -394,9 +394,9 @@ window.HEROES = [
     region: "east",
     hero: {
       name: "Jagannathi",
-      gender: "female",
+      gender: "male",
       title: "The Wheel Keeper",
-      epithet: "She Who Moves the Unmovable",
+      epithet: "He Who Moves the Unmovable",
       age: 32
     },
     animal: {
@@ -413,14 +413,14 @@ window.HEROES = [
       ],
       currentLevel: 4
     },
-    appearance: "Tall and powerfully built with the endurance of an ox. Her skin is a deep brown, and she wears her hair oiled and coiled atop her head in the Odia style. She favors the traditional Sambalpuri saree even in combat, its geometric patterns serving as a form of identity. Her hands are rough from years of masonry and construction.",
-    personality: "A builder, not a destroyer. Jagannathi believes true strength is measured by what you create, not what you tear down. She is deeply spiritual, drawing strength from Odisha's temple traditions. She is stubbornly non-violent by preference, but when pushed, her fury is legendary. Her flaw is a tendency to take on too much — she cannot delegate because she believes no one else will do the work properly.",
-    fightingStyle: "Uses her immense physical endurance to outlast opponents. She doesn't need to be the fastest or strongest — she simply never stops. Like the sambar deer, she can run for days without rest. In direct combat, she uses a spinning fighting style inspired by the turning of chariot wheels.",
+    appearance: "Tall and powerfully built with the endurance of an ox. His skin is a deep brown, and he wears his hair oiled and tied in a topknot in the Odia style. He favors the traditional Sambalpuri ikat dhoti even in combat, its geometric patterns serving as a form of identity. His hands are rough from years of masonry and construction.",
+    personality: "A builder, not a destroyer. Jagannathi believes true strength is measured by what you create, not what you tear down. He is deeply spiritual, drawing strength from Odisha's temple traditions. He is stubbornly non-violent by preference, but when pushed, his fury is legendary. His flaw is a tendency to take on too much — he cannot delegate because he believes no one else will do the work properly.",
+    fightingStyle: "Uses his immense physical endurance to outlast opponents. He doesn't need to be the fastest or strongest — he simply never stops. Like the sambar deer, he can run for days without rest. In direct combat, he uses a spinning fighting style inspired by the turning of chariot wheels.",
     weapon: "A massive wheel-shaped chakram called Ratha — sharp enough to cut stone",
     backstory: {
       timespan: "500 years",
-      summary: "Born into the family that maintains the great chariots of Puri. Her ancestors built the Sun Temple at Konark. She was raised with stone dust in her lungs and a hammer in her hand. She sees the world as something to be built and improved, and her trials were all feats of construction and endurance rather than destruction.",
-      familyDrama: "Her twin daughters, born three years ago, both show signs of the tattoo — but neither is a sambar-bond. One shows elephant markers, the other a peacock. The elders say this means the kingdom is splitting. Jagannathi refuses to believe it but cannot explain the anomaly. It keeps her up at night.",
+      summary: "Born into the family that maintains the great chariots of Puri. His ancestors built the Sun Temple at Konark. He was raised with stone dust in his lungs and a hammer in his hand. He sees the world as something to be built and improved, and his trials were all feats of construction and endurance rather than destruction.",
+      familyDrama: "His twin daughters, born three years ago, both show signs of the tattoo — but neither is a sambar-bond. One shows elephant markers, the other a peacock. The elders say this means the kingdom is splitting. Jagannathi refuses to believe it but cannot explain the anomaly. It keeps him up at night.",
       origin: "The Jagannathi line are the Chariot Builders — they believe that the universe itself is a wheel, and their duty is to keep it turning."
     },
     colors: { primary: "#44aaff", background: "#001a3a", text: "#aaddff" }
@@ -544,7 +544,7 @@ window.HEROES = [
     region: "north",
     hero: {
       name: "Kasturika",
-      gender: "female",
+      gender: "male",
       title: "The Musk Bearer",
       epithet: "Scent of the Himalayas",
       age: 23
@@ -559,19 +559,19 @@ window.HEROES = [
         { level: 1, name: "Hoofprint", milestone: "Found a lost expedition in a blizzard by following musk deer trails at age 11" },
         { level: 2, name: "Foreleg", milestone: "Dismantled a poaching ring that was hunting musk deer to extinction" },
         { level: 3, name: "Half Body", milestone: "Crossed the Nanda Devi sanctuary solo during the dead of winter" },
-        { level: 4, name: "Full Body", milestone: "Negotiated the Mountain Treaty between warring hill clans using a lost sacred text she discovered in an ice cave" }
+        { level: 4, name: "Full Body", milestone: "Negotiated the Mountain Treaty between warring hill clans using a lost sacred text he discovered in an ice cave" }
       ],
       currentLevel: 4
     },
-    appearance: "Small and lithe with the ethereal beauty of a snow-covered peak at dawn. Her skin is pale olive, flushed pink from mountain winds. Her eyes are dark and enormous in a fine-boned face. She wears layers of Garhwali wool in deep purples and whites, and always carries a small pouch of mountain herbs whose scent precedes her.",
-    personality: "Mysterious and elusive. Kasturika appears and disappears like mist on the mountains. She speaks in riddles and parables drawn from mountain folklore. Despite her youth, she possesses wisdom that seems beyond her years — some say the musk deer bond gives her access to the mountain's ancient memory. Her flaw is isolation — she finds human company exhausting and disappears for months at a time.",
-    fightingStyle: "Evasion and environmental mastery. She never fights where she can be seen. In mountain terrain, she is practically invisible — using snow, fog, and altitude to exhaust and disorient opponents. Her musk deer bond gives her supernatural agility on ice and rock.",
+    appearance: "Small and lithe with the ethereal beauty of a snow-covered peak at dawn. His skin is pale olive, flushed pink from mountain winds. His eyes are dark and enormous in a fine-boned face. He wears layers of Garhwali wool in deep purples and whites, and always carries a small pouch of mountain herbs whose scent precedes him.",
+    personality: "Mysterious and elusive. Kasturika appears and disappears like mist on the mountains. He speaks in riddles and parables drawn from mountain folklore. Despite his youth, he possesses wisdom that seems beyond his years — some say the musk deer bond gives him access to the mountain's ancient memory. His flaw is isolation — he finds human company exhausting and disappears for months at a time.",
+    fightingStyle: "Evasion and environmental mastery. He never fights where he can be seen. In mountain terrain, he is practically invisible — using snow, fog, and altitude to exhaust and disorient opponents. His musk deer bond gives him supernatural agility on ice and rock.",
     weapon: "A thin, curved mountain knife called Kasturi-Khanjar and a blowpipe with tranquilizing darts",
     backstory: {
       timespan: "200 years",
-      summary: "Born in a tiny village above the tree line, accessible only three months of the year. Her people are the last true mountain hermits — they do not trade, do not fight, and do not descend unless the mountains demand it. Kasturika broke with tradition when she sensed (through her deer bond) that something terrible was approaching from beyond the sky.",
-      familyDrama: "She is the last of her family line. Her parents and siblings were killed in an avalanche when she was fourteen. She survived only because the musk deer herd led her to a cave moments before the snow wall hit. She carries survivor's guilt and a conviction that she was saved for a specific purpose she has not yet discovered.",
-      origin: "Her ancestors were the original Himalayan hermits who chose the mountains over civilization two centuries ago, believing that closeness to the peaks brought closeness to the gods."
+      summary: "Born in a tiny village above the tree line, accessible only three months of the year. His people are the last true mountain hermits — they do not trade, do not fight, and do not descend unless the mountains demand it. Kasturika broke with tradition when he sensed (through his deer bond) that something terrible was approaching from beyond the sky.",
+      familyDrama: "He is the last of his family line. His parents and siblings were killed in an avalanche when he was fourteen. He survived only because the musk deer herd led him to a cave moments before the snow wall hit. He carries survivor's guilt and a conviction that he was saved for a specific purpose he has not yet discovered.",
+      origin: "His ancestors were the original Himalayan hermits who chose the mountains over civilization two centuries ago, believing that closeness to the peaks brought closeness to the gods."
     },
     colors: { primary: "#ff66cc", background: "#3a0030", text: "#ffccee" }
   },
@@ -581,9 +581,9 @@ window.HEROES = [
     region: "north",
     hero: {
       name: "Himavati",
-      gender: "female",
+      gender: "male",
       title: "The Snow Ghost",
-      epithet: "Huntress of the Upper Peaks",
+      epithet: "Hunter of the Upper Peaks",
       age: 30
     },
     animal: {
@@ -600,14 +600,14 @@ window.HEROES = [
       ],
       currentLevel: 4
     },
-    appearance: "Athletic and lean with powerful legs built for mountain terrain. Her skin is fair with a wind-burned rosiness. Her grey-green eyes seem to reflect the snow. She wears a grey-white spotted cloak made from mountain goat wool that mirrors the snow leopard's coat, and moves with a predator's fluid silence.",
-    personality: "Solitary, fierce, and completely self-reliant. Himavati needs no one and makes sure everyone knows it. She is the most dangerous single combatant among the northern heroes — surgical, silent, and lethal. Her flaw is her inability to work with others; she sees collaboration as weakness.",
-    fightingStyle: "The perfect assassin. She strikes from above, from shadow, from silence — and her targets rarely see her before the end. In mountain terrain, she is virtually undetectable. Like the snow leopard, she uses elevation, surprise, and a single devastating pounce.",
+    appearance: "Athletic and lean with powerful legs built for mountain terrain. His skin is fair with a wind-burned rosiness. His grey-green eyes seem to reflect the snow. He wears a grey-white spotted cloak made from mountain goat wool that mirrors the snow leopard's coat, and moves with a predator's fluid silence.",
+    personality: "Solitary, fierce, and completely self-reliant. Himavati needs no one and makes sure everyone knows it. He is the most dangerous single combatant among the northern heroes — surgical, silent, and lethal. His flaw is his inability to work with others; he sees collaboration as weakness.",
+    fightingStyle: "The perfect assassin. He strikes from above, from shadow, from silence — and his targets rarely see him before the end. In mountain terrain, he is virtually undetectable. Like the snow leopard, he uses elevation, surprise, and a single devastating pounce.",
     weapon: "A pair of hooked climbing daggers called Himshool (Ice Thorns) that can cut through frozen rope and armor alike",
     backstory: {
       timespan: "500 years",
-      summary: "Born during a blizzard in a cave high above Manali. Her mother died in childbirth, and her father raised her alone in the wilderness, teaching her to survive where survival should be impossible. She made her first kill (a rabid wolf threatening their camp) at age seven. The snow leopard that bonded with her appeared the same night and has been her only constant companion since.",
-      familyDrama: "Her father, once the greatest mountaineer in Himachal Pradesh, suffered frostbite that cost him both feet. He now lives in a valley village and begs his daughter to descend from the peaks before the cold claims her too. She visits him once a year, in spring, and they argue about the same thing every time.",
+      summary: "Born during a blizzard in a cave high above Manali. His mother died in childbirth, and his father raised him alone in the wilderness, teaching him to survive where survival should be impossible. He made his first kill (a rabid wolf threatening their camp) at age seven. The snow leopard that bonded with him appeared the same night and has been his only constant companion since.",
+      familyDrama: "His father, once the greatest mountaineer in Himachal Pradesh, suffered frostbite that cost him both feet. He now lives in a valley village and begs his son to descend from the peaks before the cold claims him too. Himavati visits him once a year, in spring, and they argue about the same thing every time.",
       origin: "The Himavati title is not inherited — it is earned by whoever can survive a full year alone above 15,000 feet. Only four people have done it in five centuries."
     },
     colors: { primary: "#ff66cc", background: "#3a0030", text: "#ffccee" }
@@ -655,7 +655,7 @@ window.HEROES = [
     region: "north",
     hero: {
       name: "Kurukshetraa",
-      gender: "female",
+      gender: "male",
       title: "The Sacred Field Warrior",
       epithet: "Born Where Legends Fell",
       age: 25
@@ -667,22 +667,22 @@ window.HEROES = [
     },
     tattoo: {
       stages: [
-        { level: 1, name: "Hoofprint", milestone: "Discovered an ancient battlefield relic at age 8 that pulsed with her tattoo" },
+        { level: 1, name: "Hoofprint", milestone: "Discovered an ancient battlefield relic at age 8 that pulsed with his tattoo" },
         { level: 2, name: "Foreleg", milestone: "Won the Kurukshetra Memorial Tournament — fighting on the actual ancient battlefield" },
         { level: 3, name: "Half Body", milestone: "Decoded ancestral warrior techniques from cave paintings in the Aravalli foothills" },
         { level: 4, name: "Full Body", milestone: "Defeated all five northern champions in a single night to claim the Field" }
       ],
       currentLevel: 4
     },
-    appearance: "Athletic and muscular with the build of an Olympic wrestler. Her dark skin glows with an inner fire. She crops her hair short and practical. She wears earth-toned armor that incorporates fragments of ancient metal found on the Kurukshetra battlefield — she believes they carry ancestral power.",
-    personality: "Intense, focused, and haunted by history. Kurukshetraa believes the spirits of the ancient Mahabharata warriors whisper to her from the battlefield. She is obsessed with being worthy of the ground she was born on. Her flaw is an overwhelming sense of destiny that makes her take insane risks.",
-    fightingStyle: "Ancient Bharata combat revival — she has reconstructed fighting techniques described in the Mahabharata and adapted them to real combat. She fights with the weight of history behind every blow. Her blackbuck bond gives her preternatural dodging reflexes.",
+    appearance: "Athletic and muscular with the build of an Olympic wrestler. His dark skin glows with an inner fire. He crops his hair short and practical. He wears earth-toned armor that incorporates fragments of ancient metal found on the Kurukshetra battlefield — he believes they carry ancestral power.",
+    personality: "Intense, focused, and haunted by history. Kurukshetraa believes the spirits of the ancient Mahabharata warriors whisper to him from the battlefield. He is obsessed with being worthy of the ground he was born on. His flaw is an overwhelming sense of destiny that makes him take insane risks.",
+    fightingStyle: "Ancient Bharata combat revival — he has reconstructed fighting techniques described in the Mahabharata and adapted them to real combat. He fights with the weight of history behind every blow. His blackbuck bond gives him preternatural dodging reflexes.",
     weapon: "An ancient iron mace called Bhumi-Garjana (Earth's Thunder) recovered from the Kurukshetra soil",
     backstory: {
       timespan: "1000 years",
-      summary: "Born literally on the Kurukshetra battlefield during a thunderstorm. Lightning struck the field as she entered the world. The elders said the ancient warriors were saluting a new champion. She grew up digging in the soil, finding arrowheads and chariot fragments, and became convinced that the great war's energy still lived in the earth.",
-      familyDrama: "Her family is divided between those who revere the Mahabharata legacy and those who want to move beyond it. Her father thinks she is dangerously obsessed with the past. Her grandmother encourages her, believing that the past holds the key to surviving the coming cosmic threat.",
-      origin: "Born on the actual Kurukshetra field, her family has maintained the battlefield as sacred ground for a millennium."
+      summary: "Born literally on the Kurukshetra battlefield during a thunderstorm. Lightning struck the field as he entered the world. The elders said the ancient warriors were saluting a new champion. He grew up digging in the soil, finding arrowheads and chariot fragments, and became convinced that the great war's energy still lived in the earth.",
+      familyDrama: "His family is divided between those who revere the Mahabharata legacy and those who want to move beyond it. His father thinks he is dangerously obsessed with the past. His grandmother encourages him, believing that the past holds the key to surviving the coming cosmic threat.",
+      origin: "Born on the actual Kurukshetra field, his family has maintained the battlefield as sacred ground for a millennium."
     },
     colors: { primary: "#ff66cc", background: "#3a0030", text: "#ffccee" }
   },
@@ -694,7 +694,7 @@ window.HEROES = [
     region: "northeast",
     hero: {
       name: "Kamalavarna",
-      gender: "female",
+      gender: "male",
       title: "The Lotus Shield",
       epithet: "Horn of the Brahmaputra",
       age: 34
@@ -706,32 +706,32 @@ window.HEROES = [
     },
     tattoo: {
       stages: [
-        { level: 1, name: "Footprint", milestone: "Stopped a rhinoceros charge by standing her ground at age 9 — the animal bowed" },
+        { level: 1, name: "Footprint", milestone: "Stopped a rhinoceros charge by standing his ground at age 9 — the animal bowed" },
         { level: 2, name: "Foreleg", milestone: "Repelled a river invasion by armoring boats with rhinoceros-hide techniques" },
         { level: 3, name: "Half Body", milestone: "Won the Kaziranga Gauntlet — a brutal obstacle course through rhino territory" },
         { level: 4, name: "Full Body", milestone: "United the fractious Assamese hill and valley peoples under one shield" }
       ],
       currentLevel: 4
     },
-    appearance: "Tall and solidly built with skin the color of lotus petals — a soft brown with pinkish undertones that gave her family name. Her face is broad and kind, with the strength of the Brahmaputra Valley in her features. She wears layered armor inspired by rhino hide — overlapping plates that deflect blades. A single lotus is always woven into her hair.",
-    personality: "Immovable. Once Kamalavarna takes a position — physical or philosophical — nothing in the world can shift her. She is the northeastern heroes' anchor, the one they rally behind when everything else is falling apart. She is warm but rarely emotional. Her flaw is a refusal to retreat, ever, even when retreat is the wisest option.",
-    fightingStyle: "The ultimate defender. Her fighting is entirely defensive, wearing opponents down until they exhaust themselves against her impenetrable guard. Like the rhinoceros, she can absorb incredible punishment and then deliver a single, devastating counterattack.",
+    appearance: "Tall and solidly built with skin the color of lotus petals — a soft brown with pinkish undertones that gave his family name. His face is broad and kind, with the strength of the Brahmaputra Valley in his features. He wears layered armor inspired by rhino hide — overlapping plates that deflect blades. A single lotus is always tucked into the fold of his gold-bordered chador.",
+    personality: "Immovable. Once Kamalavarna takes a position — physical or philosophical — nothing in the world can shift him. He is the northeastern heroes' anchor, the one they rally behind when everything else is falling apart. He is warm but rarely emotional. His flaw is a refusal to retreat, ever, even when retreat is the wisest option.",
+    fightingStyle: "The ultimate defender. His fighting is entirely defensive, wearing opponents down until they exhaust themselves against his impenetrable guard. Like the rhinoceros, he can absorb incredible punishment and then deliver a single, devastating counterattack.",
     weapon: "A tower shield called Kavach (Armor) made of layered steel and leather, and a short rhino-horn shaped mace",
     backstory: {
       timespan: "400 years",
-      summary: "Born in the marshlands of Kaziranga, where the one-horned rhinoceros outnumber humans. Her family are the traditional rhinoceros guardians — not warriors but protectors. She became a warrior by necessity when poachers began slaughtering rhinos for their horns. Her rage transformed her from a gentle guardian into an armored fury. But her true power came from the training — years spent alongside a rhinoceros she named Vajrakavacha (Diamond Armor). She learned to charge like him, stop like him, feel the earth's vibrations through her bare feet. She slept beside him in the grasslands, ate the same wild herbs, and by the fifth year, they moved as one being. When Vajrakavacha was wounded by poachers, Kamalavarna went berserk — her tattoo flared to half-body in a single night, and she destroyed the entire poaching camp alone.",
-      familyDrama: "Her eldest daughter Padmini has chosen to become a scholar rather than a warrior, enraging the traditional faction of their clan who expect continuity. Kamalavarna supports her daughter's choice but it has cost her political alliances. The clan elders threaten to name a different family as rhinoceros guardians. Meanwhile, a rival from China's border seeks to capture the last great rhinos for an underground fighting ring, forcing Kamalavarna into a shadow war that tests every skill she learned from Vajrakavacha.",
+      summary: "Born in the marshlands of Kaziranga, where the one-horned rhinoceros outnumber humans. His family are the traditional rhinoceros guardians — not warriors but protectors. He became a warrior by necessity when poachers began slaughtering rhinos for their horns. His rage transformed him from a gentle guardian into an armored fury. But his true power came from the training — years spent alongside a rhinoceros he named Vajrakavacha (Diamond Armor). He learned to charge like the rhino, stop like the rhino, feel the earth's vibrations through his bare feet. He slept beside the animal in the grasslands, ate the same wild herbs, and by the fifth year, they moved as one being. When Vajrakavacha was wounded by poachers, Kamalavarna went berserk — his tattoo flared to half-body in a single night, and he destroyed the entire poaching camp alone.",
+      familyDrama: "His eldest daughter Padmini has chosen to become a scholar rather than a warrior, enraging the traditional faction of their clan who expect continuity. Kamalavarna supports his daughter's choice but it has cost his political alliances. The clan elders threaten to name a different family as rhinoceros guardians. Meanwhile, a rival from China's border seeks to capture the last great rhinos for an underground fighting ring, forcing Kamalavarna into a shadow war that tests every skill he learned from Vajrakavacha.",
       origin: "The Kamalavarna clan takes its name from the lotus fields of Assam and has guarded the one-horned rhinoceros since the days of the Ahom kingdom."
     },
     extendedStory: {
       title: "The Rhino Knight of Kaziranga",
       chapters: [
-        "Kamalavarna was three years old when she first touched a rhinoceros. Her mother had carried her into the tall elephant grass of Kaziranga, and there, standing like a grey boulder in the golden sea, was a bull rhino named Vajrakavacha by the guardians. The child reached out her tiny hand and placed it on the animal's armored flank. The rhinoceros, who had gored three poachers and charged a jeep that same year, lowered his massive head and breathed warm air across the girl's face. The bond was instant.",
-        "Her training began at age six — not in a dojo or an arena, but in the wild grasslands. She ran barefoot alongside the rhino herd during their dawn migrations. She learned to read the earth through her feet — vibrations told her where every animal within a mile was standing. She practiced standing motionless for hours, like a rhino at rest, learning the patience that would become her greatest weapon.",
-        "At twelve, she began the combat training. Not with weapons — with the rhino itself. She would charge at Vajrakavacha and try to redirect his momentum. Fail, and two tons of muscle would send her flying. Over years of broken bones and bruised pride, she learned to turn unstoppable force into redirected energy. Her shield technique was born not from a master's teaching but from a rhinoceros's charge.",
-        "The twist came when she was twenty. A transnational poaching syndicate, armed with military weapons, descended on Kaziranga. They killed seven rhinos in a single night. Vajrakavacha took a bullet that lodged near his spine. As Kamalavarna cradled his massive head, feeling his labored breathing, something broke inside her — and something else awakened. Her tattoo, which had been at Stage Two, erupted. By dawn, it covered half her body.",
-        "What followed was legendary. Kamalavarna, half-mad with grief and power, tracked the poachers across three states. She fought like no one had ever seen — she WAS the rhinoceros. She charged through walls. Bullets bounced off her shield like they bounced off rhino hide. She dismantled the entire syndicate in seven days, earning the name 'The Lotus Shield' — beautiful and armored.",
-        "Vajrakavacha survived. He walks with a limp now, and silver scars line his flank. He and Kamalavarna still patrol Kaziranga together every dawn, a warrior and her bonded beast, their footsteps synchronized, their breathing matched, two beings who became one through years of sweat, blood, and a love deeper than human language can express."
+        "Kamalavarna was three years old when he first touched a rhinoceros. His mother had carried him into the tall elephant grass of Kaziranga, and there, standing like a grey boulder in the golden sea, was a bull rhino named Vajrakavacha by the guardians. The child reached out his tiny hand and placed it on the animal's armored flank. The rhinoceros, who had gored three poachers and charged a jeep that same year, lowered his massive head and breathed warm air across the boy's face. The bond was instant.",
+        "His training began at age six — not in a dojo or an arena, but in the wild grasslands. He ran barefoot alongside the rhino herd during their dawn migrations. He learned to read the earth through his feet — vibrations told him where every animal within a mile was standing. He practiced standing motionless for hours, like a rhino at rest, learning the patience that would become his greatest weapon.",
+        "At twelve, he began the combat training. Not with weapons — with the rhino itself. He would charge at Vajrakavacha and try to redirect the bull's momentum. Fail, and two tons of muscle would send him flying. Over years of broken bones and bruised pride, he learned to turn unstoppable force into redirected energy. His shield technique was born not from a master's teaching but from a rhinoceros's charge.",
+        "The twist came when he was twenty. A transnational poaching syndicate, armed with military weapons, descended on Kaziranga. They killed seven rhinos in a single night. Vajrakavacha took a bullet that lodged near his spine. As Kamalavarna cradled the bull's massive head, feeling its labored breathing, something broke inside him — and something else awakened. His tattoo, which had been at Stage Two, erupted. By dawn, it covered half his body.",
+        "What followed was legendary. Kamalavarna, half-mad with grief and power, tracked the poachers across three states. He fought like no one had ever seen — he WAS the rhinoceros. He charged through walls. Bullets bounced off his shield like they bounced off rhino hide. He dismantled the entire syndicate in seven days, earning the name 'The Lotus Shield' — beautiful and armored.",
+        "Vajrakavacha survived. He walks with a limp now, and silver scars line his flank. He and Kamalavarna still patrol Kaziranga together every dawn, a warrior and his bonded beast, their footsteps synchronized, their breathing matched, two beings who became one through years of sweat, blood, and a love deeper than human language can express."
       ]
     },
     colors: { primary: "#aa66ff", background: "#2a1a3a", text: "#ddaaff" }
@@ -816,7 +816,7 @@ window.HEROES = [
     region: "northeast",
     hero: {
       name: "Meghanadi",
-      gender: "female",
+      gender: "male",
       title: "Cloud Thunder",
       epithet: "Voice of the Living Root Bridges",
       age: 31
@@ -828,21 +828,21 @@ window.HEROES = [
     },
     tattoo: {
       stages: [
-        { level: 1, name: "Pawprint", milestone: "Befriended a wild clouded leopard at age 6 — it still follows her" },
+        { level: 1, name: "Pawprint", milestone: "Befriended a wild clouded leopard at age 6 — it still follows him" },
         { level: 2, name: "Foreleg", milestone: "Grew a living root bridge across a canyon in just three years (usually takes decades)" },
         { level: 3, name: "Half Body", milestone: "Survived the Cloud Walk — navigating the highest peaks of the Khasi Hills during monsoon with zero visibility" },
         { level: 4, name: "Full Body", milestone: "Defeated the Garo warlord who sought to unify Meghalaya through fear" }
       ],
       currentLevel: 4
     },
-    appearance: "Powerful and compact, with features of the Khasi people — warm brown skin, round face, bright intelligent eyes. Her body is covered in cloud-like patterns drawn in indigo dye. She wears a jainsen (traditional Khasi dress) modified with leopard-skin patches. Mist seems to cling to her even indoors.",
-    personality: "Matriarchal and commanding. Meghalaya is one of the few matrilineal societies in India, and Meghanadi embodies that tradition — she leads with maternal authority that brooks no argument. She is wise, patient, but fierce when her people are threatened. Her flaw is a territorial possessiveness — she struggles to see beyond her cloud-wrapped hills.",
-    fightingStyle: "Cloud combat. She uses Meghalaya's perpetual mist and rain as weapons — striking from fog, disappearing into clouds, using the terrain's legendary wetness to keep opponents off-balance. Like the clouded leopard, she can climb anything and prefers attacking from above.",
+    appearance: "Powerful and compact, with features of the Khasi people — warm brown skin, round face, bright intelligent eyes. His body is covered in cloud-like patterns drawn in indigo dye. He wears a jymphong (the traditional Khasi sleeveless coat) modified with leopard-skin patches. Mist seems to cling to him even indoors.",
+    personality: "Commanding in the old Khasi way. Meghalaya is one of the few matrilineal societies in India, and Meghanadi embodies that tradition as his clan's maternal uncle (u kñi) — he speaks for a line he does not hold, with an uncle's authority that brooks no argument. He is wise, patient, but fierce when his people are threatened. His flaw is a territorial possessiveness — he struggles to see beyond his cloud-wrapped hills.",
+    fightingStyle: "Cloud combat. He uses Meghalaya's perpetual mist and rain as weapons — striking from fog, disappearing into clouds, using the terrain's legendary wetness to keep opponents off-balance. Like the clouded leopard, he can climb anything and prefers attacking from above.",
     weapon: "A woven bamboo staff called Megha-Dand (Cloud Rod) — impossibly strong for its weight",
     backstory: {
       timespan: "600 years",
-      summary: "Born in a village perched atop a living root bridge — one of Meghalaya's famous structures grown from the roots of rubber trees over centuries. She was raised by her grandmother (as per Khasi matrilineal tradition) and taught that the greatest strength is patience — like the roots that take decades to become bridges.",
-      familyDrama: "Meghanadi's daughter is her designated successor in the matrilineal line. But the daughter has fallen in love with a warrior from Nagaland and wants to leave Meghalaya. In a matrilineal society, this is equivalent to the heir abandoning the throne. Meghanadi must choose between her daughter's happiness and her kingdom's succession.",
+      summary: "Born in a village perched atop a living root bridge — one of Meghalaya's famous structures grown from the roots of rubber trees over centuries. He was raised by his grandmother (as per Khasi matrilineal tradition) and taught that the greatest strength is patience — like the roots that take decades to become bridges.",
+      familyDrama: "Meghanadi's sister's daughter is the designated successor in the matrilineal line he speaks for. But his niece has fallen in love with a warrior from Nagaland and wants to leave Meghalaya. In a matrilineal society, this is equivalent to the heir abandoning the throne. Meghanadi must choose between his niece's happiness and his kingdom's succession.",
       origin: "The Meghanadi line has tended the living root bridges for six centuries — they believe the bridges are the bones of the earth, and those who grow them share the earth's strength."
     },
     colors: { primary: "#aa66ff", background: "#2a1a3a", text: "#ddaaff" }
@@ -890,7 +890,7 @@ window.HEROES = [
     region: "northeast",
     hero: {
       name: "Dzulevira",
-      gender: "female",
+      gender: "male",
       title: "The Valley Spirit",
       epithet: "Keeper of the Dzukou Lily",
       age: 29
@@ -909,14 +909,14 @@ window.HEROES = [
       ],
       currentLevel: 4
     },
-    appearance: "Strong-featured with the distinctive look of the Naga people — warm brown skin, broad face, fierce dark eyes. Her body bears traditional Naga tattoos (separate from the beast-mark) that tell her clan's story. She wears the warrior's shawl of her Angami tribe and carries hornbill feathers in her hair.",
-    personality: "Fierce as fire and gentle as rain. Dzulevira shifts between terrifying warrior and nurturing leader with no transition — one moment she is roaring battle cries, the next she is tending wounded enemies. She is deeply spiritual, believing the land, animals, and ancestors are all one. Her flaw is a fierce tribalism that sometimes blinds her to the bigger picture.",
-    fightingStyle: "Traditional Naga warrior techniques combined with gayal-inspired stamina. She fights with controlled fury — each strike is deliberate and devastating. Her most feared technique is the 'Gayal's Charge' — a seemingly slow advance that suddenly explodes into unstoppable momentum.",
+    appearance: "Strong-featured with the distinctive look of the Naga people — warm brown skin, broad face, fierce dark eyes. His body bears traditional Naga tattoos (separate from the beast-mark) that tell his clan's story. He wears the warrior's shawl of his Angami tribe and carries hornbill feathers in his hair.",
+    personality: "Fierce as fire and gentle as rain. Dzulevira shifts between terrifying warrior and nurturing leader with no transition — one moment he is roaring battle cries, the next he is tending wounded enemies. He is deeply spiritual, believing the land, animals, and ancestors are all one. His flaw is a fierce tribalism that sometimes blinds him to the bigger picture.",
+    fightingStyle: "Traditional Naga warrior techniques combined with gayal-inspired stamina. He fights with controlled fury — each strike is deliberate and devastating. His most feared technique is the 'Gayal's Charge' — a seemingly slow advance that suddenly explodes into unstoppable momentum.",
     weapon: "A traditional Naga dao (machete-like blade) called Dzukou and a decorated shield",
     backstory: {
       timespan: "400 years",
-      summary: "Nagaland's tribes have been warriors for four centuries, and the gayal (mithun) has been their measure of wealth and status. Dzulevira was born into the Angami tribe's warrior clan. She was expected to be a priestess, but the beast-mark chose differently. She trained in secret until her skill could not be denied.",
-      familyDrama: "Her father wanted a son as heir and never fully accepted Dzulevira as champion. When she earned the full-body mark, he publicly acknowledged her — but she caught him weeping that night. They have never discussed it. Their relationship is one of proud silences and unspoken wounds.",
+      summary: "Nagaland's tribes have been warriors for four centuries, and the gayal (mithun) has been their measure of wealth and status. Dzulevira was born into the Angami tribe's warrior clan. He was expected to be a priest, but the beast-mark chose differently. He trained in secret until his skill could not be denied.",
+      familyDrama: "His father wanted a warrior son as heir, got a dreamer instead, and never fully accepted Dzulevira as champion. When Dzulevira earned the full-body mark, his father publicly acknowledged him — but Dzulevira caught the old man weeping that night. They have never discussed it. Their relationship is one of proud silences and unspoken wounds.",
       origin: "The Dzulevira line guards the sacred Dzukou Valley, where a unique lily blooms that the Naga believe is the physical form of their ancestral spirits."
     },
     colors: { primary: "#aa66ff", background: "#2a1a3a", text: "#ddaaff" }
@@ -1040,9 +1040,9 @@ window.HEROES = [
     region: "central",
     hero: {
       name: "Dandakarni",
-      gender: "female",
+      gender: "male",
       title: "The Forest Fury",
-      epithet: "Queen of the Dandaka Wilderness",
+      epithet: "King of the Dandaka Wilderness",
       age: 33
     },
     animal: {
@@ -1052,22 +1052,22 @@ window.HEROES = [
     },
     tattoo: {
       stages: [
-        { level: 1, name: "Hoofprint", milestone: "Led a stampede of wild buffalo to save her village from flooding at age 10" },
+        { level: 1, name: "Hoofprint", milestone: "Led a stampede of wild buffalo to save his village from flooding at age 10" },
         { level: 2, name: "Foreleg", milestone: "Drove mining corporations out of the Dandaka forest through guerrilla warfare" },
         { level: 3, name: "Half Body", milestone: "Won the Forest Gauntlet — surviving 30 days in the deepest, most dangerous jungle" },
         { level: 4, name: "Full Body", milestone: "United all forest tribes into a single sovereign nation under the canopy" }
       ],
       currentLevel: 4
     },
-    appearance: "Muscular and wild with matted hair adorned with forest flowers and thorns. Her dark skin is streaked with war paint made from forest berries. She refuses to wear conventional armor, instead covering herself in buffalo-hide wraps and forest-woven cloth. Her eyes burn with a barely contained wildness.",
-    personality: "Unapologetically feral. Dandakarni has spent more of her life in the forest than among humans and it shows. She is blunt, aggressive, and has zero patience for political maneuvering. She trusts animals more than people and will fight any threat to her forests with immediate, overwhelming violence. Her flaw is an inability to compromise — everything is all or nothing.",
-    fightingStyle: "Berserker. She fights like a wild buffalo — head-down, full-speed, nothing but fury and forward momentum. She is the most physically intimidating female hero in Bharata, and her wild buffalo bond gives her strength that rivals even Vajramukha's. She fights with the forest itself — swinging from trees, hurling rocks, using mud and thorns.",
+    appearance: "Muscular and wild with matted hair adorned with forest flowers and thorns. His dark skin is streaked with war paint made from forest berries. He refuses to wear conventional armor, instead covering himself in buffalo-hide wraps and forest-woven cloth. His eyes burn with a barely contained wildness.",
+    personality: "Unapologetically feral. Dandakarni has spent more of his life in the forest than among humans and it shows. He is blunt, aggressive, and has zero patience for political maneuvering. He trusts animals more than people and will fight any threat to his forests with immediate, overwhelming violence. His flaw is an inability to compromise — everything is all or nothing.",
+    fightingStyle: "Berserker. He fights like a wild buffalo — head-down, full-speed, nothing but fury and forward momentum. He is among the most physically intimidating heroes in Bharata, and his wild buffalo bond gives him strength that rivals even Vajramukha's. He fights with the forest itself — swinging from trees, hurling rocks, using mud and thorns.",
     weapon: "A massive war hammer called Vana-Garjana (Forest Thunder) carved from a single piece of ironwood",
     backstory: {
       timespan: "100 years",
-      summary: "Chhattisgarh's forests are among the densest and least explored in India. Dandakarni was born into a tribal community that has resisted outside contact for a century. She grew up running barefoot through the Dandaka forest, eating what the forest provided, sleeping in trees. When outsiders came to mine the forest's iron ore, she found her purpose.",
-      familyDrama: "Her brother defected to the mining corporations, believing modernization was inevitable and the tribes should profit rather than resist. He now leads the corporate security forces that protect the mines. The siblings have fought twice. Both times ended in a draw. A third fight seems inevitable.",
-      origin: "The Dandakarni name recalls the great Dandaka forest from the Ramayana — the same wilderness where Rama wandered in exile. Her people believe they are guardians of that ancient, sacred wildness."
+      summary: "Chhattisgarh's forests are among the densest and least explored in India. Dandakarni was born into a tribal community that has resisted outside contact for a century. He grew up running barefoot through the Dandaka forest, eating what the forest provided, sleeping in trees. When outsiders came to mine the forest's iron ore, he found his purpose.",
+      familyDrama: "His brother defected to the mining corporations, believing modernization was inevitable and the tribes should profit rather than resist. He now leads the corporate security forces that protect the mines. The siblings have fought twice. Both times ended in a draw. A third fight seems inevitable.",
+      origin: "The Dandakarni name recalls the great Dandaka forest from the Ramayana — the same wilderness where Rama wandered in exile. His people believe they are guardians of that ancient, sacred wildness."
     },
     colors: { primary: "#ffaa00", background: "#2b1a00", text: "#ffe680" }
   }

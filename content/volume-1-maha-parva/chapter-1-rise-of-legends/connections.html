@@ -97,6 +97,7 @@
     <h1>The Connection Tree</h1>
     <p>Volume I &middot; Maha Parva &mdash; thirty kingdoms, five bloodlines, one quarrelling family.
        Cousins fight cousins; gurus teach both sides. Drag to pan, scroll to zoom, click any node.</p>
+    <div class="ct-links"><a href="/characters">All characters ›</a><a href="/v/1">Read Volume I ›</a></div>
   </div>
 
   <div class="ct-bar">
@@ -167,16 +168,17 @@ const BL = {
 const K = [
   // ---- A · Gajavamsha ----
   {id:"karnataka",bl:"A",row:0,state:"Karnataka",kingdom:"Vijayanagara Reborn",region:"South",
-   hero:{name:"Tungabhadra",title:"The River Queen",role:"Bhima",relation:"Direct heir — Maha-Empress of the line",council:"South + Maha-Adhipati (supreme)",herald:"Third Herald rises here (temple-quake child)",gurus:["Sage Vidyaranya","Old Parashurama"],
-     notes:"Falls in late Ch 2 — her elephant-bond & the line's headship pass to Krishnadevaraya-Bhrata."},
-   vill:{name:"Bhoomi-Takshaka",title:"The Earth Serpent",role:"Ashwatthama",relation:"Cousin-sister of the dispossessed branch"}},
+   hero:{name:"Tungabhadra",title:"The River King",role:"Bhima",relation:"Direct heir — Maha-Emperor of the line",council:"South — the seat passes in Ch 2 to Krishnadevaraya-Bhrata, who becomes Maha-Adhipati",herald:"Third Herald rises here (temple-quake child)",gurus:["Sage Vidyaranya","Old Parashurama"],
+     notes:"Falls in late Ch 2 — his elephant-bond & the line's headship pass to Krishnadevaraya-Bhrata."},
+   vill:{name:"Bhoomi-Takshaka",title:"The Earth Serpent",role:"Ashwatthama",relation:"Of the dispossessed branch",
+     notes:"Twin of Krishnadevaraya-Bhrata — the redeemed twin who inherits Tungabhadra's bond, becomes the South's Regional Dominant and, in Ch 4, the Maha-Adhipati."}},
   {id:"kerala",bl:"A",row:1,state:"Kerala",kingdom:"Parashurama-Kshetra",region:"South",
    hero:{name:"Parashurama",title:"The Axe Reborn",role:"Karna (as guru)",relation:"Granduncle — the line's oldest living elder",gurus:[],
      notes:"Teaches the 108 forms; refused to teach Kala-Hasta — not from honour but fear of the 109th."},
    vill:{name:"Kala-Hasta",title:"The Black Hand",role:"Karna",relation:"Parashurama's exiled disciple — inherits the legacy, not the blood"}},
   {id:"andhra-pradesh",bl:"A",row:2,state:"Andhra Pradesh",kingdom:"Dharmakshetra Amaravati",region:"South",
-   hero:{name:"Krishnaveni",title:"The River's Daughter",role:"Draupadi",relation:"Half-sister to Tungabhadra (different mothers)",gurus:["Sage Vidyaranya (once)"],twin:"andhra-pradesh"},
-   vill:{name:"Kalaniksha",title:"The Black Wind",role:"Shakuni",relation:"Krishnaveni's twin — lost at birth, returned hostile",twin:true}},
+   hero:{name:"Krishnaveni",title:"The River's Son",role:"Draupadi",relation:"Half-brother to Tungabhadra (different mothers)",gurus:["Sage Vidyaranya (once)"],twin:"andhra-pradesh"},
+   vill:{name:"Kalaniksha",title:"The Black Wind",role:"Shakuni",relation:"Krishnaveni's twin sister — lost at birth, returned hostile",twin:true}},
   {id:"jharkhand",bl:"A",row:3,state:"Jharkhand",kingdom:"Vana-Agni",region:"East",
    hero:{name:"Vanajara",title:"The Jungle Strider",role:"—",relation:"Distant cousin via the Eastern-Ghats migration — also cross-bound to Vana-Kula (D)",gurus:["Aranya-Mata"]},
    vill:{name:"Vana-Raksha",title:"Forest Demon",role:"—",relation:"Vanajara's adoptive elder (clan-uncle, not blood)"}},
@@ -190,8 +192,8 @@ const K = [
    hero:{name:"Dvadashashringa",title:"The Twelve-Antlered",role:"Yudhishthira",relation:"Younger half-brother of Gangaputra (the king-mind to his warrior-arm)",council:"Central",gurus:[]},
    vill:{name:"Adharma-Kendra",title:"Chaos Heart",role:"Shakuni",relation:"Maternal uncle to Gangaputra & Dvadashashringa (the Shakuni seat)"}},
   {id:"haryana",bl:"B",row:2,state:"Haryana",kingdom:"Kurukshetra-Bhoomi",region:"North",
-   hero:{name:"Kurukshetraa",title:"The Sacred Field Warrior",role:"Yudhishthira",relation:"First cousin — her grandmother was Vana-Kula (D)",gurus:["Mahaguru Drona-of-the-Plain"]},
-   vill:{name:"Kuru-Bhasma",title:"Ash of Kuru",role:"Duryodhana / Ashwatthama",relation:"Kurukshetraa's husband-turned-rival (the bitter marriage)"}},
+   hero:{name:"Kurukshetraa",title:"The Sacred Field Warrior",role:"Yudhishthira",relation:"First cousin — his grandmother was Vana-Kula (D)",gurus:["Mahaguru Drona-of-the-Plain"]},
+   vill:{name:"Kuru-Bhasma",title:"Ash of Kuru",role:"Duryodhana / Ashwatthama",relation:"Kurukshetraa's cousin and sworn-brother-turned-rival (the bitter charter-brotherhood)"}},
   {id:"punjab",bl:"B",row:3,state:"Punjab",kingdom:"Panch-Nada",region:"North",
    hero:{name:"Panchanada",title:"The Five Rivers' Son",role:"Arjuna",relation:"Cousin via the Kuru-Panchala marriage",gurus:["Mahaguru Drona-of-the-Plain"]},
    vill:{name:"Panchavish",title:"Five Poisons",role:"Karna",relation:"Panchanada's disinherited brother"}},
@@ -201,22 +203,23 @@ const K = [
 
   // ---- C · Chandravamsha ----
   {id:"assam",bl:"C",row:0,state:"Assam",kingdom:"Ganda-Kshetra",region:"Northeast",
-   hero:{name:"Kamalavarna",title:"The Lotus Shield",role:"Bhima",relation:"Matriarch of the (matrilineal) line",council:"Northeast",gurus:["The Silent Mother"],
-     notes:"Cousin to Shivagati (C+E) — their Ch 3 alliance is blood, not strategy."},
-   vill:{name:"Kama-Mara",title:"Desire's End",role:"Duryodhana",relation:"Mother's-sister's-daughter — first cousin & dark-cult inheritor"}},
+   hero:{name:"Kamalavarna",title:"The Lotus Shield",role:"Bhima",relation:"Elder of the (matrilineal) line — its maternal uncle",gurus:["The Silent Mother"],
+     notes:"Cousin to Shivagati (C+E). By Ch 3 he is the Kamakhya High Priest — a cosmic, non-political role; the Northeast seat goes to Moirangthem of Manipur."},
+   vill:{name:"Kama-Mara",title:"Desire's End",role:"Duryodhana",relation:"Raised as his first cousin — in truth his half-sister, same mother (revealed in Ch 2); dark-cult inheritor"}},
   {id:"meghalaya",bl:"C",row:1,state:"Meghalaya",kingdom:"Megha-Maata",region:"Northeast",
-   hero:{name:"Meghanadi",title:"Cloud Thunder",role:"—",relation:"Younger sister to Kamalavarna",gurus:["The Silent Mother"]},
-   vill:{name:"Megha-Daitya",title:"Storm Fiend",role:"Duryodhana",relation:"The line's only male claimant — pushed out by matrilineal rule"}},
+   hero:{name:"Meghanadi",title:"Cloud Thunder",role:"—",relation:"Younger brother to Kamalavarna",gurus:["The Silent Mother"]},
+   vill:{name:"Megha-Daitya",title:"Storm Fiend",role:"Duryodhana",relation:"A son of the line through a mother who married out — demands to own the house outright, against the custom that a man serves the line but does not hold it"}},
   {id:"nagaland",bl:"C",row:2,state:"Nagaland",kingdom:"Dzukou-Rashtra",region:"Northeast",
-   hero:{name:"Dzulevira",title:"The Valley Spirit",role:"Draupadi",relation:"Niece (elder sister's daughter)",gurus:["The Silent Mother"],
-     notes:"Her elder sister is married to Moirangthem — Manipur & Nagaland share a child (Sangaputra) by Ch 3."},
+   hero:{name:"Dzulevira",title:"The Valley Spirit",role:"Draupadi",relation:"Nephew (elder sister's son)",gurus:["The Silent Mother"],
+     notes:"His elder sister is married to Moirangthem — Manipur & Nagaland share a child (Sangaputra) by Ch 3."},
    vill:{name:"Naga-Rakshasa",title:"Serpent Fiend",role:"Ashwatthama",relation:"A serpent-bound man Kamalavarna's mother once spared"}},
   {id:"west-bengal",bl:"C",row:3,state:"West Bengal",kingdom:"Sundara-Vana",region:"East",
-   hero:{name:"Sundarvani",title:"The Sundarban's Voice",role:"Draupadi",relation:"Distant cousin via the delta — married into Suryavamsha (B) through her father",gurus:[],twin:"west-bengal",
-     notes:"Her child (Ch 2) is Adharma's nephew — why Bengal cannot stay neutral."},
-   vill:{name:"Kala-Nadi",title:"Black River",role:"—",relation:"Sundarvani's own twin — split at birth in the delta",twin:true}},
+   hero:{name:"Sundarvani",title:"The Sundarban's Voice",role:"Draupadi",relation:"Distant cousin via the delta — married into Suryavamsha (B) through his late wife",gurus:[],twin:"west-bengal",
+     notes:"His child (Ch 2) is Adharma's nephew — why Bengal cannot stay neutral."},
+   vill:{name:"Kala-Nadi",title:"Black River",role:"—",relation:"Sundarvani's own twin sister — split at birth in the delta",twin:true}},
   {id:"manipur",bl:"C",row:4,state:"Manipur",kingdom:"Sangai-Nata",region:"Northeast",
-   hero:{name:"Moirangthem",title:"The Dancing Warrior",role:"Arjuna",relation:"Cousin (the Sangai-deer house)",gurus:[]},
+   hero:{name:"Moirangthem",title:"The Dancing Warrior",role:"Arjuna",relation:"Cousin (the Sangai-deer house)",council:"Northeast",gurus:[],
+     notes:"Regional Dominant of the Northeast from Ch 3 — Assam and the other six fold under Manipur."},
    vill:{name:"Tamasa-Nrita",title:"Dark Dancer",role:"Ashwatthama",relation:"Moirangthem's dance-guru who turned"}},
 
   // ---- D · Vana-Kula ----
@@ -243,10 +246,12 @@ const K = [
      herald:"Second Herald appears in his region (a sailor returned without a ship)"},
    vill:{name:"Maha-Vega",title:"The Devouring Tide",role:"Karna",relation:"Sagaradeva's storm-cursed half-brother"}},
   {id:"gujarat",bl:"E",row:1,state:"Gujarat",kingdom:"Simha-Dwara",region:"West",
-   hero:{name:"Simhavikrama",title:"The Lion's Roar",role:"—",relation:"First cousin — the desert-edge of the line",gurus:[]},
+   hero:{name:"Simhavikrama",title:"The Lion's Roar",role:"—",relation:"First cousin — the desert-edge of the line",council:"West",gurus:[],
+     notes:"Regional Dominant of the West from Ch 3. Carries a double bond after Ch 3 — the Asiatic lion and the Goan gaur."},
    vill:{name:"Kala-Simha",title:"The Shadow Lion",role:"Duryodhana",relation:"Simhavikrama's nephew (elder sister's son) claiming primogeniture"}},
   {id:"maharashtra",bl:"E",row:2,state:"Maharashtra",kingdom:"Swarajya Sahyadri",region:"West",
-   hero:{name:"Shivagati",title:"The Mountain Dancer",role:"—",relation:"Mountain-side niece of Sagaradeva — her mother was Chandravamsha (C)",council:"West",gurus:[]},
+   hero:{name:"Shivagati",title:"The Mountain Dancer",role:"—",relation:"Mountain-side nephew of Sagaradeva — his mother was Chandravamsha (C)",gurus:[],
+     notes:"Falls in Ch 3. Maharashtra is absorbed under Gujarat; Tanaji-the-Second holds it as Simhavikrama's vassal."},
    vill:{name:"Vanaraksha",title:"False Forest King",role:"Duryodhana",relation:"Shivagati's literal elder brother"}},
   {id:"rajasthan",bl:"E",row:3,state:"Rajasthan",kingdom:"Maru-Maya",region:"West",
    hero:{name:"Mrigatrishna",title:"The Desert Mirage",role:"Shakuni (rare hero-Shakuni)",relation:"Cousin via the desert-queen's line",gurus:["Sage Agastya (briefly)"]},
@@ -270,7 +275,8 @@ const K = [
    hero:{name:"Himavati",title:"The Snow Ghost",role:"Draupadi",relation:"Mountain-Pact house; bloodline unrevealed",gurus:["Bodhi Lama"]},
    vill:{name:"Hima-Asura",title:"Frost Demon",role:"Duryodhana",relation:"The avalanche given a will"}},
   {id:"odisha",bl:"U",row:4,state:"Odisha",kingdom:"Kalinga-Chakra",region:"East",
-   hero:{name:"Jagannathi",title:"The Wheel Keeper",role:"Yudhishthira",relation:"Bloodline unrevealed",council:"East",gurus:[]},
+   hero:{name:"Jagannathi",title:"The Wheel Keeper",role:"Yudhishthira",relation:"Bloodline unrevealed",council:"East — the seat passes in Ch 3 to Jagannath-Bandhu",gurus:[],
+     notes:"Falls in Ch 3. The priest Jagannath-Bandhu takes up the wheel and sits as the East's Regional Dominant."},
    vill:{name:"Chakra-Bheda",title:"Wheel Breaker",role:"Shakuni",relation:"Breaker of the Kalinga wheel of law"}},
   {id:"bihar",bl:"U",row:5,state:"Bihar",kingdom:"Vajra-Bhumi",region:"East",
    hero:{name:"Vajramukha",title:"The Diamond Fist",role:"Bhima",relation:"River-Sisters house; bloodline unrevealed",gurus:[]},
@@ -314,6 +320,7 @@ const HERALDS = [
   {name:"First Herald",  sub:"Northeast · a man with no shadow",          to:"arunachal-pradesh"},
   {name:"Second Herald", sub:"West · a sailor returned without a ship",   to:"goa"},
   {name:"Third Herald",  sub:"South · a child born in a temple-quake",    to:"karnataka"},
+  {name:"Fourth Herald", sub:"Northeast · Krodha himself, revealed at the end of Ch 3", to:"sikkim"},
 ];
 
 /* ============================================================
@@ -412,6 +419,8 @@ SVG.appendChild(style);
 /* ============================================================
    DRAW NODES
    ============================================================ */
+// portraits are supplied by the website (window.AOM_ART); without it the tree draws as before
+function artOf(k,which){return ((window.AOM_ART||{})[k.id]||{})[which]||{};}
 function node(id,opts){
   const n=nodes[id]; const g=el('g',{class:'node','data-id':id,'data-bl':n.bl},gNodes);
   g.setAttribute('transform',`translate(${n.x},${n.y})`);
@@ -422,7 +431,16 @@ function node(id,opts){
   } else {
     el('rect',{x:0,y:0,width:n.w,height:n.h,rx:opts.rx||10,fill:opts.fill,stroke:opts.stroke,'stroke-width':opts.sw||1.5},g);
   }
-  const tx=n.w/2;
+  // portrait: a round face on the node's left edge, so a name has a face
+  let tx=n.w/2;
+  if(opts.img){
+    const r=23, cid='av-'+id.replace(/[^a-zA-Z0-9_-]/g,'');
+    const cp=el('clipPath',{id:cid},g); el('circle',{cx:0,cy:n.h/2,r:r},cp);
+    const im=el('image',{x:-r,y:n.h/2-r,width:2*r,height:2*r,preserveAspectRatio:'xMidYMid slice','clip-path':`url(#${cid})`},g);
+    im.setAttribute('href',opts.img);
+    el('circle',{cx:0,cy:n.h/2,r:r,fill:'none',stroke:opts.stroke,'stroke-width':2},g);
+    tx=n.w/2+9;
+  }
   if(opts.label){const t=el('text',{x:tx,y:opts.sub?n.h/2-3:n.h/2+4,'text-anchor':'middle',
     'dominant-baseline':'middle',class:'nlabel',fill:opts.tcol||'#fff'},g); t.textContent=opts.label;}
   if(opts.sub){const t=el('text',{x:tx,y:n.h/2+11,'text-anchor':'middle',class:'nsub',
@@ -450,10 +468,10 @@ for(const k of K){
   kl.textContent=k.state+' · '+k.kingdom;
   let hbadge = k.hero.council? '♛' : (k.hero.herald? '☄' : '');
   node(k.id,{fill:'#13251a',stroke:'#46c878',rx:10,label:k.hero.name,sub:k.hero.title,
-    tcol:'#bdf3cf',scol:'#74c98e',badge:hbadge,onclick:()=>showChar(k,'hero')});
+    tcol:'#bdf3cf',scol:'#74c98e',badge:hbadge,img:artOf(k,'hero').tile,onclick:()=>showChar(k,'hero')});
   let vbadge = k.vill.twin? '⚡' : '';
   node("v-"+k.id,{fill:'#251315',stroke:'#e8584e',rx:10,label:k.vill.name,sub:k.vill.title,
-    tcol:'#f3c3bf',scol:'#cf7d7d',badge:vbadge,onclick:()=>showChar(k,'vill')});
+    tcol:'#f3c3bf',scol:'#cf7d7d',badge:vbadge,img:artOf(k,'vill').tile,onclick:()=>showChar(k,'vill')});
 }
 // gurus
 GURUS.forEach((g,i)=>node("g-"+i,{fill:'#10262a',stroke:'#5ad0d0',rx:8,
@@ -476,6 +494,8 @@ function showChar(k,which){
   const col=isH?'var(--hero)':'var(--vill)';
   let html=`<div class="ptop"><span class="ptag" style="background:${col};color:#0d0a14">${isH?'HERO':'VILLAIN'} · ${k.bl==='U'?'Unaligned':'Bloodline '+k.bl}</span>
     <h2>${c.name}</h2><div class="ptitle">${c.title}</div></div>`;
+  const art=artOf(k,which);
+  if(art.tile) html+=`<img class="story-img pimg" src="${art.tile}" data-full="${art.full||art.tile}" alt="${c.name}">`;
   html+=row('Kingdom',`${k.kingdom} <span style="color:var(--dim)">(${k.state}, ${k.region})</span>`);
   html+=row('Bloodline', k.bl==='U'? 'Unrevealed — '+BL.U.en : `${BL[k.bl].name} — ${BL[k.bl].en}`);
   html+=row('Place in the line', c.relation);
@@ -487,6 +507,9 @@ function showChar(k,which){
     if(c.twin) html+=row('Twin','⚡ '+k.vill.name+' (the line’s shadow half)');
   } else if(c.twin){ html+=row('Twin','⚡ '+k.hero.name+' (split at birth)'); }
   html+=row('Note', c.notes, 'note');
+  if(art.shown_as) html+=row('About the picture',`Drawn as “${art.shown_as}”, the name this ${isH?'hero':'villain'} carries in the Chapter 1 story.`,'note');
+  const href=(window.AOM_KINGDOM_LINK||{})[k.id];
+  if(href) html+=`<a class="plink" href="${href}">Open ${k.kingdom} — stories, weapons, art ›</a>`;
   openPanel(html);
 }
 function showFounder(key){const b=BL[key];
@@ -518,7 +541,7 @@ function showHerald(h){
   openPanel(`<div class="ptop"><span class="ptag" style="background:var(--herald);color:#0d0a14">VOID-MAW HERALD</span>
     <h2>${h.name}</h2><div class="ptitle">${h.sub}</div></div>
     ${row('Rises near', k? k.kingdom+' ('+k.state+')':'')}
-    ${row('What they are','Not a villain — a warning. Heroes who kill a Herald in Chapter 2 unwittingly accelerate the Void Maw’s arrival. The three converge in Chapter 4.')}`);
+    ${row('What they are','Not a villain — a warning. Heroes who kill a Herald in Chapter 2 unwittingly accelerate the Void Maw’s arrival. There are four: the fourth is revealed only at the end of Chapter 3. They converge in Chapter 4 and are won back by being named, not killed.')}`);
 }
 
 /* ============================================================

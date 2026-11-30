@@ -27,6 +27,10 @@ content/.../<kingdom>/
 | the kingdom's hero / emblem / weapon | the kingdom's `media/` folder | (kingdom pages already show these) |
 | the whole world (maps, family trees, origins) | `content/world/` or `media/maps/` | linked from World & Lore |
 
+Audio, plain text, generated art, handwriting and kids' books follow the same
+rule — they sit inside the story's own folder. The full layout is in
+[STORY-FOLDERS.md](STORY-FOLDERS.md).
+
 That's all most people need. The rest below is reference for artists.
 
 ---

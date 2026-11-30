@@ -56,7 +56,9 @@ def _extract_array_literal(text: str, anchor: str) -> str:
 
 
 _TYPE_ALIASES = {"env": "environment", "people": "crowd", "char": "hero",
-                 "characters": "hero"}
+                 "characters": "hero", "story": "scene", "guru": "ally"}
+_KNOWN_TYPES = {"hero", "villain", "ally", "animal", "environment", "scene", "relic",
+                "weapon", "crowd", "operative"} | set(_TYPE_ALIASES)
 
 
 def _image_type(name: str) -> str:
@@ -64,7 +66,10 @@ def _image_type(name: str) -> str:
     m = re.match(r"^\d+-.+?_([a-z]+)_", name)  # NN-token_<type>_desc.png
     if m:
         return m.group(1)
-    prefix = re.split(r"[-_]", name.rsplit(".", 1)[0], 1)[0].lower()  # <type>-desc.png
+    parts = re.split(r"[-_]", name.rsplit(".", 1)[0].lower())
+    prefix = parts[0]                                                 # <type>-desc.png
+    if prefix not in _KNOWN_TYPES and len(parts) > 1 and parts[1] in _KNOWN_TYPES:
+        prefix = parts[1]                                             # <state>-<type>-desc.png
     return _TYPE_ALIASES.get(prefix, prefix or "misc")
 
 
@@ -87,10 +92,15 @@ class Catalog:
         self.volumes: list[Volume] = []
         self.spine: list[str] = []                       # ordered story ids
         self._story_dirs: dict[str, Path] = {}           # story_id -> folder/file
+        self._story_folders: dict[str, Path] = {}        # story_id -> sub-story folder
+        self._story_md: dict[str, Path] = {}             # story_id -> story.md / legend.md
         self._bodies: dict[str, Story] = {}              # lazy body cache
         self.kingdom_media_dirs: dict[str, Path] = {}    # slug -> content media/kingdoms dir
         self.kingdom_tile_dirs: dict[str, Path] = {}     # slug -> content media/tiles dir
         self.kingdom_media_roots: dict[str, Path] = {}   # slug -> content media/ root
+        self.kingdom_generated_dirs: dict[str, Path] = {}       # slug -> media/generated
+        self.kingdom_generated_tile_dirs: dict[str, Path] = {}  # slug -> media/generated-tiles
+        assets.reset_index()
         self.build()
 
     # -- build ------------------------------------------------------------- #
@@ -211,9 +221,17 @@ class Catalog:
     def _load_stories(self) -> None:
         for path in sorted(config.CONTENT_DIR.glob("**/stories/*/story.md")):
             self._add_story_md(path)
-        # Fill gaps from the flat story-text/ sources (chapters 2-4, which are
-        # stored one file per kingdom: chapter__kingdom[.__story].txt).
-        for path in sorted(config.STORY_TEXT_DIR.glob("chapter-*__*.txt")):
+        # a sub-story may keep its text in legend.md instead (full-length legends)
+        for path in sorted(config.CONTENT_DIR.glob("**/stories/*/legend.md")):
+            if not (path.parent / "story.md").is_file():
+                self._add_story_md(path)
+        # Fill gaps from plain-text sources (chapters 2-4, one file per story:
+        # chapter__kingdom[__story].txt). They live in each kingdom's own text/
+        # folder; the old flat targets/story-text/ is still read as a fallback.
+        in_folder = [p for n, p in sorted(assets.story_files("text").items())
+                     if n.endswith(".txt") and not n.endswith(".kn.txt")]
+        flat = sorted(config.STORY_TEXT_DIR.glob("chapter-*__*.txt"))
+        for path in in_folder + flat:
             sid = path.stem
             if sid not in self.stories:
                 self._add_story_txt(path, sid)
@@ -239,8 +257,22 @@ class Catalog:
         chapter = config.CHAPTER_SLUG_NUM.get(chapter_slug, 1)
         volume = self._vol_from_path(path)
         sid = f"{chapter_slug}__{kingdom_slug}__{story_slug}"
+        title = meta.get("title", story_slug.replace("-", " ").title())
+        sheet = assets.character_sheet(path.parent)
+        lead = meta.get("lead") or (sheet or {}).get("name")
+        status = str(meta.get("status") or "live").strip().lower()
+        if status not in config.LIVE_STATUSES and not config.SHOW_DRAFTS:
+            # still being written: listed on the kingdom page, not readable yet
+            k = self._ensure_kingdom(kingdom_slug, region=meta.get("region", ""))
+            k.upcoming.append({"title": title, "lead": lead, "status": status,
+                               "summary": meta.get("summary") or "",
+                               "order": int(meta.get("order") or 100)})
+            k.upcoming.sort(key=lambda u: (u["order"], u["title"]))
+            return
         story = Story(
-            id=sid, title=meta.get("title", story_slug.replace("-", " ").title()),
+            id=sid, title=title, kind=str(meta.get("kind") or "side"), lead=lead,
+            summary=meta.get("summary") or None, order=int(meta.get("order") or 100),
+            character=sheet, status=status,
             subtitle=meta.get("subtitle"), motto=meta.get("motto"),
             context=meta.get("context"), volume=volume, chapter=chapter,
             region=meta.get("region"), kingdom_slug=kingdom_slug, story_slug=story_slug,
@@ -250,6 +282,8 @@ class Catalog:
         )
         self.stories[sid] = story
         self._story_dirs[sid] = path.parent
+        self._story_folders[sid] = path.parent
+        self._story_md[sid] = path
         k = self._ensure_kingdom(kingdom_slug, region=meta.get("region", ""))
         if sid not in k.story_ids:
             k.story_ids.append(sid)
@@ -272,7 +306,15 @@ class Catalog:
         else:
             title = (story_slug or kingdom_slug).replace("-", " ").title()
         region = k.region if k else None
+        # a plain-text story filed in <kingdom>/stories/<sub-story>/text/ still
+        # belongs to that sub-story folder (its character.md, images/ …)
+        folder = path.parent.parent if (path.parent.name == "text"
+                                        and path.parent.parent.parent.name == "stories") else None
+        sheet = assets.character_sheet(folder)
+        if folder:
+            self._story_folders[sid] = folder
         story = Story(
+            character=sheet, lead=(sheet or {}).get("name"),
             id=sid, title=title, subtitle=(k.theme if k else None),
             volume=1, chapter=chapter, region=region,
             kingdom_slug=kingdom_slug, story_slug=story_slug or kingdom_slug,
@@ -298,7 +340,7 @@ class Catalog:
 
         A kingdom keeps its curated art in ``<kingdom>/media/kingdoms/`` inside
         the content tree; those are used first. Only kingdoms with no such art
-        fall back to the shared ``generated-images/`` pool. Files follow either
+        fall back to the kingdom's own ``media/generated/`` art. Files follow either
         ``NN-<token>_<type>_<desc>.png`` or a freeform ``<type>-<desc>.png`` name.
         """
         _IMG_EXT = (".png", ".jpg", ".jpeg", ".webp")
@@ -388,7 +430,29 @@ class Catalog:
                 else:
                     k.deity_image = art("god", p)
 
-        # 2) shared pool — only for kingdoms that got nothing above
+        # 2) generated art — only for kingdoms that got nothing above. It lives
+        #    in <kingdom>/media/generated/ (crops in media/generated-tiles/).
+        has_content_art = {k.slug for k in self.kingdoms.values() if k.images}
+        has_content_tiles = {k.slug for k in self.kingdoms.values() if k.tiles}
+        for sub, skip, dirs, route, into, by_type in (
+            ("generated", has_content_art, self.kingdom_generated_dirs,
+             "kingdom-generated", "images", "images_by_type"),
+            ("generated-tiles", has_content_tiles, self.kingdom_generated_tile_dirs,
+             "kingdom-generated-tile", "tiles", "tiles_by_type"),
+        ):
+            for gdir in sorted(config.CONTENT_DIR.glob(f"**/media/{sub}")):
+                k = self.kingdoms.get(gdir.parent.parent.name)
+                if not k or k.slug in skip:   # chapter-level art, or has its own
+                    continue
+                dirs[k.slug] = gdir
+                for p in sorted(gdir.iterdir()):
+                    if p.suffix.lower() not in _IMG_EXT:
+                        continue
+                    url = f"/{route}/{k.slug}/{p.name}"
+                    getattr(k, into).append(url)
+                    getattr(k, by_type).setdefault(_image_type(p.name), []).append(url)
+
+        # 2-old) the former flat pool in targets/ — kept only as a fallback
         has_content_art = {k.slug for k in self.kingdoms.values() if k.images}
         if config.IMAGES_DIR.is_dir():
             for p in sorted(config.IMAGES_DIR.glob("*")):
@@ -494,7 +558,7 @@ class Catalog:
             return None
         story = meta.model_copy(deep=True)
         if meta.source == "story.md":
-            post = frontmatter.load(src / "story.md")
+            post = frontmatter.load(self._story_md.get(sid, src / "story.md"))
             body = post.content
         else:
             body = src.read_text(encoding="utf-8", errors="ignore")
@@ -518,6 +582,20 @@ class Catalog:
     def story_dir(self, sid: str) -> Optional[Path]:
         return self._story_dirs.get(sid)
 
+    def story_folder(self, sid: str) -> Optional[Path]:
+        """The sub-story's own folder (holds images/, character.md …), if any."""
+        return self._story_folders.get(sid)
+
+    def siblings(self, sid: str) -> list[Story]:
+        """Other sub-stories of the same kingdom in the same chapter, in order."""
+        meta = self.stories.get(sid)
+        k = self.kingdoms.get(meta.kingdom_slug) if meta else None
+        if not k:
+            return []
+        sibs = [self.stories[i] for i in k.story_ids
+                if i != sid and i in self.stories and self.stories[i].chapter == meta.chapter]
+        return sorted(sibs, key=lambda s: (s.order, s.title))
+
     def neighbours(self, sid: str) -> tuple[Optional[str], Optional[str]]:
         if sid not in self.spine:
             return None, None
@@ -526,8 +604,22 @@ class Catalog:
         nxt = self.spine[i + 1] if i < len(self.spine) - 1 else None
         return prev, nxt
 
+    def own_images(self, sid: str) -> list[str]:
+        """URLs of the pictures in a sub-story's own ``images/`` folder (no crops)."""
+        folder = self._story_folders.get(sid)
+        if not folder:
+            return []
+        return [f"/story-asset/{sid}/{n}" for n in assets.story_images(folder)
+                if not n.rsplit(".", 1)[0].endswith("_tile")]
+
     def story_gallery(self, sid: str, limit: int = 6) -> list[str]:
-        """Scene / environment art to illustrate a story (from its kingdom)."""
+        """Art to illustrate a story: its own pictures that are not already placed
+        in the text, or — when it has none — scene art from its kingdom."""
+        own = self.own_images(sid)
+        if own:
+            story = self.load_story(sid)
+            placed = set(story.image_urls) if story else set()
+            return [u for u in own if u not in placed]
         meta = self.stories.get(sid)
         k = self.kingdoms.get(meta.kingdom_slug) if meta else None
         if not k:
@@ -547,6 +639,12 @@ class Catalog:
         first thing a reader sees is the character's canonical look.
         """
         meta = self.stories.get(sid)
+        folder = self._story_folders.get(sid)
+        if folder:   # a sub-story with its own crops shows its own cast, lead first
+            own = [n for n in assets.story_images(folder) if n.rsplit(".", 1)[0].endswith("_tile")]
+            if own:
+                own.sort(key=lambda n: ("hero" not in n, "portrait" not in n, n))
+                return [f"/story-asset/{sid}/{n}" for n in own[:limit]]
         k = self.kingdoms.get(meta.kingdom_slug) if meta else None
         if not k:
             return []
@@ -612,6 +710,46 @@ class Catalog:
             return []
         ids = k.heroes + k.villains
         return [self.characters[c] for c in ids if c in self.characters]
+
+    def character_art(self, c: Character) -> dict:
+        """Portrait for a hero or villain: ``{tile, full, shown_as}``.
+
+        ``tile`` is the 16:9 face crop for cards, ``full`` the whole picture. The
+        art is the kingdom's hero / villain art. Where the picture was drawn for a
+        differently-named character (the Chapter 1 short stories name many villains
+        differently from the canon list), ``shown_as`` carries that name so the
+        page can say so instead of mislabelling the picture.
+        """
+        k = self.kingdoms.get(c.kingdom_slug)
+        if not k:
+            return {}
+        norm = lambda s: re.sub(r"[^a-z0-9]", "", (s or "").lower())
+        key = norm(c.name)
+        name_of = lambda u: norm(u.rsplit("/", 1)[-1])
+        tiles = sorted(k.tiles_by_type.get(c.role, []), key=lambda u: ("__" in u, u))
+        fulls = sorted(k.images_by_type.get(c.role, []), key=lambda u: ("__" in u, u))
+        pick = lambda urls: next((u for u in urls if key and key in name_of(u)), None)
+        tile, full = pick(tiles), pick(fulls)
+        matched = bool(tile or full)
+        tile = tile or (tiles[0] if tiles else None)
+        full = full or (fulls[0] if fulls else None)
+        if not (tile or full):
+            return {}
+        shown_as = None
+        if not matched:
+            # the kingdom's Chapter 1 story names the character the art was made for
+            for sid in k.story_ids:
+                s = self.stories.get(sid)
+                other = (s.hero if c.role == "hero" else s.villain) if s and s.chapter == 1 else None
+                if other and norm(other) != key and norm(other) in name_of(tile or full):
+                    shown_as = other
+                    break
+            if not shown_as:   # no story names them: read the name off the picture file
+                m = re.match(r"^\d+-.+?_[a-z]+_(.+?)(?:__.*)?(?:_tile)?\.\w+$",
+                             (tile or full).rsplit("/", 1)[-1])
+                if m:
+                    shown_as = m.group(1).replace("_", " ").title()
+        return {"tile": tile or full, "full": full or tile, "shown_as": shown_as}
 
     def search(self, query: str, limit: int = 50) -> dict:
         q = query.lower().strip()

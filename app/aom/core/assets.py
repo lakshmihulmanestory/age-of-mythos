@@ -30,6 +30,39 @@ def story_asset_path(story_dir: Path, filename: str) -> Path | None:
     return None
 
 
+def character_sheet(story_dir: Path | None) -> dict | None:
+    """A sub-story's ``character.md``: the lead's identity, strengths, weaknesses
+    and weapons. Returns None when the file is missing or has no name."""
+    if story_dir is None or not (story_dir / "character.md").is_file():
+        return None
+    import frontmatter
+    try:
+        post = frontmatter.load(story_dir / "character.md")
+    except Exception:
+        return None
+    m = post.metadata
+
+    def items(key: str) -> list[str]:
+        v = m.get(key) or []
+        v = [v] if isinstance(v, str) else v
+        return [str(x).strip() for x in v if str(x).strip()]
+
+    name = str(m.get("name") or "").strip()
+    if not name:
+        return None
+    notes = post.content.strip()
+    if notes.startswith("Notes about this character:"):   # untouched template text
+        notes = ""
+    return {
+        "name": name, "role": str(m.get("role") or "hero").strip(),
+        "title": str(m.get("title") or "").strip(),
+        "identity": str(m.get("identity") or "").strip(),
+        "strengths": items("strengths"), "weaknesses": items("weaknesses"),
+        "weapons": items("weapons"), "portrait": str(m.get("portrait") or "").strip(),
+        "notes": notes,
+    }
+
+
 def volume_map_url(vol_num: int) -> str | None:
     """Served URL of the continent map art for a volume, if the file exists."""
     stem = config.VOL_MAP.get(vol_num)
@@ -56,6 +89,31 @@ def chapter_cover_url(chapter_num: int) -> str | None:
     return None
 
 
+# Story files that live inside the story's own folder (docs/STORY-FOLDERS.md):
+#   <kingdom>/audio/<story-id>.m4a | .kn.mp3      <kingdom>/text/<story-id>.txt | .kn.txt
+# Indexed once by file name, because story ids are unique across the whole tree.
+_story_files: dict[str, dict[str, Path]] = {}
+
+
+def reset_index() -> None:
+    """Forget the in-folder file index (called when the catalog rebuilds)."""
+    _story_files.clear()
+
+
+def story_files(sub: str) -> dict[str, Path]:
+    """``{file name: path}`` for every ``content/**/<sub>/chapter-*`` file."""
+    if sub not in _story_files:
+        _story_files[sub] = {
+            p.name: p for p in sorted(config.CONTENT_DIR.glob(f"**/{sub}/chapter-*"))
+            if p.is_file()}
+    return _story_files[sub]
+
+
+def story_audio_path(filename: str) -> Path | None:
+    """On-disk path of an in-folder narration file, by file name."""
+    return story_files("audio").get(filename)
+
+
 def _first_existing(candidates: list[tuple]) -> str | None:
     """candidates: list of (path, served_url). Return the first url that exists."""
     for path, url in candidates:
@@ -67,6 +125,11 @@ def _first_existing(candidates: list[tuple]) -> str | None:
 def find_audio_en(story_id: str) -> str | None:
     """English narration URL for a story, if any exists."""
     short = "__".join(story_id.split("__")[:2])
+    in_folder = story_files("audio")
+    for base in (story_id, short):     # the story's own audio/ folder comes first
+        for ext in (".m4a", ".mp3"):
+            if f"{base}{ext}" in in_folder:
+                return f"/story-audio/{base}{ext}"
     cands: list[tuple] = []
     for ext in (".m4a", ".mp3"):
         cands.append((config.AUDIO_DIR / f"{story_id}{ext}", f"/media/audio/{story_id}{ext}"))
@@ -81,6 +144,10 @@ def find_audio_en(story_id: str) -> str | None:
 def find_audio_kn(story_id: str) -> str | None:
     """Kannada narration URL for a story, if any exists."""
     short = "__".join(story_id.split("__")[:2])
+    in_folder = story_files("audio")
+    for base in (story_id, short):
+        if f"{base}.kn.mp3" in in_folder:
+            return f"/story-audio/{base}.kn.mp3"
     cands = [
         (config.AUDIO_DIR / "kannada" / f"{story_id}.kn.mp3",
          f"/media/audio/kannada/{story_id}.kn.mp3"),
@@ -99,13 +166,19 @@ def find_story_text_kn(story_id: str, story_dir: Path | None) -> Path | None:
     """Kannada prose source for a story, if one has been provided.
 
     Mirrors the audio convention: a translation may live beside the English
-    ``story.md`` (as ``story.kn.md``) or in ``targets/story-text/kannada/``,
-    keyed by full story id or the ``chapter__kingdom`` short id.
+    ``story.md`` (as ``story.kn.md``), in the kingdom's own ``text/`` folder, or
+    in the old flat ``targets/story-text/kannada/``, keyed by full story id or
+    the ``chapter__kingdom`` short id.
     """
     short = "__".join(story_id.split("__")[:2])
     cands: list[Path] = []
     if story_dir is not None and story_dir.is_dir():
         cands += [story_dir / "story.kn.md", story_dir / "story-kn.md"]
+    in_folder = story_files("text")
+    for base in (story_id, short):
+        for ext in (".kn.txt", ".kn.md"):
+            if f"{base}{ext}" in in_folder:
+                cands.append(in_folder[f"{base}{ext}"])
     kn_dir = config.STORY_TEXT_DIR / "kannada"
     for base in (story_id, short):
         cands += [kn_dir / f"{base}.kn.txt", kn_dir / f"{base}.kn.md"]

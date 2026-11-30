@@ -19,7 +19,7 @@
 
 ## Batch 1 — South (5)
 
-- [x] **01 · Karnataka** — Vijayanagara-Reborn — *The Boy Who Carved the River Back* — `south/vijayanagara-reborn/stories/buried-temple/legend.md` — **~13,500 words**
+- [x] **01 · Karnataka** — Vijayanagara-Reborn — *The Boy Who Carved the River Back* — `south/vijayanagara-reborn/stories/the-boy-who-carved-the-river-back/legend.md` — **~13,500 words**
 - [ ] **02 · Kerala** — Parashurama-Kshetra — `south/parashurama-kshetra/stories/the-109th-form/legend.md`
 - [ ] **03 · Tamil Nadu** ♀ — Sangam-Tamilakam — `south/sangam-tamilakam/stories/song-that-shatters/legend.md`
 - [ ] **04 · Andhra Pradesh** ♀ — Dharmakshetra-Amaravati — `south/dharmakshetra-amaravati/stories/the-rivers-oath/legend.md`
@@ -70,7 +70,7 @@
 ## Final pass (after all 30)
 
 - [ ] **F1** — Uniqueness audit: no two stories share a totem, profession, rise-shape, or villain type
-- [ ] **F2** — Confirm exactly 25 male-led / 5 female-led
+- [ ] **F2** — Confirm all 30 male-led (rule R8 changed 2026-11-30; redesign the five slate rows marked ♀ first)
 - [ ] **F3** — Resolve every `⚠️ VERIFY` line (fact-check or reword)
 - [ ] **F4** — Retire old `story.md`, promote `legend.md` → `story.md`
 - [ ] **F5** — Regenerate `Volume-1-Kingdoms-Index.csv` and `Story-Workbook-Index.md`

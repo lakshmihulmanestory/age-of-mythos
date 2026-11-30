@@ -1,12 +1,14 @@
 # Age of Mythos — application layer (`app/`)
 
-This folder holds the **website code**. The **story itself stays outside it**, at
-the repository root (`content/`, `story-text/`, `audio/`, `generated-images/`,
-`media/`). Nothing here ever changes your writing — it only reads and presents it.
+This folder holds the **website code**. The **story itself stays outside it**, in
+`content/` — each story's text, audio and pictures sit inside that story's own
+folder (see `docs/STORY-FOLDERS.md`). `targets/` holds whole-volume outputs and
+`media/` holds maps and covers. Nothing here ever changes your writing — it only
+reads and presents it.
 
 ```
 age-of-mythos/
-├── content/, story-text/, audio/, …   the story (untouched)
+├── content/, targets/, media/         the story (untouched)
 ├── app/
 │   ├── aom/core/    shared library: reads the story into one structured "world"
 │   ├── aom/web/     the website (modern reader) + a JSON API for game-building
@@ -90,3 +92,4 @@ app/.venv/bin/python mcp-server/server.py     # speaks MCP over stdio
 | `AOM_REPO_ROOT` | the repo root | where the story content lives |
 | `AOM_PORT` / `AOM_HOST` | `5566` / `0.0.0.0` | website address |
 | `AOM_RELOAD` | unset | set to `1` for auto-reload while developing |
+| `AOM_SHOW_DRAFTS` | unset | set to `1` to read sub-stories that are not yet `live` (drafts, handwritten) |

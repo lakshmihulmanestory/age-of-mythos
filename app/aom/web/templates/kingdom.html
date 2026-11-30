@@ -117,16 +117,27 @@
   {{ shelf('Relics', 'Artifacts of power', relics|map('to_item')|list, 'contain', 'square') }}
 
   {# ---------- stories ---------- #}
-  {% if stories %}
+  {# The kingdom is the main story; these are the sub-stories inside it. #}
+  {% if stories or k.upcoming %}
   <section class="artsec">
-    <div class="artsec-head"><h2>Stories</h2></div>
+    <div class="artsec-head"><h2>Stories of {{ k.name }}</h2>
+      <p>The kingdom is the main story. These are the tales told inside it.</p></div>
     <div class="cards">
       {% for s in stories %}
       <a class="scard" href="/read/{{ s.id }}">
-        <div class="region">Chapter {{ s.chapter }}</div>
+        <div class="region">Chapter {{ s.chapter }}{% if s.kind == 'main' %} · Main legend{% endif %}{% if s.status not in ('live', 'reviewed', 'final') %} · {{ s.status }}{% endif %}</div>
         <h3>{{ s.title }}</h3>
-        {% if s.motto %}<div class="motto">{{ s.motto }}</div>{% endif %}
+        {% if s.summary %}<div class="motto">{{ s.summary }}</div>{% elif s.motto %}<div class="motto">{{ s.motto }}</div>{% endif %}
+        {% if s.lead %}<div class="who">Follows {{ s.lead }}</div>{% endif %}
       </a>
+      {% endfor %}
+      {% for u in k.upcoming %}
+      <div class="scard upcoming">
+        <div class="region">In progress · {{ u.status }}</div>
+        <h3>{{ u.title }}</h3>
+        {% if u.summary %}<div class="motto">{{ u.summary }}</div>{% endif %}
+        {% if u.lead %}<div class="who">Follows {{ u.lead }}</div>{% endif %}
+      </div>
       {% endfor %}
     </div>
   </section>

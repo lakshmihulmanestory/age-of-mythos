@@ -7,15 +7,15 @@
 | Emotional sentiment (rasa) | 8 | *Veera* + *karuna*; honour without killing |
 | Comedy / lightness | 2 | Festival color could add lightness |
 | Heroism | 9 | Refuses to kill; takes the blow instead |
-| Hero character arc | 8 | Proving a daughter can carry the dao → evolving the warrior code |
+| Hero character arc | 8 | Proving a dreamer can carry the dao → evolving the warrior code |
 | Villain character arc | 8 | The wounded pride of a vanishing identity |
 | Muscle / action power | 8 | Master of 16 tribal styles; the unused dao |
 | Intelligence / strategy | 7 | Unites 16 tribes; de-escalation as tactic |
 | Creativity / originality | 8 | "Taking a blow proves more than taking a head" |
 | Real-world connection | 10 | Naga headhunting history, Hornbill Festival, 16 tribes |
 | Mother sentiment | 2 | Absent |
-| Father sentiment | 9 | The father who wanted a son — and finally understands |
-| Family / sibling bonding | 6 | Father–daughter; the 16 tribes as fragile family |
+| Father sentiment | 9 | The father who wanted a headhunter's heir — and finally understands |
+| Family / sibling bonding | 6 | Father–son; the 16 tribes as fragile family |
 | Volume interconnection | 9 | NE cluster; the unity-vs-tradition theme runs through Ch2–3 |
 | Film / visual potential | 9 | Hornbill Festival, skull-trees of Saramati, the dao that never cuts |
 | Publish-readiness | 7 | Strong identity & arc; needs more plot beats |
@@ -23,7 +23,7 @@
 ### 2. Cast (depth & web)
 - **Dzulevira** — finest Naga warrior; refuses to kill.
 - **Ao-Rakshas** — ghost-army builder of the old headhunting pride.
-- **Her father** — wanted a son; comes to understand her path.
+- **His father** — wanted a warrior son; comes to understand his path.
 - **Liyaba's ghost** — the haunting old way.
 - *Gaps:* a **mother**, a young warrior seduced by the old pride.
 

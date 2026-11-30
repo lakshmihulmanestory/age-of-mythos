@@ -18,8 +18,9 @@ from pypdf import PdfReader, PdfWriter
 from reportlab.pdfgen import canvas
 from reportlab.lib.colors import Color
 
-BASE = Path("/Users/smk/repos/age-of-mythos/targets/story-text")
-STORIES_DIR = Path("/Users/smk/repos/age-of-mythos/image-prompts/stories")
+BASE = Path(__file__).resolve().parent
+CONTENT = BASE.parent.parent / "content"
+STORIES_DIR = BASE.parent.parent / "image-prompts" / "stories"
 OUT = BASE / "print-pdf" / "by-region"
 OUT.mkdir(parents=True, exist_ok=True)
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -198,13 +199,19 @@ def make_booklet(stories, cover_title, cover_sub, lang, out_name):
         print(f"  {out_name}  {total} pages, {n} stories")
 
 
+def story_text_files(prefix, ext):
+    """Plain-text story files for one chapter, from each story's own text/ folder."""
+    found = [p for p in CONTENT.glob(f"**/text/{prefix}*{ext}")
+             if ext == ".kn.txt" or not p.name.endswith(".kn.txt")]
+    return sorted(found, key=lambda p: p.name)
+
+
 def build(lang):
-    folder = BASE if lang == "en" else BASE / "kannada"
     ext = ".txt" if lang == "en" else ".kn.txt"
     lang_label = "English" if lang == "en" else "ಕನ್ನಡ"
     LG = lang.upper()
     for ch, (prefix, ch_title) in CHAPTERS.items():
-        files = sorted(folder.glob(f"{prefix}*{ext}"))
+        files = story_text_files(prefix, ext)
         if ch == 4:
             # saga-wide: single booklet, no region split
             stories = [(story_title(f.name, prefix),

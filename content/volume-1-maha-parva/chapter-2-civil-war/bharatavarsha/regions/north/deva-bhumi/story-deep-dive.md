@@ -13,7 +13,7 @@
 | Intelligence / strategy | 9 | Exposing the forged cadre; amending the charter |
 | Creativity / originality | 7 | Corruption-as-disaster; the buried warning |
 | Real-world connection | 10 | Char Dham pilgrimage, IAS fraud, disaster mismanagement, 2013 floods |
-| Mother sentiment | 5 | Could continue her avalanche-family grief |
+| Mother sentiment | 5 | Could continue his avalanche-family grief |
 | Father sentiment | 4 | Underused |
 | Family / sibling bonding | 5 | The healer–protector pairing |
 | Volume interconnection | 9 | **The Aulakh surname surfaces openly here**; North cluster; Kedar arc |

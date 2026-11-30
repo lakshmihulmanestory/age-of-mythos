@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}The Connection Tree — Age of Mythos{% endblock %}
+{% block head %}
+<style>{{ tree_style|safe }}</style>
+<style>
+  /* the tree sits inside the normal site page, under the top bar */
+  .ct-page { position: relative; overflow: hidden; }
+  .ct-page .ct-head { padding: 22px 22px 10px; }
+  .ct-page .ct-links { margin-top: 8px; font-size: .78rem; }
+  .ct-page .ct-links a { color: var(--gold); margin: 0 .5rem; }
+  .ct-page #stage { position: relative; inset: auto; z-index: 0; height: calc(100vh - 230px); min-height: 520px; }
+  .ct-page .zoom, .ct-page .legend { position: absolute; }
+  .ct-page #panel { top: 53px; height: calc(100vh - 53px); z-index: 45; }
+  .ct-page #panel .pimg { display: block; width: calc(100% - 44px); margin: 0 22px 14px; border-radius: 12px;
+    aspect-ratio: 16 / 9; object-fit: cover; cursor: zoom-in; box-shadow: none; }
+  .ct-page #panel .plink { display: inline-block; margin: 14px 22px 22px; color: var(--gold); font-size: .8rem; }
+  footer.foot { margin-top: 0; }
+</style>
+{% endblock %}
+{% block content %}
+<div class="ct-page">
+  {{ tree_body|safe }}
+</div>
+<script>
+  // portraits and kingdom links for the tree, from the same data as the rest of the site
+  window.AOM_ART = {{ art_json|safe }};
+  window.AOM_KINGDOM_LINK = {{ links_json|safe }};
+</script>
+<script>{{ tree_script|safe }}</script>
+{% endblock %}

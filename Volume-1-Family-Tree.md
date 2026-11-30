@@ -30,9 +30,9 @@ flowchart TD
   ANC --> E["◆ SAGARAVAMSHA · E<br/><i>Ocean & Stone</i><br/>West + South coast"]
 
   %% --- Bloodline A ---
-  A --> A1["● Tungabhadra ♛<br/><i>Karnataka</i> · Maha-Empress / heir"]
+  A --> A1["● Tungabhadra ♛<br/><i>Karnataka</i> · Maha-Emperor / heir"]
   A --> A2["● Parashurama ◇<br/><i>Kerala</i> · granduncle, eldest elder"]
-  A --> A3["● Krishnaveni<br/><i>Andhra Pradesh</i> · half-sister of Tungabhadra"]
+  A --> A3["● Krishnaveni<br/><i>Andhra Pradesh</i> · half-brother of Tungabhadra"]
   A --> A4["● Vanajara<br/><i>Jharkhand</i> · distant cousin (also Vana-Kula)"]
 
   %% --- Bloodline B ---
@@ -43,9 +43,9 @@ flowchart TD
   B --> B5["● Sharad-Pandit<br/><i>Kashmir</i> · added scholar-branch"]
 
   %% --- Bloodline C ---
-  C --> C1["● Kamalavarna ♛ ◇<br/><i>Assam</i> · matriarch of the line"]
-  C --> C2["● Meghanadi<br/><i>Meghalaya</i> · younger sister"]
-  C --> C3["● Dzulevira<br/><i>Nagaland</i> · niece"]
+  C --> C1["● Kamalavarna ♛ ◇<br/><i>Assam</i> · elder and maternal uncle of the line"]
+  C --> C2["● Meghanadi<br/><i>Meghalaya</i> · younger brother"]
+  C --> C3["● Dzulevira<br/><i>Nagaland</i> · nephew"]
   C --> C4["● Sundarvani<br/><i>West Bengal</i> · delta cousin"]
   C --> C5["● Moirangthem<br/><i>Manipur</i> · cousin (Sangai house)"]
 
@@ -60,8 +60,8 @@ flowchart TD
   %% --- Bloodline E ---
   E --> E1["● Sagaradeva ☄<br/><i>Goa</i> · direct heir"]
   E --> E2["● Simhavikrama<br/><i>Gujarat</i> · desert-edge cousin"]
-  E --> E3["● Shivagati ♛<br/><i>Maharashtra</i> · mountain niece"]
-  E --> E4["● Mrigatrishna<br/><i>Rajasthan</i> · desert-queen cousin"]
+  E --> E3["● Shivagati ♛<br/><i>Maharashtra</i> · mountain nephew"]
+  E --> E4["● Mrigatrishna<br/><i>Rajasthan</i> · desert-king cousin"]
   E --> E5["● Onge-Nakshatra<br/><i>Andaman</i> · added ocean-branch"]
 
   classDef founder fill:#2a1c33,stroke:#c44daa,color:#f3d9ee,font-weight:bold;
@@ -70,8 +70,8 @@ flowchart TD
   class A1,B1,B2,C1,E3 seat;
 ```
 
-> **Bloodline-A note (restructure):** after Tungabhadra falls in late Ch 2 her elephant-bond
-> and the line's headship pass to **Krishnadevaraya-Bhrata** — the line survives the empress.
+> **Bloodline-A note (restructure):** after Tungabhadra falls in late Ch 2 his elephant-bond
+> and the line's headship pass to **Krishnadevaraya-Bhrata** — the line survives the emperor.
 
 ---
 
@@ -91,7 +91,7 @@ flowchart LR
   subgraph B["SURYAVAMSHA · B — Solar"]
     direction TB
     b1["● Gangaputra"] -. half-brother .-> b1v["▲ Adharma<br/>Karna-shadow"]
-    b3["● Kurukshetraa"] -. husband-rival .-> b3v["▲ Kuru-Bhasma"]
+    b3["● Kurukshetraa"] -. sworn-brother rival .-> b3v["▲ Kuru-Bhasma"]
     b2["● Dvadashashringa"] -. maternal uncle .-> b2v["▲ Adharma-Kendra<br/>Shakuni"]
     b4["● Panchanada"] -. disinherited brother .-> b4v["▲ Panchavish"]
   end
@@ -135,8 +135,8 @@ flowchart TD
   E(["E · Sagaravamsha"]):::e
 
   A == "Gangaputra's mother is A-born<br/>→ Gangaputra & Tungabhadra are first cousins<br/>(Ch 4 unification fulcrum)" ==> B
-  B == "Kurukshetraa's grandmother is D<br/>→ a forest-mother's voice returns in her trial" ==> D
-  C == "Sundarvani married into B via her father<br/>→ her child is Adharma's nephew" ==> B
+  B == "Kurukshetraa's grandmother is D<br/>→ a forest-mother's voice returns in his trial" ==> D
+  C == "Sundarvani married into B via his father<br/>→ his child is Adharma's nephew" ==> B
   E == "Shivagati's mother is C<br/>→ Shivagati & Kamalavarna are cousins<br/>(Ch 3 alliance is blood, not strategy)" ==> C
 
   classDef a fill:#3a2a14,stroke:#e0a93a,color:#ffe;
@@ -235,7 +235,7 @@ Mahabharata mirror-roles below and acquire their ancestral claims in Ch 2+.
 
 ## 8. New cast introduced for Ch 2–4
 
-- **Hampi-of-the-Bronze** — Tungabhadra's young ward; becomes her Ch 3 conscience.
+- **Hampi-of-the-Bronze** — Tungabhadra's young ward; becomes his Ch 3 conscience.
 - **Yamunadatta** — Gangaputra × an A-noblewoman's son; spark for the UP civil war.
 - **Aranya-Putri** — Dandakarni's adopted forest-daughter; spark for the urban/tribal split.
 - **Sangaputra** — Moirangthem × Dzulevira's elder sister's child; the Manipur–Nagaland weave.

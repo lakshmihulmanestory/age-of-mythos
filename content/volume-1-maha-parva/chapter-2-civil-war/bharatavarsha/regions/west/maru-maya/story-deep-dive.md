@@ -1,12 +1,12 @@
 # Deep-Dive (Ch 2 — Civil War) — *Maru-Maya*
-**Kingdom:** Maru-Maya (Rajasthan) · **Region:** West · **Hero:** Mrigatrishna · **Civil war:** her foster-grandfather **Maru-Yama** forged land-deeds to resurrect a dead daughter on paper — 211 families lost their ancestral homes
+**Kingdom:** Maru-Maya (Rajasthan) · **Region:** West · **Hero:** Mrigatrishna · **Civil war:** his foster-grandfather **Maru-Yama** forged land-deeds to resurrect a dead daughter on paper — 211 families lost their ancestral homes
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
 |---|---|---|
 | Emotional sentiment (rasa) | 9 | *Karuna*; a beloved elder's forgery; grief that displaces 211 families |
 | Comedy / lightness | 2 | Could use a desert-court foil |
-| Heroism | 8 | Restoring 211 families; confronting the elder she loves |
+| Heroism | 8 | Restoring 211 families; confronting the elder he loves |
 | Hero character arc | 8 | From illusionist → strategist-counsellor who rights a ledger |
 | Villain character arc | 9 | **Maru-Yama** — a grandfather whose love became fraud; deeply tragic |
 | Muscle / action power | 5 | Illusion & politics over force |
@@ -15,14 +15,14 @@
 | Real-world connection | 10 | Rajput land-deeds, Mahapanchayat, Chittorgarh, displacement |
 | Mother sentiment | 5 | The dead daughter written back to life |
 | Father sentiment | 9 | The foster-grandfather (Maru-Yama) is the emotional core |
-| Family / sibling bonding | 8 | Mrigatrishna & her foster-grandfather |
-| Volume interconnection | 9 | West cluster under Simhavikrama; **Aulakh** network surfaces; she becomes Ch4 strategist |
+| Family / sibling bonding | 8 | Mrigatrishna & his foster-grandfather |
+| Volume interconnection | 9 | West cluster under Simhavikrama; **Aulakh** network surfaces; he becomes Ch4 strategist |
 | Film / visual potential | 8 | Vijay-Stambh courtyard, forged ledgers, the rotated victory-tower (Maw-sign) |
 | Publish-readiness | 7 | Strong tragic premise; needs the elemental Ch1 villain reconciled |
 
 ### 2. Cast (depth & web)
 - **Mrigatrishna** — illusionist → West strategist-counsellor (Ch4 elder).
-- **Maru-Yama** — her foster-grandfather; forged the deeds out of grief.
+- **Maru-Yama** — his foster-grandfather; forged the deeds out of grief.
 - **The 211 displaced families** — the human cost.
 - *Seeds:* **Aulakh-International-Lahore** (investigated here); the Ratan-Singh governorship.
 - *Gaps:* the Ch1 sand-demon (Maru-Rakshasa) — reconcile the two "Maru" villains.

@@ -122,6 +122,7 @@ def kingdom_page(request: Request, slug: str):
     heroes = [x for x in chars if x.role == "hero"]
     villains = [x for x in chars if x.role == "villain"]
     stories = [c.story_meta(s) for s in k.story_ids if c.story_meta(s)]
+    stories.sort(key=lambda s: (s.chapter, s.order, s.title))
     return templates.TemplateResponse(request, "kingdom.html", _ctx(request, k=k, heroes=heroes, villains=villains, stories=stories))
 
 
@@ -136,6 +137,8 @@ def read(request: Request, sid: str):
         request, story=story,
         kingdom=c.kingdom(story.kingdom_slug),
         gallery=c.story_gallery(sid),
+        siblings=c.siblings(sid),
+        own_images=bool(c.own_images(sid)),
         prev=c.story_meta(prev) if prev else None,
         nxt=c.story_meta(nxt) if nxt else None,
     ))
@@ -143,8 +146,12 @@ def read(request: Request, sid: str):
 
 @app.get("/characters", response_class=HTMLResponse)
 def characters_page(request: Request):
-    chars = sorted(get_catalog().characters.values(), key=lambda x: (x.role, x.name))
-    return templates.TemplateResponse(request, "characters.html", _ctx(request, characters=chars))
+    c = get_catalog()
+    chars = sorted(c.characters.values(), key=lambda x: (x.role, x.name))
+    art = {x.id: c.character_art(x) for x in chars}
+    kingdom_names = {k.slug: k.name for k in c.kingdoms.values()}
+    return templates.TemplateResponse(request, "characters.html", _ctx(
+        request, characters=chars, art=art, kingdom_names=kingdom_names))
 
 
 @app.get("/search", response_class=HTMLResponse)
@@ -157,7 +164,7 @@ def search_page(request: Request, q: str = ""):
 def story_asset(sid: str, filename: str):
     """Serve an image/video that lives inside a story's own folder."""
     from aom.core import assets
-    story_dir = get_catalog().story_dir(sid)
+    story_dir = get_catalog().story_folder(sid)
     if story_dir is None or story_dir.is_file():
         raise HTTPException(404, "no assets for this story")
     path = assets.story_asset_path(story_dir, filename)
@@ -190,6 +197,37 @@ def kingdom_tile(slug: str, filename: str):
     return FileResponse(target)
 
 
+def _serve_from(base, filename: str):
+    if base is None:
+        raise HTTPException(404, "no media for this kingdom")
+    target = (base / filename).resolve()
+    if base.resolve() not in target.parents or not target.is_file():
+        raise HTTPException(404, "asset not found")
+    return FileResponse(target)
+
+
+@app.get("/kingdom-generated/{slug}/{filename}")
+def kingdom_generated(slug: str, filename: str):
+    """Serve generated art from a kingdom's ``media/generated`` folder."""
+    return _serve_from(get_catalog().kingdom_generated_dirs.get(slug), filename)
+
+
+@app.get("/kingdom-generated-tile/{slug}/{filename}")
+def kingdom_generated_tile(slug: str, filename: str):
+    """Serve a 16:9 crop from a kingdom's ``media/generated-tiles`` folder."""
+    return _serve_from(get_catalog().kingdom_generated_tile_dirs.get(slug), filename)
+
+
+@app.get("/story-audio/{filename}")
+def story_audio(filename: str):
+    """Serve narration that lives in a story's own ``audio/`` folder."""
+    from aom.core import assets
+    path = assets.story_audio_path(filename)
+    if not path:
+        raise HTTPException(404, "audio not found")
+    return FileResponse(path)
+
+
 @app.get("/kingdom-art/{slug}/{path:path}")
 def kingdom_art(slug: str, path: str):
     """Serve any curated art (emblem/weapons/vehicles/tattoo/…) from a kingdom's
@@ -204,13 +242,37 @@ def kingdom_art(slug: str, path: str):
 
 
 @app.get("/connections", response_class=HTMLResponse)
-def connections():
-    """The interactive family/connection tree for Volume I."""
+def connections(request: Request):
+    """The interactive family/connection tree for Volume I.
+
+    The tree itself (data, drawing code, styles) lives with the story in
+    ``connections.html``. Here it is lifted into the normal site page — top bar,
+    theme, picture viewer — and handed each character's portrait.
+    """
+    import json
+    import re
     p = (config.CONTENT_DIR /
          "volume-1-maha-parva/chapter-1-rise-of-legends/connections.html")
     if not p.is_file():
         raise HTTPException(404, "no connection map")
-    return HTMLResponse(p.read_text(encoding="utf-8"))
+    src = p.read_text(encoding="utf-8")
+    style = "\n".join(re.findall(r"<style>(.*?)</style>", src, re.S))
+    # keep the tree's colours and rules inside its own box, not the whole site
+    style = style.replace(":root{", ".ct-page{").replace("body{", ".ct-page{")
+    body = re.search(r'(<div class="ct-head">.*?</aside>)', src, re.S)
+    script = re.search(r"<script>(.*?)</script>", src, re.S)
+    if not (body and script):
+        raise HTTPException(500, "connection map is not in the expected shape")
+    c = get_catalog()
+    art: dict = {}
+    for ch in c.characters.values():
+        a = c.character_art(ch)
+        if a:
+            art.setdefault(ch.kingdom_id, {})["hero" if ch.role == "hero" else "vill"] = a
+    links = {k.id: f"/k/{k.slug}" for k in c.kingdoms.values()}
+    return templates.TemplateResponse(request, "connections.html", _ctx(
+        request, tree_style=style, tree_body=body.group(1), tree_script=script.group(1),
+        art_json=json.dumps(art), links_json=json.dumps(links)))
 
 
 @app.get("/healthz")

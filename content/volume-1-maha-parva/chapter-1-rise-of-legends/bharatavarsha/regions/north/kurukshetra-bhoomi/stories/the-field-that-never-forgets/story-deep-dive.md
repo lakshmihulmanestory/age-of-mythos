@@ -4,7 +4,7 @@
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
 |---|---|---|
-| Emotional sentiment (rasa) | 8 | *Veera* + *shanta*; the screams of the war-dead as her companions |
+| Emotional sentiment (rasa) | 8 | *Veera* + *shanta*; the screams of the war-dead as his companions |
 | Comedy / lightness | 1 | None — solemn battlefield philosophy |
 | Heroism | 8 | Born of the field; carries dharma's last light |
 | Hero character arc | 8 | Must answer the unanswerable or watch the age darken |
@@ -16,7 +16,7 @@
 | Mother sentiment | 7 | Born in a crater; the grandmother-matriarch (Ch2) |
 | Father sentiment | 3 | Underused |
 | Family / sibling bonding | 6 | The Yagnopavita matriarchal line (huge in Ch2) |
-| Volume interconnection | 9 | North cluster; becomes regent; the Khap/marriage arc in Ch2 |
+| Volume interconnection | 9 | North cluster; becomes regent; the Khap/sworn-brotherhood arc in Ch2 |
 | Film / visual potential | 8 | Dawn battlefield, Bhishma's shadow, blackbucks at the edge |
 | Publish-readiness | 6 | Powerful idea; needs human stakes beyond the debate |
 
@@ -24,7 +24,7 @@
 - **Kurukshetraa** — battlefield-born; mace that shouts *DHARMA*.
 - **Kali-Yoddha** — the walking doubt; converts by questioning.
 - **Bhishma's shadow** — the silent third presence.
-- **The Yagnopavita matriarchs** — her lineage (central in Ch2).
+- **The Yagnopavita matriarchs** — his lineage (central in Ch2).
 - *Gaps:* a **father**, a peer/rival who *does* fall to Kali-Yoddha.
 
 ### 3. What to Add (publishable & filmable)

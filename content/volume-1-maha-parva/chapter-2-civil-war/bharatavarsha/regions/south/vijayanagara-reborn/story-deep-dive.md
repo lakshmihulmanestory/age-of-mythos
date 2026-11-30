@@ -13,7 +13,7 @@
 | Intelligence / strategy | 9 | "Build next to, not on top of"; the Council summons |
 | Creativity / originality | 10 | The throne-stone refused; "two moons"; the mouth opening |
 | Real-world connection | 10 | Hampi/Vijayanagara, Talikota (1565), musical pillars, stone chariot |
-| Mother sentiment | 8 | Tungabhadra as foster-mother to Hampi-of-the-Bronze |
+| Mother sentiment | 8 | Tungabhadra as foster-father to Hampi-of-the-Bronze |
 | Father sentiment | 8 | Krishnadevaraya as foster-father; the dead twin |
 | Family / sibling bonding | 10 | Twin brothers (hero & villain); the orphan child |
 | Volume interconnection | 10 | **The spine of the whole volume** — the Maha-Adhipati & Maw origin |
@@ -23,13 +23,13 @@
 ### 2. Cast (depth & web)
 - **Krishnadevaraya-Bhrata** — the future Maha-Adhipati; brother of the villain.
 - **Bhoomi-Takshaka** — his twin; the villain who breaks Karnataka (dies before Ch4; named first inside the Maw).
-- **Tungabhadra** — foster-mother of the orphan; dies in the temple-quake.
+- **Tungabhadra** — foster-father of the orphan; dies in the temple-quake.
 - **Hampi-of-the-Bronze** — the orphan child (taken by the Maw in Ch4).
 - **Pulakeshi-Babu, Vidyaranya-the-Second** (hawk-tower) — the inner council.
 
 ### 3. What to Add (publishable & filmable)
 - This is the **volume's keystone** — give **Bhoomi-Takshaka** a full villain arc (why he breaks Karnataka; the twin tragedy).
-- Deepen **Tungabhadra & Hampi-of-the-Bronze** (the foster-mother bond that drives Ch4).
+- Deepen **Tungabhadra & Hampi-of-the-Bronze** (the foster-father bond that drives Ch4).
 - Make **"the mouth has opened"** the volume's turning-point cliffhanger.
 - Plant the **Maw / forgotten-ancestor** cosmology explicitly here.
 

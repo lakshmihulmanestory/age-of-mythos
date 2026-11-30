@@ -46,7 +46,7 @@ To maximize the "low cost / high impact" approach for a large-scale epic like *A
 | Step | Status | What exists |
 |---|---|---|
 | 1. Web-novel | **Draft complete for Volume I; not released** | All four chapters readable on the project website in English and Kannada, with audio. No public release and no weekly drops yet. Chapter 1 is being rewritten into full-length legends (1 of 30 done). |
-| 2. Short stories for kids | **Started** | 7 five-minute story books, each in English and Kannada, in `targets/kids/5_min_story_books/`. |
+| 2. Short stories for kids | **Started** | 7 five-minute story books, each in English and Kannada, each in its kingdom's `kids/` folder. |
 | 3. Comics / webtoons | Not started | 270 kingdom pictures and 491 picture prompts exist and can seed the character designs. |
 | 4. Toys & stickers | Not started | — |
 | 5. Concept scripts & videos | Not started | — |

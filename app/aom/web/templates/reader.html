@@ -11,7 +11,7 @@
   {% if story.subtitle %}<div class="subtitle">{{ story.subtitle }}</div>{% endif %}
   {% if story.motto %}<div class="motto">{{ story.motto }}</div>{% endif %}
   <div class="ctx" style="color:var(--ink-dim);letter-spacing:.05em;text-transform:none">
-    {% if kingdom %}<a href="/k/{{ kingdom.slug }}" style="color:var(--accent)">{{ kingdom.name }}</a> · {% endif %}
+    {% if kingdom %}A story of <a href="/k/{{ kingdom.slug }}" style="color:var(--accent)">{{ kingdom.name }}</a> · {% endif %}
     {{ story.word_count }} words · ~{{ (story.word_count / 220)|round(0,'ceil')|int }} min read
   </div>
   {% if story.has_text_kn %}
@@ -22,7 +22,8 @@
   {% endif %}
   <div class="rule"></div>
 
-  {% if gallery %}
+  {# a sub-story with its own pictures places them itself, inside the text #}
+  {% if gallery and not own_images %}
   <img class="story-img" src="{{ gallery[0] }}" data-full="{{ gallery[0] }}" alt="" style="margin-top:0">
   {% endif %}
 
@@ -31,11 +32,12 @@
   <div class="prose prose-kn" data-lang="kn" hidden>{{ story.body_html_kn|safe }}</div>
   {% endif %}
 
-  {% if gallery|length > 1 %}
+  {% set more = gallery if own_images else gallery[1:] %}
+  {% if more %}
   <div class="rule"></div>
   <div class="gallery">
-    {% for img in gallery[1:] %}
-    <img class="story-img" src="{{ img }}" data-full="{{ img }}" alt="">
+    {% for img in more %}
+    <img class="story-img" src="{{ img }}" data-full="{{ img }}" alt="{{ img|artlabel }}" loading="lazy">
     {% endfor %}
   </div>
   {% endif %}
@@ -54,6 +56,40 @@
     </div>
     <audio id="story-audio" controls preload="none" src="{{ story.audio_tracks[0].url }}"></audio>
   </div>
+  {% endif %}
+
+  {% set ch = story.character %}
+  {% if ch %}
+  <section class="substory-box">
+    <div class="sb-label">{{ ch.role|capitalize }} of this story</div>
+    <div class="sb-char">
+      {% if ch.portrait %}<img class="sb-portrait" src="/story-asset/{{ story.id }}/{{ ch.portrait }}" alt="{{ ch.name }}" loading="lazy">{% endif %}
+      <div>
+        <h3>{{ ch.name }}</h3>
+        {% if ch.title %}<div class="sb-title">{{ ch.title }}</div>{% endif %}
+        {% if ch.identity %}<p>{{ ch.identity }}</p>{% endif %}
+        <dl class="cc-facts">
+          {% if ch.strengths %}<div><dt>Strengths</dt><dd>{{ ch.strengths|join(' · ') }}</dd></div>{% endif %}
+          {% if ch.weaknesses %}<div><dt>Weaknesses</dt><dd>{{ ch.weaknesses|join(' · ') }}</dd></div>{% endif %}
+          {% if ch.weapons %}<div><dt>Weapons</dt><dd>{{ ch.weapons|join(' · ') }}</dd></div>{% endif %}
+        </dl>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if kingdom and (siblings or kingdom.upcoming) %}
+  <section class="substory-box">
+    <div class="sb-label">More stories of <a href="/k/{{ kingdom.slug }}">{{ kingdom.name }}</a></div>
+    <ul class="sb-list">
+      {% for s in siblings %}
+      <li><a href="/read/{{ s.id }}">{{ s.title }}</a>{% if s.lead %} <span>— {{ s.lead }}</span>{% endif %}</li>
+      {% endfor %}
+      {% for u in kingdom.upcoming %}
+      <li class="soon">{{ u.title }} <span>— in progress</span></li>
+      {% endfor %}
+    </ul>
+  </section>
   {% endif %}
 </article>
 

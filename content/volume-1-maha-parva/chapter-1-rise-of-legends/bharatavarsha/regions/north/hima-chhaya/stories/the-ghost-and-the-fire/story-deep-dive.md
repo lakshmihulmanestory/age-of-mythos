@@ -4,7 +4,7 @@
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
 |---|---|---|
-| Emotional sentiment (rasa) | 8 | *Karuna* + restraint; a daughter carrying her crippled father |
+| Emotional sentiment (rasa) | 8 | *Karuna* + restraint; a son carrying his crippled father |
 | Comedy / lightness | 1 | None — austere and cold |
 | Heroism | 8 | The Snow Ghost who *runs* (for love) for the first time |
 | Hero character arc | 7 | Pride of the unbeaten → strategic humility |
@@ -15,14 +15,14 @@
 | Real-world connection | 9 | Shigri glacier, GLOFs, Himachal mountaineering, climate change |
 | Mother sentiment | 2 | Absent |
 | Father sentiment | 10 | The footless mountaineer father — the emotional core |
-| Family / sibling bonding | 7 | Father–daughter; the carved snow leopard |
-| Volume interconnection | 6 | North cluster; her confidante's death echoes in Ch2 |
+| Family / sibling bonding | 7 | Father–son; the carved snow leopard |
+| Volume interconnection | 6 | North cluster; his confidante's death echoes in Ch2 |
 | Film / visual potential | 9 | Snow-ghost stealth, glacier flood, fire-man in a cloud of steam |
 | Publish-readiness | 6 | Atmospheric; needs a fuller mid-arc and a rematch |
 
 ### 2. Cast (depth & web)
 - **Himavati** — the Snow Ghost; silent, unbeaten.
-- **Her father** — greatest climber, lost both feet; carves deities.
+- **His father** — greatest climber, lost both feet; carves deities.
 - **Himaalaya-Rakshasa** — eco-zealot who'd drown people to save Earth.
 - *Gaps:* a **mother**, the **confidante** (named in Ch2) — introduce earlier.
 

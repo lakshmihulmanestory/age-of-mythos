@@ -22,7 +22,7 @@
 
 ### 2. Cast (depth & web)
 - **Kurinjiselvi** — the protégé who inherits the Sangam mantle.
-- **Acharya Bharati** — her mentor; Agastya's 11th apprentice; dies in Ch2.
+- **Acharya Bharati** — his mentor; Agastya's 11th apprentice; dies in Ch2.
 - **The rota-removal faction** — the bureaucratic coup (needs a face).
 - **The grandmother** — the silent signal in the gallery.
 - *Gaps:* a named antagonist; the kingdom's villain identity.

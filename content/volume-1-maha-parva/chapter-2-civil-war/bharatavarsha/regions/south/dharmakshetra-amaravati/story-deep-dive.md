@@ -4,12 +4,12 @@
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
 |---|---|---|
-| Emotional sentiment (rasa) | 9 | *Karuna* + justice; a peaceful march, a sword held back at a sister's throat |
+| Emotional sentiment (rasa) | 9 | *Karuna* + justice; a peaceful march, a sword held back at a brother's throat |
 | Comedy / lightness | 3 | Bhimavaram's warmth |
 | Heroism | 10 | Mercy as the kingdom's discipline; restraint at the climax |
 | Hero character arc | 8 | The restorative-justice hero faces a new land/water schism |
 | Villain character arc | 6 | The "enemy" is structural injustice + a sister-conflict — needs a face |
-| Muscle / action power | 8 | Twin urumi; the held stroke "4 cm from a sister's throat" |
+| Muscle / action power | 8 | Twin urumi; the held stroke "4 cm from a brother's throat" |
 | Intelligence / strategy | 9 | A protest-march as political theater; new-tideline surveying |
 | Creativity / originality | 8 | "A river remembers what the sword would forget"; the held blade |
 | Real-world connection | 10 | Amaravati capital, Krishna-Godavari delta, fisherfolk land rights |
@@ -22,10 +22,10 @@
 
 ### 2. Cast (depth & web)
 - **Krishnaveni** — restorative-justice hero; mercy-discipline.
-- **Bhimavaram** — her brother (Delta Shield; comic warmth).
+- **Bhimavaram** — his brother (Delta Shield; comic warmth).
 - **The 300 fishermen** — the peaceful march.
 - *The sister* at the climax (the held stroke) — give her identity & stakes.
-- *Gaps:* a named antagonist (land-grab official / Aulakh); her death-foreshadow for Ch4.
+- *Gaps:* a named antagonist (land-grab official / Aulakh); his death-foreshadow for Ch4.
 
 ### 3. What to Add (publishable & filmable)
 - Name the **land/water antagonist** (developer/official; Aulakh link).
@@ -43,5 +43,5 @@ Amaravati capital controversy · Krishna-Godavari delta land/water rights · fis
 - [ ] Keep **Bhimavaram's** comic warmth
 - [ ] Add **mother/father** texture
 - [ ] Sensory pass: bridge march, delta, held blade
-- [ ] **Volume link:** South cluster + her death named in the Maw (Ch4)
+- [ ] **Volume link:** South cluster + his death named in the Maw (Ch4)
 - [ ] Polish to ~6,000 words

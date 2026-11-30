@@ -33,17 +33,33 @@
     onScroll();
   }
 
-  // --- lightbox for story images ---
+  // --- lightbox: click any picture to see it big --------------------------
+  // Story pictures, galleries, and the art on kingdom pages. Pictures that are
+  // themselves links (story cards, shelves) keep their link.
   const lb = document.getElementById("lightbox");
   if (lb) {
     const lbImg = lb.querySelector("img");
-    document.querySelectorAll(".story-img").forEach((img) => {
-      img.addEventListener("click", () => {
-        lbImg.src = img.dataset.full || img.src;
-        lb.classList.add("open");
-      });
+    const lbCap = lb.querySelector(".lb-cap");
+    const ZOOM = ".story-img, .story-fig img, .mimg img, .sb-portrait, .khead-emblem";
+    // a 16:9 crop opens the full picture it was cut from
+    const fullOf = (src) => src
+      .replace(/\/kingdom-tile\/([^/]+)\/(.+)_tile\.png$/, "/kingdom-media/$1/$2.png")
+      .replace(/\/kingdom-generated-tile\/([^/]+)\/(.+)_tile\.png$/, "/kingdom-generated/$1/$2.png")
+      .replace(/(\/story-asset\/[^/]+\/.+)_tile\.png$/, "$1.png");
+    const close = () => { lb.classList.remove("open"); lbImg.removeAttribute("src"); };
+    document.addEventListener("click", (e) => {
+      const img = e.target.closest && e.target.closest(ZOOM);
+      if (!img || img.closest("a") || lb.contains(img)) return;
+      const shown = img.currentSrc || img.src;
+      lbImg.onerror = () => { lbImg.onerror = null; lbImg.src = shown; };  // no full version: show the crop
+      lbImg.src = img.dataset.full || fullOf(shown);
+      const fig = img.closest("figure");
+      const cap = fig && fig.querySelector("figcaption");
+      lbCap.textContent = (cap ? cap.textContent : img.alt || "").trim();
+      lb.classList.add("open");
     });
-    lb.addEventListener("click", () => lb.classList.remove("open"));
+    lb.addEventListener("click", close);
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
   }
 
   // --- audio language switch (English / Kannada) ---

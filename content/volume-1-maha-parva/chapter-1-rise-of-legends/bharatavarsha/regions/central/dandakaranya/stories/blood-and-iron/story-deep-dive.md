@@ -9,11 +9,11 @@
 | Heroism | 9 | A foundling who became the forest's fist |
 | Hero character arc | 6 | Strong identity, but little internal change yet |
 | Villain character arc | 7 | Industry-as-progress true believer; needs a humanising wound |
-| Muscle / action power | 10 | War-hammer vs excavator-arm; the earth fights with her |
+| Muscle / action power | 10 | War-hammer vs excavator-arm; the earth fights with him |
 | Intelligence / strategy | 5 | Ecosystem instinct over tactics — room to grow |
 | Creativity / originality | 8 | "The iron in your blood is the iron in the earth" |
 | Real-world connection | 9 | Bastar, Gond tribes, Salwa Judum, mining displacement |
-| Mother sentiment | 7 | "The forest made her" — Vanvasi Mata as mother-spirit |
+| Mother sentiment | 7 | "The forest made him" — Vanvasi Mata as mother-spirit |
 | Father sentiment | 4 | Adoptive father underused |
 | Family / sibling bonding | 9 | The brother who joined the miners — heartbreak engine |
 | Volume interconnection | 6 | Central cluster; ties to Hridaya-Sthana & the Maw's mining-grief |
@@ -23,10 +23,10 @@
 ### 2. Cast (depth & web)
 - **Dandakarni** — foundling, wild-buffalo fury, war hammer.
 - **Loh-Rakshasa** — excavator-armed demon of the industrial age.
-- **Her brother** — blood-kin turned miner; believes mining will save the poor.
+- **His brother** — blood-kin turned miner; believes mining will save the poor.
 - **Vanvasi Mata** — forest-mother spirit who speaks through Hill Mynas.
-- **Gond elders** — the tribe that raised her.
-- *Gaps:* a child she protects; a sympathetic miner caught in between.
+- **Gond elders** — the tribe that raised him.
+- *Gaps:* a child he protects; a sympathetic miner caught in between.
 
 ### 3. What to Add (publishable & filmable)
 - Give the **brother a full POV** — make his case for mining genuinely moral (jobs, hospitals), so the betrayal hurts both ways.

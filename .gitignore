@@ -7,3 +7,8 @@ tools/.models/
 *.key
 # macOS Finder metadata, any directory
 .DS_Store
+
+reference/*
+# browser test logs and editor lock files
+.playwright-mcp/
+.~lock.*

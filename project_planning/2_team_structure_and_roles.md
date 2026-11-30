@@ -41,7 +41,7 @@ Use a structured documentation approach (via Markdown, Notion, or Obsidian).
 
 ## C. Who is working on what (checked 2026-11-29)
 
-The `hand_writting/` folder shows three contributors working on Chapter 1 in Kannada.
+Three contributors are working on Chapter 1 in Kannada. Their pages are filed inside each kingdom's own folder, under `handwriting/<name>/`.
 
 | Contributor | Kingdom(s) | What is on disk |
 |---|---|---|
@@ -54,4 +54,5 @@ The `hand_writting/` folder shows three contributors working on Chapter 1 in Kan
 * The other 26 kingdoms have no Regional Writer.
 * The Lead Narrative Architect and Editor / Continuity Checker roles are not filled by a person. The continuity role matters now: the Chapter 1 rewrite conflicts with Chapters 2–4 (see `RESUME.md` §4A).
 * Madhu and Siddesh hold the *old* short Chapter 1 stories. If the rewritten legends become canon, their kingdoms need new briefs from the kingdom workbook (`targets/story-text/print-pdf/Chapter-1-Kingdom-Slate-Workbook.pdf`).
-* These folders are not yet saved in git.
+* These pages are not yet saved in git.
+* Each Chapter 1 kingdom folder now carries a `BRIEF.md` (the rules plus that kingdom's design only). Share the kingdom folder with its writer, never the whole repository — see `docs/STORY-FOLDERS.md`.

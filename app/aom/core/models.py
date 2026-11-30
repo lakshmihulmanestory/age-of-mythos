@@ -64,6 +64,13 @@ class Story(BaseModel):
     hero: Optional[str] = None
     villain: Optional[str] = None
     source: str = "story.md"  # "story.md" | "story-text"
+    # A kingdom is the main story; each folder under its stories/ is a sub-story.
+    kind: str = "side"                 # "main" (the kingdom's own legend) | "side"
+    lead: Optional[str] = None         # lead character of this sub-story
+    summary: Optional[str] = None
+    order: int = 100                   # position among the kingdom's sub-stories
+    status: str = "live"               # live | reviewed | final are shown to readers
+    character: Optional[dict] = None   # the sub-story's character.md sheet
     has_audio: bool = False
     image_count: int = 0
     # heavy fields populated on demand:
@@ -94,6 +101,9 @@ class Kingdom(BaseModel):
     heroes: list[str] = Field(default_factory=list)  # character ids
     villains: list[str] = Field(default_factory=list)
     story_ids: list[str] = Field(default_factory=list)
+    # sub-stories still being written (status other than "live"): shown on the
+    # kingdom page as "in progress", never in the reading order
+    upcoming: list[dict] = Field(default_factory=list)
     banner_image: Optional[str] = None  # environment/scene art for the header
     hero_image: Optional[str] = None
     images: list[str] = Field(default_factory=list)

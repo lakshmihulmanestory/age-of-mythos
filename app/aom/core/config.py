@@ -13,7 +13,9 @@ from pathlib import Path
 REPO_ROOT = Path(os.environ.get("AOM_REPO_ROOT", Path(__file__).resolve().parents[3]))
 
 CONTENT_DIR = REPO_ROOT / "content"
-# Story text, audio and generated images were consolidated under targets/.
+# Each story's text, audio and generated art now live inside its own content
+# folder (docs/STORY-FOLDERS.md). The flat targets/ folders below are inboxes
+# that tools/organize_story_files.py empties; they are read only as a fallback.
 TARGETS_DIR = REPO_ROOT / "targets"
 STORY_TEXT_DIR = TARGETS_DIR / "story-text"
 AUDIO_DIR = TARGETS_DIR / "audio"
@@ -28,6 +30,12 @@ FAMILY_TREE = REPO_ROOT / "Volume-1-Family-Tree.md"
 CH1_DIR = CONTENT_DIR / "volume-1-maha-parva" / "chapter-1-rise-of-legends"
 KINGDOM_IDENTITY_JS = CH1_DIR / "js" / "kingdom-identity-data.js"
 DATA_DIR = CH1_DIR / "data"
+
+# Sub-stories whose status is one of these can be read on the site; anything
+# else (draft, handwritten, review …) is listed as "in progress" only.
+LIVE_STATUSES = {"live", "reviewed", "final"}
+# Set AOM_SHOW_DRAFTS=1 to read unfinished sub-stories too (Lore Master preview).
+SHOW_DRAFTS = os.environ.get("AOM_SHOW_DRAFTS", "") not in ("", "0")
 
 WEB_HOST = os.environ.get("AOM_HOST", "0.0.0.0")
 WEB_PORT = int(os.environ.get("AOM_PORT", "5566"))

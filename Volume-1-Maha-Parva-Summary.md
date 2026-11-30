@@ -45,10 +45,10 @@ A few systems run underneath every story. Knowing them makes the whole volume cl
 **A tour of the legends by region:**
 
 - **Central (Madhyadesa)**
-  - *Blood and Iron* — **Dandakarni** (wild‑buffalo) defends the tribal forest against **Loh‑Rakshasa**, the iron‑armed demon of mining; her own brother has defected to the machines.
+  - *Blood and Iron* — **Dandakarni** (wild‑buffalo) defends the tribal forest against **Loh‑Rakshasa**, the iron‑armed demon of mining; his own brother has defected to the machines.
   - *The Twelve‑Move War* — chess‑master **Dvadashashringa** (barasingha) fences in words with **Naimisha‑Naag**, a serpent who argues that everything that rises will fall, so why rise.
 - **East (Purvapatha)**
-  - *The War Against Grief Itself* — builder‑queen **Jagannathi** heals **Kalinga‑Yama**, the walking grief of 100,000 war dead, by building a Wheel of Remembrance.
+  - *The War Against Grief Itself* — builder‑king **Jagannathi** heals **Kalinga‑Yama**, the walking grief of 100,000 war dead, by building a Wheel of Remembrance.
   - *The Unlocking* — island navigator **Onge‑Nakshatra** unites the scattered Andaman & Nicobar tribes into one fleet to free the ghost‑prisoners of the Cellular Jail from the colonial wraith **Kalapani‑Asura**. (Also the seed of Volume II — the southern horizon past Indira Point.)
   - *The Swamp That Swallows* — fishing‑cat hunter **Sundarvani** vs **Kali‑Tantrik**, who raises the Sundarbans' drowned dead.
   - *The Poet and the Conqueror* — **Vajramukha**, fist and verse in one body, against **Ashoka‑Chaya**, the resurrected war‑rage of the emperor who renounced war.
@@ -64,19 +64,19 @@ A few systems run underneath every story. Knowing them makes the whole volume cl
   - *The War Between Dawn and Night* — **Udayagiri** (dawn) and his abducted sister **Tamasi** (night) — a sibling argument the universe takes too seriously.
   - *The Monk, the Mountain, and the Thief* — monk **Kanchenjunga** vs the treasure‑thief **Yaksha‑Nidhi**.
   - *The Dao and the Dream* — **Dzulevira**, the Naga warrior who refuses to kill, vs **Ao‑Rakshas**, ghost of the old headhunter pride.
-  - *The Serpent and the Root Bridge* — matriarch **Meghanadi** holds the blood‑serpent **U Thlen** with a 500‑year‑old living root bridge — patience against urgency.
+  - *The Serpent and the Root Bridge* — maternal uncle **Meghanadi** holds the blood‑serpent **U Thlen** with a 500‑year‑old living root bridge — patience against urgency.
   - *The Last Dance of the Sangai* — dancer‑warrior **Moirangthem** duels the corrupted dance‑god **Thangjing‑Lai**.
   - *The Man Who Could Not Refuse* — **Tlangvala**, whose cultural compulsion to give is exploited to death by the serpent **Chhinlung‑Naag**.
   - *The Engineer and the Flying Cities* — inventor **Tripurari** races to finish his towers before **Tripura‑Asura** aligns his three flying fortresses.
 - **South (Dakshinapatha)**
   - *The War of Mirrors* — spy **Chittaranga** (mismatched eyes) defeats the shadow‑sultan **Qutb‑Chaaya** by extinguishing every light in Golkonda. His untattooed twin sister is "the Unspotted" — the seer, not the sword.
-  - *The River's Oath* — whip‑warrior **Krishnaveni** answers the boiling‑blood emperor **Narakasura Reborn** not with a kill but with a drink of water, exposing that the upstream villages were robbed to feed her own paradise.
+  - *The River's Oath* — whip‑warrior **Krishnaveni** answers the boiling‑blood emperor **Narakasura Reborn** not with a kill but with a drink of water, exposing that the upstream villages were robbed to feed his own paradise.
   - *The 109th Form* — the oldest hero in the saga, **Parashurama VII**, must finally strike his lost brother **Maya‑Sura**, and wins only by mourning him first.
 - **West (Paschimapatha)**
   - *The War Against Sand Itself* — illusionist **Mrigatrishna** seeks the seven stepwells to wake "the memory of water" against the sand‑demon **Maru‑Rakshasa**.
   - *The Fleet of the Drowned* — **Sagaradeva** vs the ghost‑fleet captain **Samudra‑Daitya**, banished only by a bell of both temple bronze and church brass.
   - *Two Lions, One Throne* — roaring **Simhavikrama** vs his patient, bitter brother **Mrugendra** and his silent salt‑desert army.
-  - *The War of Brother and Sister* — fort‑climber **Shivagati** hunts her brother **Ranveer**, who sells the secrets of Maharashtra's 350 forts.
+  - *The War of Two Brothers* — fort‑climber **Shivagati** hunts his brother **Ranveer**, who sells the secrets of Maharashtra's 350 forts.
 
 **What it sets up:** A continent full of brilliant, isolated heroes — and a quiet drumbeat under all of them, the theme of **memory, grief, and the cost of forgetting** that will become the engine of the whole volume.
 
@@ -98,7 +98,7 @@ A few systems run underneath every story. Knowing them makes the whole volume cl
 - **Ganga‑Simhasana (North):** King **Gangaputra** abdicates in favour of a fourteen‑year‑old heir — and the "River‑Sisters" alliance of the Punjab/Kashmir river‑states fractures and secedes.
 - **Hridaya‑Sthana (Central):** **Dvadashashringa's** Twelve‑Court government collapses; his own daughter **Sutrakara** ends up seated *above* him — the only child to outrank a Dominant. His staff breaks into three pieces; his mark cracks.
 - **Dzukou‑Rashtra (Northeast):** All sixteen Naga tribes withdraw from the Hornbill Festival in a single day; **Dzulevira** holds the cross‑tribal peace together by a thread.
-- **Swarajya‑Sahyadri & Simha‑Dwara (West):** **Shivagati's** federation of 47 forts splits 27‑to‑20; meanwhile a Goan **gaur** migrates north to her — bonds are crossing kingdoms, and the West's two houses (Gujarat's lion, Goa's gaur) begin to fuse under **Simhavikrama**.
+- **Swarajya‑Sahyadri & Simha‑Dwara (West):** **Shivagati's** federation of 47 forts splits 27‑to‑20; meanwhile a Goan **gaur** migrates north to him — bonds are crossing kingdoms, and the West's two houses (Gujarat's lion, Goa's gaur) begin to fuse under **Simhavikrama**.
 - **Tlawmngaihna‑Desh (Northeast):** **Tlangvala's** own son leads a "Refusing Youth" movement against inherited duty — *the gift is real, but it is not an inheritance.*
 - **Vijayanagara‑Reborn (South):** In the ruins of Hampi, **Tungabhadra** raises an orphan, **Hampi‑of‑the‑Bronze**, and refuses to sit on the empire's old throne‑stone. The chapter closes on the line that turns the key for the whole volume: **"The mouth has opened. The Council must sit."**
 
@@ -126,7 +126,7 @@ A few systems run underneath every story. Knowing them makes the whole volume cl
 
 The Sanctuary votes **5–1** to name **Krishnadevaraya‑Bhrata** as Volume‑I **Maha‑Adhipati** (supreme one). The single dissent comes from **Moirangthem** of the Northeast — a "Pause‑Cell" that withholds consent, insisting the supreme seat "is not yet needed." That unresolved dissent matters: it leaves a **seventh seat cracked**, and the crack is exactly where the Maw will pour in.
 
-**The reluctant king:** Krishnadevaraya‑Bhrata never wanted the seat. He is the **brother of the villain who broke Karnataka** — his own twin, **Bhoomi‑Takshaka**, whose actions destroyed Hampi and killed his cousin **Tungabhadra** and the southern heroine **Krishnaveni**. He would rather sit on the stone step outside the chamber. The mark creeps across his shoulder to half‑body anyway. He inherits a throne he refused, carrying his dead twin's bronze‑dust in his pocket and raising the orphan **Hampi‑of‑the‑Bronze** in his twin's place.
+**The reluctant king:** Krishnadevaraya‑Bhrata never wanted the seat. He is the **brother of the villain who broke Karnataka** — his own twin, **Bhoomi‑Takshaka**, whose actions destroyed Hampi and killed his cousin **Tungabhadra** and the southern hero **Krishnaveni**. He would rather sit on the stone step outside the chamber. The mark creeps across his shoulder to half‑body anyway. He inherits a throne he refused, carrying his dead twin's bronze‑dust in his pocket and raising the orphan **Hampi‑of‑the‑Bronze** in his twin's place.
 
 **What it sets up:** Six powers, one reluctant king, one cracked seat — and a sky beginning to tear. The whole continent is now a single body, and that body has a wound.
 

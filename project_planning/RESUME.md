@@ -61,26 +61,25 @@ Master checklist for Chapters 2–4: **165 tasks done, 43 open.**
 
 **Volume I wrap** — root page update, cover or poster, final check for broken links (W1 to W4).
 
-**Not saved in git** — the `hand_writting/` folders, the kingdom workbook PDF, the six planning PDFs, two PDF build tools, `image-prompts/GOD-PROMPTS.md`, and changes to `Volume-1-Kingdoms-Index.csv` and `.gitignore`.
+**Not saved in git** — the 29 November reorganisation (every story's audio, text, pictures, handwriting and kids' book moved into its own folder — see `docs/STORY-FOLDERS.md`), the kingdom workbook PDF, the six planning PDFs, the PDF build tools, `image-prompts/GOD-PROMPTS.md`, and changes to `Volume-1-Kingdoms-Index.csv` and `.gitignore`.
 
 ---
 
 ## 4. Decisions needed from the Lore Master
 
-### A. The Chapter 1 rewrite contradicts Chapters 2–4 — decide this first
+### A. Hero gender — decided 2026-11-30; follow-ups open
 
-The rewrite makes Chapter 1 **25 male heroes and 5 female heroes**, each kingdom with **its own animal**. Chapters 2–4 were written on the older Chapter 1, which has **14 female heroes** and shared animals.
+**Decided:** all thirty heroes are male. The fourteen kingdoms that had a female hero were rewritten in Chapter 1 and Chapter 2, English and Kannada, and the shared data now matches. Rules, per-kingdom decisions and status are in `content/volume-1-maha-parva/_planning/08-all-male-heroes-rewrite.md`.
 
-- **Nine heroes change from female to male:** Karnataka, Maharashtra, Rajasthan, West Bengal, Odisha, Haryana, Assam, Nagaland, Chhattisgarh.
-- **Many animals change.** Karnataka goes from elephant to Gandabherunda, Tamil Nadu from Nilgiri tahr to rock bee, Uttar Pradesh from barasingha to Gangetic dolphin.
-- **It is already visible.** In the finished Karnataka legend, "Tungabhadra" is the title given to a quarry boy whose sign is the Gandabherunda. In Chapter 2, Tungabhadra is a woman who dies and passes her *elephant* bond to Krishnadevaraya-Bhrata.
+Still open after that rewrite:
 
-The choice:
-
-1. **The new legends are canon.** Chapters 2–4 then need a continuity rewrite, and the Kannada text, audio and PDFs need to be made again.
-2. **The old Chapter 1 stays canon.** The legends become a separate "2026 retelling" and must be adjusted to keep the old genders and animals.
-
-**Recommendation:** option 1, tested on Karnataka before committing. Rewrite the Chapter 2 Karnataka story to match the new legend and see how much has to change. That one test tells us the cost for the other 29.
+- **Chapters 3 and 4** still describe these fourteen heroes as women.
+- **Audio and pictures** for the fourteen still belong to the old versions.
+- **Plot changes to approve:** Haryana (marriage to the villain → sworn brotherhood), Nagaland (father "wanted a warrior son, got a dreamer"), Meghalaya (successor is now "first inheritor from outside the bloodline"), West Bengal (late husband → late wife Dipa Choudhury; the sister passing as her brother).
+- **Names to decide:** Mrigatrishna's birth name "Padmavati"; forms of address "Bopai", "Kunwar", "Deva", "-babu"; the Mahabharata parallels (Draupadi, Kunti, Gandhari) on heroes who are now men.
+- **Other characters to decide:** Saraswati of Gujarat (still a female state-hero in Chapter 2), Himgarbha (female regional leader, "once the Snow Ghost"), Kamalavarna's daughter Padmini, Bhoomi-Takshaka (a woman in Chapter 2, a man in the new Karnataka legend).
+- **Still unresolved from before:** the kingdom animals differ between the Chapter 1 legend designs and Chapters 2–4 (Karnataka: Gandabherunda against elephant), and the Chapter 1 short stories name most villains differently from Chapters 2–4.
+- **Stale Chapter 1 kingdom pages:** nine kingdoms' overview, identity and rules pages name a placeholder hero and kingdom — Assam (Joymati), Haryana (Yodhini), Himachal Pradesh (Pahari), Meghalaya (Tirot), Nagaland (Angami), Odisha (Ashoka), Rajasthan (Padmavati), Uttarakhand (Hima), West Bengal (Tagore).
 
 ### B. Five reviews waiting
 
@@ -129,3 +128,4 @@ The choice:
 | Chapters 2–4 task list | `content/volume-1-maha-parva/_planning/06-resumable-tasks.md` |
 | Contradictions found so far | the last section of `06-resumable-tasks.md` |
 | Fresh numbers at any time | run `python3 tools/mythos_status.py` |
+| How story folders are laid out, and how to share one | `docs/STORY-FOLDERS.md` |

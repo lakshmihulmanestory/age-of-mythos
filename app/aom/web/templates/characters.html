@@ -1,21 +1,43 @@
 {% extends "base.html" %}
 {% block title %}Characters — Age of Mythos{% endblock %}
+
+{% macro castcard(c) %}
+{% set a = art.get(c.id) or {} %}
+<a class="charcard castcard {{ 'villain' if c.role == 'villain' }}" href="/k/{{ c.kingdom_slug }}">
+  {% if a.tile %}
+  <div class="mimg cover portrait"><img src="{{ a.tile }}" alt="{{ c.name }}" loading="lazy"></div>
+  {% else %}
+  <div class="mimg noart"><span>{{ c.name[:1] }}</span></div>
+  {% endif %}
+  <div class="cc-body">
+    <div class="role">{{ c.role }}{% if c.region %} · {{ region_label.get(c.region, c.region) }}{% endif %}</div>
+    <h4>{{ c.name }}</h4>
+    {% if c.title %}<div class="cc-title">{{ c.title }}</div>{% endif %}
+    <div class="kv"><b>Kingdom:</b> {{ kingdom_names.get(c.kingdom_slug, c.kingdom_slug) }}</div>
+    {% if c.sacred_animal %}<div class="kv"><b>Animal:</b> {{ c.sacred_animal }}</div>{% endif %}
+    {% if c.deity %}<div class="kv"><b>Deity:</b> {{ c.deity }}</div>{% endif %}
+    {% if c.mahabharata_echo %}<div class="kv"><b>Echoes:</b> {{ c.mahabharata_echo }}</div>{% endif %}
+    {% if a.shown_as %}<div class="kv artnote">Picture: drawn as “{{ a.shown_as }}”, the name used in the Chapter 1 story.</div>{% endif %}
+  </div>
+</a>
+{% endmacro %}
+
 {% block content %}
+{% set heroes = characters|selectattr('role','equalto','hero')|list %}
+{% set villains = characters|selectattr('role','equalto','villain')|list %}
 <div class="wrap">
   <div class="eyebrow">The cast of the world</div>
   <h1 class="page">Characters</h1>
-  <p class="lede">{{ characters|selectattr('role','equalto','hero')|list|length }} heroes ·
-     {{ characters|selectattr('role','equalto','villain')|list|length }} villains across the kingdoms.</p>
-  <div class="cards" style="margin-top:1.4rem">
-    {% for c in characters %}
-    <a class="charcard {{ 'villain' if c.role == 'villain' }}" href="/k/{{ c.kingdom_slug }}">
-      <div class="role">{{ c.role }}{% if c.region %} · {{ region_label.get(c.region, c.region) }}{% endif %}</div>
-      <h4>{{ c.name }}</h4>
-      {% if c.title %}<div class="kv">{{ c.title }}</div>{% endif %}
-      {% if c.deity %}<div class="kv"><b>Deity:</b> {{ c.deity }}</div>{% endif %}
-      {% if c.mahabharata_echo %}<div class="kv"><b>Echoes:</b> {{ c.mahabharata_echo }}</div>{% endif %}
-    </a>
-    {% endfor %}
-  </div>
+  <p class="lede">{{ heroes|length }} heroes · {{ villains|length }} villains across the kingdoms.
+     <a href="/connections" style="color:var(--brand)">See how they are all related ›</a></p>
+
+  <section class="artsec">
+    <div class="artsec-head"><h2>Heroes</h2></div>
+    <div class="castgrid">{% for c in heroes %}{{ castcard(c) }}{% endfor %}</div>
+  </section>
+  <section class="artsec">
+    <div class="artsec-head"><h2>Villains</h2></div>
+    <div class="castgrid">{% for c in villains %}{{ castcard(c) }}{% endfor %}</div>
+  </section>
 </div>
 {% endblock %}

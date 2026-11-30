@@ -4,16 +4,16 @@
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
 |---|---|---|
-| Emotional sentiment (rasa) | 9 | *Karuna* + *vatsalya*; an orphan of displacement adopted by the forest-mother |
+| Emotional sentiment (rasa) | 9 | *Karuna* + *vatsalya*; an orphan of displacement adopted by the forest-father |
 | Comedy / lightness | 1 | Heavy subject (Maoist displacement, typhoid) — needs warmth |
 | Heroism | 8 | Heroism as adoption & sanctuary, not just combat |
-| Hero character arc | 7 | Dandakarni from fighter → forest-mother / state-administrator |
+| Hero character arc | 7 | Dandakarni from fighter → forest-father / state-administrator |
 | Villain character arc | 5 | The "villain" is structural (displacement, mining) — give it a face |
 | Muscle / action power | 6 | Wild-buffalo Vana-Pati; Vana-Yuddha protocol |
 | Intelligence / strategy | 7 | Tribal sovereignty, federation governance |
-| Creativity / originality | 7 | Forest-mother adoption protocol; the Vana-Kula clan tradition |
+| Creativity / originality | 7 | Forest-father adoption protocol; the Vana-Kula clan tradition |
 | Real-world connection | 10 | Salwa Judum, Bastar displacement camps, Maria-Gond Sarpanch |
-| Mother sentiment | 10 | Dead mother (Sarpanch Buddhamati) → adoptive forest-mother |
+| Mother sentiment | 10 | Dead mother (Sarpanch Buddhamati) → adoptive forest-father |
 | Father sentiment | 7 | Father killed in police–Maoist crossfire |
 | Family / sibling bonding | 9 | The chosen-family adoption is the core |
 | Volume interconnection | 8 | Central cluster under Dvadashashringa; Aranya-Devi line into Ch4 |
@@ -21,8 +21,8 @@
 | Publish-readiness | 6 | Strong emotional spine; villain & plot need building |
 
 ### 2. Cast (depth & web)
-- **Dandakarni** — now forest-mother & administrator.
-- **Aranya-Putri** — Maria-Gond orphan she adopts (grows into Aranya-Devi-the-Younger, Ch4).
+- **Dandakarni** — now forest-father & administrator.
+- **Aranya-Putri** — Maria-Gond orphan he adopts (grows into Aranya-Devi-the-Younger, Ch4).
 - **Buddhamati-Madvi & Mahesh-Madvi** — the dead birth-parents (Sarpanch family).
 - **Vana-Pati** — the wild-buffalo bond.
 - *Gaps:* a human antagonist (mining-corporate or co-opted official), a comic elder.
