@@ -106,11 +106,11 @@ Stories for all fourteen kingdoms, Chapter 1 and Chapter 2, English and Kannada,
 - Mentions of these heroes in the other sixteen kingdoms' Chapter 2 files, the Void Maw catalogue (`maw-signs.md`) and the Chapter 2 landing page.
 - Shared data: `heroes.csv` (all thirty heroes male), `villains.csv`, the reference CSVs, the three Chapter 2 CSVs, `kingdom-identity-data.js`, `characters-data.js`, `state-stories-data.js`, `connections.html`, `tattoo-system.html`.
 - Root documents: `Volume-1-Family-Tree.md`, `Volume-1-Maha-Parva-Summary.md`, `Story-Workbook-Index.md`.
+- Planning files `00` to `07` and `Volume-1-Kingdoms-Index.csv` (hero gender; Chapter 3 lead heroes for Karnataka and Odisha).
 - Chapter 3: the six Dominant stories (English, Kannada, overview pages, the Manipur narration script) and the chapter landing and Aftermath pages. Chapter 4: all six stories and the landing page, English and Kannada.
 
 **Not done**
-- **Narration audio**, English and Kannada, for the 28 rewritten Chapter 1–2 stories and for Chapters 3 and 4 still reads the old text.
-- **Planning files** `02-relationship-graph.md`, `04`, `05`, `06` and `07` still use the old terms (void-marriage, Kamakhya high-priestess, wife of Moirangthem).
+- **Narration audio** (deferred by the Lore Master — task W5 in `06-resumable-tasks.md`), English and Kannada, for the 28 rewritten Chapter 1–2 stories and for Chapters 3 and 4 still reads the old text.
 - **Pictures** of these fourteen heroes still show women.
 - **Older Chapter 1 plot data** in `state-stories-data.js`, `characters-data.js`, `heroes.csv` and `villains.csv` was changed for gender only; it still carries the older plots and villain names, not the plots of the rewritten stories.
 - **Generated pages** `stories/<sub-story>/index.html` are stale until the static site is rebuilt.

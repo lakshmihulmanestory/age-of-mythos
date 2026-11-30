@@ -1,5 +1,7 @@
 # Cast Restructure — Male-Led Saga from Chapter 2 Onward
 
+> Updated 2026-11-30: all thirty heroes are male — see 08-all-male-heroes-rewrite.md.
+
 > **This file SUPERSEDES** any cast/gender/Maha-Adhipati content in files 00–06 where they conflict.
 > Read this BEFORE writing any Chapter 2/3/4 prose. Future sessions: this is the authoritative source.
 
@@ -7,7 +9,7 @@ User directives locked (2026-05-18):
 - **D1.** 30 kingdoms (28 existing + 2 new, see §2 below).
 - **D3 (revised).** Maha-Adhipati is **Krishnadevaraya-Bhrata of Karnataka** (male, Bloodline A — the redeemed twin brother of Bhoomi-Takshaka). Tungabhadra (the original D3 choice) dies in late Ch 2 and Krishnadevaraya-Bhrata inherits the elephant-bond and the spine.
 - **D5.** 3 hero deaths originally confirmed (Tlangvala, Sagaradeva, Tripurari-falls). **Now expanded** because of the all-male Ch 3/4 rule — see §4. User: flag if death count too heavy.
-- **New rule:** From Chapter 2 onward, **male heroes and villains dominate**. By Chapter 3, **all surviving / Dominant heroes are male**. Female heroes either die in Ch 2/early Ch 3 or step back into regent / guru / queen-mother / high-priestess roles.
+- **New rule:** From Chapter 2 onward, **male heroes and villains dominate**. By Chapter 3, **all surviving / Dominant heroes are male**. The fourteen heroes of §4 either die in Ch 2/early Ch 3 or step back into regent / guru / elder / high-priest roles. *(Recorded on 2026-05-18 as "Female heroes either die … or step back into regent / guru / queen-mother / high-priestess roles." The 2026-11-30 decision made all thirty heroes male from Chapter 1 — see `08-all-male-heroes-rewrite.md`. The same heroes die or step back, as men; only the stated reason has changed.)*
 
 ---
 
@@ -17,10 +19,10 @@ User directives locked (2026-05-18):
 |---|---|---|---|---|
 | South | Vijayanagara Reborn (Karnataka) | **Krishnadevaraya-Bhrata** (NEW) | (was Tungabhadra) | Tungabhadra's cousin / Bhoomi-Takshaka's redeemed twin. Inherits elephant-bond. Name maps to historical Vijayanagara emperor — perfect spine. |
 | North | Ganga-Simhasana (Uttar Pradesh) | **Gangaputra** (existing) — and his son Yamunadatta | (no change) | Already male. Gangaputra is regent; Yamunadatta is throne-figure. |
-| East | Kalinga-Chakra (Odisha) | **Jagannath-Bandhu** (NEW) | (was Jagannathi) | Male priest trained by Jagannathi; inherits after her death. Name = "Brother of Jagannath." |
+| East | Kalinga-Chakra (Odisha) | **Jagannath-Bandhu** (NEW) | (was Jagannathi) | Male priest trained by Jagannathi; inherits after his death. Name = "Brother of Jagannath." |
 | West | Simha-Dwara (**Gujarat**) | **Simhavikrama** (existing) | (was Shivagati of Maharashtra) | Maharashtra absorbed under Gujarat after Shivagati's death. The Asiatic Lion replaces the Squirrel as West's regional emblem. The double-bond now goes to Simhavikrama (lion + gaur from Goa). |
 | Central | Hridaya-Sthana (Madhya Pradesh) | **Dvadashashringa** (existing) | (no change) | Already male. |
-| Northeast | Sangai-Nata (**Manipur**) | **Moirangthem** (existing) | (was Kamalavarna of Assam) | Manipur becomes NE Dominant. Kamalavarna becomes High Priestess of Kamakhya (cosmic spiritual seat, no political throne). Moirangthem is Arjuna-parallel — fits the Dominant role. |
+| Northeast | Sangai-Nata (**Manipur**) | **Moirangthem** (existing) | (was Kamalavarna of Assam) | Manipur becomes NE Dominant. Kamalavarna becomes High Priest of Kamakhya (cosmic spiritual seat, no political throne). Moirangthem is Arjuna-parallel — fits the Dominant role. |
 
 **Three Regional Dominant kingdoms shifted:** East Hero (Odisha keeps the seat, new male hero takes over); West (Maharashtra → Gujarat); Northeast (Assam → Manipur).
 
@@ -78,12 +80,12 @@ The 28 on-disk kingdoms remain. Two new kingdoms are added to reach 30:
 - **Inversion:** Unlike Yudhishthira, he does NOT lose the dice game — because he never plays. His dharma is to refuse the gambling that destroys kingdoms.
 
 ### His arc in three lines
-- Ch 2: From silent court-architect to dharma-defector. Brings the temple plans to Tungabhadra. Witnesses her death.
+- Ch 2: From silent court-architect to dharma-defector. Brings the temple plans to Tungabhadra. Witnesses his death.
 - Ch 3: Inherits Karnataka. Earns Tattoo-3 by accepting his dead sister's faction (the Restorationists) as legitimate dissent rather than enemy. South Dominant.
 - Ch 4: Enters the Void Maw alone. Speaks the names of the forgotten ancestors (including his sister, whom he refuses to forget). Returns as Maha-Adhipati. The seventh seat fits him because he was the seat all along — the *brother* of the throne, never the throne itself, until forced.
 
 ### His relationship to other Dominants
-- **First cousin (Bloodline A)** to Krishnaveni (AP) and to her killer-twin Kalaniksha. By Ch 3 (after Krishnaveni's death — see §4), Krishnadevaraya-Bhrata inherits her river-bond as well — a *secondary* bond, making him the second hero in Volume I with a double-bond (after Simhavikrama with lion + gaur).
+- **First cousin (Bloodline A)** to Krishnaveni (AP) and to his killer-twin Kalaniksha. By Ch 3 (after Krishnaveni's death — see §4), Krishnadevaraya-Bhrata inherits his river-bond as well — a *secondary* bond, making him the second hero in Volume I with a double-bond (after Simhavikrama with lion + gaur).
 - **First cousin once-removed (B→A)** to Gangaputra. They are kin and rivals — the Ch 4 stalemate has a family-dinner quality.
 - **Student of Parashurama** (Bloodline A elder). Parashurama teaches him the 109th form (now retitled the *Krishnadevaraya-form* in tradition by Ch 4).
 
@@ -91,28 +93,30 @@ The 28 on-disk kingdoms remain. Two new kingdoms are added to reach 30:
 
 ## 4. Female Cast Fate — Per-Kingdom Plan
 
-This is the single most consequential table in the restructure. Every female hero gets exactly one of: **DIE**, **STEP BACK**, **REGENT**, or **GURU**.
+> Since 2026-11-30 these fourteen heroes are men. The section title is kept because other planning files cite it by name.
+
+This is the single most consequential table in the restructure. Each of the fourteen heroes below gets exactly one of: **DIE**, **STEP BACK**, **REGENT**, or **GURU**.
 
 | # | Hero | Kingdom | Fate | Mechanism | Replaced by (male) |
 |---|---|---|---|---|---|
-| 1 | Dandakarni | Chhattisgarh | STEP BACK → forest-mother / guru | Survives Ch 2 with tattoo 2.5. By Ch 3, withdraws into the deep forest as *Aranya-Mata-the-Second*. Counsels but does not rule. | **Vana-Senapati** (NEW male — tribal warrior-chief who unifies the Vana-Pura urban faction back into the forest after her withdrawal) |
-| 2 | Jagannathi | Odisha | DIE — early Ch 3 | Sacrifices self pulling the chariot through a Maw-attack during the first Beast-Rising. The deity-trial absorbs her. | **Jagannath-Bandhu** (NEW male priest she was training — inherits East Dominant) |
-| 3 | Sundarvani | West Bengal | DIE — Ch 3 | Killed by Kala-Nadi in the final twin-confrontation in the delta. Her ferocity in the kill marks her as a martyr-saint. | **Bilash-Babu** (NEW male — Sundarvani's younger brother; the repentant Suryavamsha-line nephew who turned against their father in late Ch 2) |
-| 4 | Kurukshetraa | Haryana | REGENT — Yamunadatta's | Survives Ch 2 with tattoo 2.5 (the void-marriage decision). By Ch 3 she is the *Regent of the Blackbuck Plain* until Yamunadatta comes of age. By Ch 4 she yields full power and becomes a council-elder. | (Yamunadatta inherits; she remains advisor) |
-| 5 | Himavati | Himachal Pradesh | DIE — Ch 2 | Falls in a final avalanche fighting Hima-Asura — the snow-leopard chooses her death over the kingdom's. | **Lama Tashi-of-Spiti** (existing — the killed monk's brother, introduced in Ch 2 §8). Inherits HP. |
+| 1 | Dandakarni | Chhattisgarh | STEP BACK → forest-father / guru | Survives Ch 2 with tattoo 2.5. By Ch 3, withdraws into the deep forest as *Aranya-Pita*. Counsels but does not rule. | **Vana-Senapati** (NEW male — tribal warrior-chief who unifies the Vana-Pura urban faction back into the forest after his withdrawal) |
+| 2 | Jagannathi | Odisha | DIE — early Ch 3 | Sacrifices self pulling the chariot through a Maw-attack during the first Beast-Rising. The deity-trial absorbs him. | **Jagannath-Bandhu** (NEW male priest he was training — inherits East Dominant) |
+| 3 | Sundarvani | West Bengal | DIE — Ch 3 | Killed by Kala-Nadi in the final twin-confrontation in the delta. His ferocity in the kill marks him as a martyr-saint. | **Bilash-Babu** (NEW male — Sundarvani's younger brother; the repentant Suryavamsha-line nephew who turned against their father in late Ch 2) |
+| 4 | Kurukshetraa | Haryana | REGENT — Yamunadatta's | Survives Ch 2 with tattoo 2.5 (the void-brotherhood-bond decision). By Ch 3 he is the *Regent of the Blackbuck Plain* until Yamunadatta comes of age. By Ch 4 he yields full power and becomes a council-elder. | (Yamunadatta inherits; he remains advisor) |
+| 5 | Himavati | Himachal Pradesh | DIE — Ch 2 | Falls in a final avalanche fighting Hima-Asura — the snow-leopard chooses his death over the kingdom's. | **Lama Tashi-of-Spiti** (existing — the killed monk's brother, introduced in Ch 2 §8). Inherits HP. |
 | 6 | Kasturika | Uttarakhand | GURU — healer-line | Survives Ch 2 with tattoo 2.5 (the feminine-healing acceptance). Becomes the lead healer of the sacred passes, no longer a warrior. | **Bhairava-Ji** (NEW male — Bhairavi-Mata's adult son, a quiet protector who takes the warrior role) |
-| 7 | Kamalavarna | Assam | STEP BACK → cosmic High Priestess | Survives Ch 2 with tattoo 2.5. By Ch 3 she fully embraces the tantric Shakti role: she is the *High Priestess of Kamakhya* — cosmically the most powerful figure in NE, but politically she yields the Regional Dominant seat. The Chandravamsha matriarchy continues *through her* but the *visible throne* is now Manipur (Moirangthem). | (Moirangthem becomes NE Dominant; she counsels) |
-| 8 | Meghanadi | Meghalaya | DIE — Ch 2 | Killed in the patrilineal sweep by Megha-Daitya at the end of her Ch 2 arc. Her self-erasure becomes literal — she dies protecting the matrilineal council by stepping forward. | **U-Khrawkmen** (NEW male — Garo-clan elder's son. Inherits a fragmented Meghalaya. His task in Ch 3 is reconciling matrilineal Khasi and incoming patrilineal claims under one council.) |
-| 9 | Dzulevira | Nagaland | STEP BACK → spiritual leader of Naga unity | Survives Ch 2 (the all-sixteen-tribes walk). By Ch 3 she is *Naga-Mata* — spiritual mother of all tribes — but yields political throne. | **Khrieo-Anung** (NEW male, brother of Khrieo-Mama the elder. Inherits the throne of unified Naga-tribes) |
-| 10 | Krishnaveni | AP | DIE — Ch 3 | Sacrificed by Kalaniksha in the final twin confrontation. The river-bond transfers via Bloodline A → goes to Krishnadevaraya-Bhrata (her cousin), giving him his second bond. | **Pulakeshi-Babu** (existing — the historian. Repositioned as Krishnaveni's BROTHER (not just a historian). Inherits AP visible throne, but pledges fealty to Krishnadevaraya-Bhrata's Karnataka.) |
-| 11 | Kurinjiselvi | Tamil Nadu | STEP BACK → Sangam elder | Survives Ch 2 (the unauthorised council speech). By Ch 3 she sits at the Sangam *behind* the visible male leader. | **Tholkappiyan-the-Younger** (NEW male — a Sangam poet-warrior named after the ancient grammarian. Inherits TN's visible seat.) |
-| 12 | **Tungabhadra** | Karnataka | **DIE — late Ch 2** *(KEY: a 4th hero death — overrides D5)* | Killed during the Hampi temple-quake at the climax of Ch 2 — she chooses to destroy the throne-stone *and herself* to break the Restorationist hold. Bhoomi-Takshaka dies alongside her in the same temple-collapse. The bond transfers to Krishnadevaraya-Bhrata. | **Krishnadevaraya-Bhrata** (already established — see §3) |
-| 13 | Shivagati | Maharashtra | DIE — Ch 3 | Falls in a duel with her brother Vanaraksha. The squirrel-bond dies with her; the gaur-bond transfers to Simhavikrama (Gujarat). Maharashtra is absorbed under Gujarat. | (Simhavikrama becomes West Dominant from Gujarat; Maharashtra throne held by **Tanaji-the-Second** (existing) as Gujarat's loyal vassal) |
-| 14 | Mrigatrishna | Rajasthan | STEP BACK → strategy-advisor | Survives Ch 2 (the planning revelation). By Ch 3 she is Simhavikrama's chief strategist. By Ch 4 she advises Krishnadevaraya-Bhrata directly. | **Ratan-Singh-of-the-Ledger** (existing — elevated to formal Rajasthan governorship under Simhavikrama) |
+| 7 | Kamalavarna | Assam | STEP BACK → cosmic High Priest | Survives Ch 2 with tattoo 2.5. By Ch 3 he fully embraces the tantric Shakti role: he is the *High Priest of Kamakhya* — cosmically the most powerful figure in NE, but politically he yields the Regional Dominant seat. The matrilineal Chandravamsha line continues *through him* but the *visible throne* is now Manipur (Moirangthem). | (Moirangthem becomes NE Dominant; he counsels) |
+| 8 | Meghanadi | Meghalaya | DIE — Ch 2 | Killed in the patrilineal sweep by Megha-Daitya at the end of his Ch 2 arc. His self-erasure becomes literal — he dies protecting the matrilineal council by stepping forward. | **U-Khrawkmen** (NEW male — Garo-clan elder's son. Inherits a fragmented Meghalaya. His task in Ch 3 is reconciling matrilineal Khasi and incoming patrilineal claims under one council.) |
+| 9 | Dzulevira | Nagaland | STEP BACK → spiritual leader of Naga unity | Survives Ch 2 (the all-sixteen-tribes walk). By Ch 3 he is *Naga-Pita* — spiritual father of all tribes — but yields political throne. | **Khrieo-Anung** (NEW male, brother of Khrieo-Mama the elder. Inherits the throne of unified Naga-tribes) |
+| 10 | Krishnaveni | AP | DIE — Ch 3 | Sacrificed by Kalaniksha in the final twin confrontation. The river-bond transfers via Bloodline A → goes to Krishnadevaraya-Bhrata (his cousin), giving him his second bond. | **Pulakeshi-Babu** (existing — the historian. Repositioned as Krishnaveni's BROTHER (not just a historian). Inherits AP visible throne, but pledges fealty to Krishnadevaraya-Bhrata's Karnataka.) |
+| 11 | Kurinjiselvi | Tamil Nadu | STEP BACK → Sangam elder | Survives Ch 2 (the unauthorised council speech). By Ch 3 he sits at the Sangam *behind* the visible male leader. | **Tholkappiyan-the-Younger** (NEW male — a Sangam poet-warrior named after the ancient grammarian. Inherits TN's visible seat.) |
+| 12 | **Tungabhadra** | Karnataka | **DIE — late Ch 2** *(KEY: a 4th hero death — overrides D5)* | Killed during the Hampi temple-quake at the climax of Ch 2 — he chooses to destroy the throne-stone *and himself* to break the Restorationist hold. Bhoomi-Takshaka dies alongside him in the same temple-collapse. The bond transfers to Krishnadevaraya-Bhrata. | **Krishnadevaraya-Bhrata** (already established — see §3) |
+| 13 | Shivagati | Maharashtra | DIE — Ch 3 | Falls in a duel with his brother Vanaraksha. The squirrel-bond dies with him; the gaur-bond transfers to Simhavikrama (Gujarat). Maharashtra is absorbed under Gujarat. | (Simhavikrama becomes West Dominant from Gujarat; Maharashtra throne held by **Tanaji-the-Second** (existing) as Gujarat's loyal vassal) |
+| 14 | Mrigatrishna | Rajasthan | STEP BACK → strategy-advisor | Survives Ch 2 (the planning revelation). By Ch 3 he is Simhavikrama's chief strategist. By Ch 4 he advises Krishnadevaraya-Bhrata directly. | **Ratan-Singh-of-the-Ledger** (existing — elevated to formal Rajasthan governorship under Simhavikrama) |
 
 **Tally:**
-- **DIE in Ch 2:** Tungabhadra, Himavati, Meghanadi *(3 female deaths)*
-- **DIE in Ch 3:** Jagannathi, Sundarvani, Krishnaveni, Shivagati *(4 female deaths)*
+- **DIE in Ch 2:** Tungabhadra, Himavati, Meghanadi *(3 deaths)*
+- **DIE in Ch 3:** Jagannathi, Sundarvani, Krishnaveni, Shivagati *(4 deaths)*
 - **STEP BACK / REGENT / GURU:** Dandakarni, Kurukshetraa, Kasturika, Kamalavarna, Dzulevira, Kurinjiselvi, Mrigatrishna *(7 step-back)*
 
 **Plus the original Ch 2 male deaths:** Tlangvala (Mizoram), Sagaradeva (Goa) — total **2** confirmed; Tripurari falls but survives.
@@ -122,13 +126,13 @@ This is the single most consequential table in the restructure. Every female her
 - Ch 3 (early): Jagannathi + Sundarvani + Krishnaveni + Shivagati = **4 deaths**
 - Total = **9 hero deaths in Volume I**
 
-**⚠ User flag:** This exceeds the D5 confirmation of "3 hero deaths." The increase is *required* by the all-male Ch 3/4 rule. If 9 is too heavy, reduce by moving some DIE entries to STEP BACK (e.g. Sundarvani and Krishnaveni could survive as figureheads instead of dying). Recommend the user pause and decide.
+**⚠ User flag:** This exceeds the D5 confirmation of "3 hero deaths." The increase is *required* by the Ch 3/4 succession plan (first recorded as the all-male Ch 3/4 rule). If 9 is too heavy, reduce by moving some DIE entries to STEP BACK (e.g. Sundarvani and Krishnaveni could survive as figureheads instead of dying). Recommend the user pause and decide.
 
 ---
 
 ## 5. New Male Heroes Introduced Across Chapters
 
-Existing male heroes (15 after Ch 1, including Sharada-Pitha and Sagara-Ratna additions): Dvadashashringa, Vajramukha, Vanajara, Gangaputra, Panchanada, Udayagiri, Moirangthem, Tlangvala, Kanchenjunga, Tripurari, Chittaranga, Parashurama, Sagaradeva, Simhavikrama, **Sharad-Pandit** (new Ch 1 — Kashmir), **Onge-Nakshatra** (new Ch 1 — Andaman).
+The other heroes after Ch 1 (those not in §4's table, including Sharada-Pitha and Sagara-Ratna additions): Dvadashashringa, Vajramukha, Vanajara, Gangaputra, Panchanada, Udayagiri, Moirangthem, Tlangvala, Kanchenjunga, Tripurari, Chittaranga, Parashurama, Sagaradeva, Simhavikrama, **Sharad-Pandit** (new Ch 1 — Kashmir), **Onge-Nakshatra** (new Ch 1 — Andaman).
 
 New male heroes added in Chapter 2 (heirs/successors):
 
@@ -164,7 +168,7 @@ Existing Ch 1 villains: **22 male, 6 female** (Kala-Nadi, Hima-Mara, Kama-Mara, 
 - **Kama-Mara** survives Ch 2 in Assam. By Ch 3 (the Unity Trial) Kamalavarna invites her back. By Ch 4 she is the *dark high-priestess* alongside Kamalavarna.
 - **Palinisi** falls in Ch 2 finale; remains a fugitive into Ch 3, eventually allied with the Void Maw.
 
-By Ch 3: 3 of the 6 female villains are dead. The remaining 3 are non-throne-holding (converted, allied with Maw, or co-priestess). The directive holds.
+By Ch 3: 3 of the 6 female villains are dead. The remaining 3 are non-throne-holding (converted, allied with Maw, or sharing the co-priesthood seat). The directive holds.
 
 ---
 
@@ -190,10 +194,10 @@ When a session opens any of these files, treat the corresponding section as **ov
 |---|---|
 | `00-master-plan.md` | §2 (kingdom count → 30), §6 (Dominants → all male), §9 (D-decisions) |
 | `01-foundation-kingdoms.md` | Add Sharada-Pitha (North), Sagara-Ratna (East); region totals → 30 |
-| `02-relationship-graph.md` | §6 Council seven faces → male names; §1 Bloodline A → Krishnadevaraya-Bhrata is central, Tungabhadra is the *dead matriarch* whose bond was transferred |
-| `03-chapter-2-civil-war.md` | §1 Hero deaths → 5 in Ch 2 (add Tungabhadra, Himavati, Meghanadi); per-kingdom female stories now end in DIE or STEP BACK per §4 above; new male heir introductions per §5 |
+| `02-relationship-graph.md` | §6 Council seven faces → male names; §1 Bloodline A → Krishnadevaraya-Bhrata is central, Tungabhadra is the *dead king* whose bond was transferred |
+| `03-chapter-2-civil-war.md` | §1 Hero deaths → 5 in Ch 2 (add Tungabhadra, Himavati, Meghanadi); the stories of the fourteen heroes in §4 now end in DIE or STEP BACK per §4 above; new male heir introductions per §5 |
 | `04-chapter-3-rise-of-beasts.md` | §2 Dominants → all-male table; West region kingdom shifts from Maharashtra → Gujarat; NE shifts from Assam → Manipur; §5 Unity Trials → male Dominants only |
-| `05-chapter-4-the-great-epic.md` | §2 Maha-Adhipati → Krishnadevaraya-Bhrata; entire Tungabhadra-arc reframed as her *legacy* the Maha-Adhipati carries |
+| `05-chapter-4-the-great-epic.md` | §2 Maha-Adhipati → Krishnadevaraya-Bhrata; entire Tungabhadra-arc reframed as his *legacy* the Maha-Adhipati carries |
 | `06-resumable-tasks.md` | Mark D1, D3 (revised), D5 done; D2 (Dominants list) updated; add back-fill tasks for Sharada-Pitha + Sagara-Ratna in Chapter 1 |
 
 The detailed prose-level edits to these files are not done in this turn — they will be done as part of each kingdom's per-story task. **The rule: read this file BEFORE writing any Ch 2/3/4 prose.**
@@ -202,14 +206,14 @@ The detailed prose-level edits to these files are not done in this turn — they
 
 ## 9. Tonal Note — Why This Restructure Works Dramatically
 
-A Mahabharata-shaped saga where women *die or step back to enable a male epic-hero* mirrors the actual Mahabharata's structure — but on this scale, it risks becoming a passivity narrative if not written carefully. The dramatic rule for every female-hero death or step-back:
+A Mahabharata-shaped saga where fourteen heroes *die or step back to enable a successor epic-hero* mirrors the actual Mahabharata's structure — but on this scale, it risks becoming a passivity narrative if not written carefully. The dramatic rule for every such death or step-back:
 
-1. **The death must be a choice she makes**, not one done to her. Tungabhadra chooses to destroy the throne-stone. Jagannathi chooses to pull the chariot through the Maw-attack. Himavati chooses the avalanche. Meghanadi chooses to step forward.
-2. **The bond/throne transfer must be earned** by the inheriting male hero — usually by an act of remembrance or grief. Krishnadevaraya-Bhrata earns Tungabhadra's elephant-bond only after he speaks her name across all three remaining cities of Vijayanagara.
-3. **The female hero's voice persists**. Through gurus (Dandakarni, Kasturika), through priestess-thrones (Kamalavarna), through council-elders (Kurukshetraa), through poets (Kurinjiselvi). The political throne is male in Ch 3/4. The *spiritual* throne is female.
-4. **No female death is solo-mourned by the kingdom only.** Every major female-hero death is acknowledged by a hero from a *different* region — establishing the cross-kingdom grief network. Example: Krishnadevaraya-Bhrata mourns Tungabhadra; Gangaputra mourns her as cousin; Kamalavarna mourns her as Bloodline-cousin via marriage. The death builds the council before the council convenes.
+1. **The death must be a choice he makes**, not one done to him. Tungabhadra chooses to destroy the throne-stone. Jagannathi chooses to pull the chariot through the Maw-attack. Himavati chooses the avalanche. Meghanadi chooses to step forward.
+2. **The bond/throne transfer must be earned** by the inheriting hero — usually by an act of remembrance or grief. Krishnadevaraya-Bhrata earns Tungabhadra's elephant-bond only after he speaks his name across all three remaining cities of Vijayanagara.
+3. **The stepping-back hero's voice persists**. Through gurus (Dandakarni, Kasturika), through priest-thrones (Kamalavarna), through council-elders (Kurukshetraa), through poets (Kurinjiselvi). The political throne passes to the successors in Ch 3/4. The *spiritual* throne stays with the fourteen.
+4. **No such death is solo-mourned by the kingdom only.** Every major death among the fourteen is acknowledged by a hero from a *different* region — establishing the cross-kingdom grief network. Example: Krishnadevaraya-Bhrata mourns Tungabhadra; Gangaputra mourns him as cousin; Kamalavarna mourns him as Bloodline-cousin via marriage. The death builds the council before the council convenes.
 
-This is the rule that keeps the saga from feeling like *removal*. The female heroes are not removed — they are *moved* to the cosmic plane, leaving the political plane to the male heroes.
+This is the rule that keeps the saga from feeling like *removal*. The fourteen are not removed — they are *moved* to the cosmic plane, leaving the political plane to their successors.
 
 ---
 

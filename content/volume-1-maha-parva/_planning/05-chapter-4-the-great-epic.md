@@ -1,9 +1,11 @@
 # Chapter 4 — The Great Epic — Master Plan
 
+> Updated 2026-11-30: all thirty heroes are male — see 08-all-male-heroes-rewrite.md.
+
 > Six Dominants. Seven seats. One Void Maw. One Bharatavarsha.
 > The final chapter of Volume I. The Mahabharata's Kurukshetra moment — but inverted. The war is not between dharma and adharma. It is between the surviving kingdoms and a void that wants to swallow the question of dharma itself. The cost of victory is one seat, one ruler, and one Volume II.
 
-> **⚠ RESTRUCTURE (2026-05-18):** The Maha-Adhipati throughout this file is referenced as Tungabhadra. That is **OVERRIDDEN**. The Maha-Adhipati is **Krishnadevaraya-Bhrata** of Karnataka — Bhoomi-Takshaka's redeemed twin brother, Bloodline A. Tungabhadra's role in Ch 4 is *posthumous*: her name is what Krishnadevaraya-Bhrata speaks inside the Maw to seal it. Every scene below describing "Tungabhadra inside the Maw" must be re-written with Krishnadevaraya-Bhrata as the actor and Tungabhadra as the *named ancestor*. His Mahabharata mapping is Yudhishthira (the reluctant king), not Bhima. The "double-bond" inside the Maw is: he carries Tungabhadra's elephant-bond (inherited late Ch 2) and Krishnaveni's river-bond (inherited mid Ch 3). See `07-cast-male-led-restructure.md` §3 for his full arc.
+> **⚠ RESTRUCTURE (2026-05-18):** The Maha-Adhipati throughout this file is referenced as Tungabhadra. That is **OVERRIDDEN**. The Maha-Adhipati is **Krishnadevaraya-Bhrata** of Karnataka — Bhoomi-Takshaka's redeemed twin brother, Bloodline A. Tungabhadra's role in Ch 4 is *posthumous*: his name is what Krishnadevaraya-Bhrata speaks inside the Maw to seal it. Every scene below describing "Tungabhadra inside the Maw" must be re-written with Krishnadevaraya-Bhrata as the actor and Tungabhadra as the *named ancestor*. His Mahabharata mapping is Yudhishthira (the reluctant king), not Bhima. The "double-bond" inside the Maw is: he carries Tungabhadra's elephant-bond (inherited late Ch 2) and Krishnaveni's river-bond (inherited mid Ch 3). See `07-cast-male-led-restructure.md` §3 for his full arc.
 
 ---
 
@@ -45,14 +47,14 @@ EPILOGUE — THE EMPTY SEAT    The Maha-Adhipati returns from the Maw changed.
 
 1. **Franchise spine.** Project Vision explicitly names Karnataka as the pilot state and the first feature film. The Maha-Adhipati must align with the spine of the IP.
 2. **Animal-bond.** The Indian Elephant is canonically the longest-memory animal in the saga. The Maha-Adhipati must hold *all* the kingdoms' memories simultaneously. Only the elephant-bond can scale to that.
-3. **Bloodline-A pedigree.** She is first-cousin to Gangaputra (Bloodline B, North), half-sister to Krishnaveni (also Bloodline A, South), and Parashurama's chosen 109th-form student (the only person who knows the technique outside Kala-Hasta). She is *related* to more Dominants than any other candidate.
+3. **Bloodline-A pedigree.** He is first-cousin to Gangaputra (Bloodline B, North), half-brother to Krishnaveni (also Bloodline A, South), and Parashurama's chosen 109th-form student (the only person who knows the technique outside Kala-Hasta). He is *related* to more Dominants than any other candidate.
 4. **Bhima parallel.** Bhima is the Mahabharata's *cost-bearer* — the one whose violence in service of dharma left him alone in the end. The Maha-Adhipati's seat is the loneliest seat.
-5. **The Krishna inversion.** In the Mahabharata, Krishna *did not sit on the throne*. Here, the Krishna-shadow is Gangaputra (he steps aside for Yamunadatta). The throne goes instead to the Bhima-shadow — Tungabhadra — *because she will refuse it and have it forced on her*. That refusal is the difference between Maha-Adhipati and tyrant.
+5. **The Krishna inversion.** In the Mahabharata, Krishna *did not sit on the throne*. Here, the Krishna-shadow is Gangaputra (he steps aside for Yamunadatta). The throne goes instead to the Bhima-shadow — Tungabhadra — *because he will refuse it and have it forced on him*. That refusal is the difference between Maha-Adhipati and tyrant.
 
 ### Alternatives (if user overrides)
 
 - **Gangaputra (UP).** Most "obvious" Mahabharata choice — Arjuna-Krishna shadow. But narratively used as the regent-conscience, not the throne.
-- **Kamalavarna (Assam).** Most cosmically powerful by Ch 3. But her power is tantric and *secret*; an open throne is not her form.
+- **Kamalavarna (Assam).** Most cosmically powerful by Ch 3. But his power is tantric and *secret*; an open throne is not his form.
 - **Shivagati (Maharashtra).** Double-bond hero — uniquely qualified. Best dark-horse choice. **My second pick.**
 - **Jagannathi (Odisha).** Yudhishthira shadow — the just king. Strong claim, but East is too inward for an empire.
 - **Dvadashashringa (MP).** Mind-king; Central is too small.
@@ -68,9 +70,9 @@ EPILOGUE — THE EMPTY SEAT    The Maha-Adhipati returns from the Maw changed.
 | South | Tungabhadra | Reluctant — does not want the seventh seat | Central, East |
 | North | Gangaputra (regent) | Open claimant *on Yamunadatta's behalf* | Central, West |
 | East | Jagannathi | Will follow whoever the deity-cult names; brings Subhadra-of-the-Wood as advisor | South |
-| West | Shivagati | Active claimant — her double-bond is her argument | North, NE |
+| West | Shivagati | Active claimant — his double-bond is his argument | North, NE |
 | Central | Dvadashashringa | Refuses to claim; offers his court as the *deliberation venue* | All — Central is the mediator |
-| Northeast | Kamalavarna | Refuses to attend; the Maw came to NE first; she is busy holding her region together | None at first; eventually joins South |
+| Northeast | Kamalavarna | Refuses to attend; the Maw came to NE first; he is busy holding his region together | None at first; eventually joins South |
 
 The stalemate has a shape: South + East + (NE later) vs North + West vs Central (neutral). Three blocks, plus the cosmic question of who actually has the right to sit.
 
@@ -116,14 +118,14 @@ This single rule (memory over violence) is Chapter 4's dharma signature. The Mah
 ### ACT 1 — The Stalemate (the political deadlock)
 
 - The Sanctuary's seventh seat is cracked. Whoever sits on it must first re-cast it.
-- **The Cast-Forging Trial.** To re-forge the seat, six contributions are required — one item from each Dominant's region, carrying the region's full memory. Tungabhadra brings a fragment of the Vijayanagara stone-throne (the one she destroyed in Ch 2). Gangaputra brings Gangotri water. Jagannathi brings the Konark wheel-axle fragment. Shivagati brings the Sahyadri *and* a Goan-Gaur horn (her double-bond made physical). Dvadashashringa brings the twelve chess pieces of the dissolved court. Kamalavarna refuses to bring anything; her contribution will be made by force in Act 3.
+- **The Cast-Forging Trial.** To re-forge the seat, six contributions are required — one item from each Dominant's region, carrying the region's full memory. Tungabhadra brings a fragment of the Vijayanagara stone-throne (the one he destroyed in Ch 2). Gangaputra brings Gangotri water. Jagannathi brings the Konark wheel-axle fragment. Shivagati brings the Sahyadri *and* a Goan-Gaur horn (his double-bond made physical). Dvadashashringa brings the twelve chess pieces of the dissolved court. Kamalavarna refuses to bring anything; his contribution will be made by force in Act 3.
 - The first stalemate scene: Five contributions made. NE refuses. The seat cannot be re-forged. The Maw uses the gap to invade.
 
 ### ACT 2 — The Maw War (the regional collapses)
 
-- **First front: NE.** Kamalavarna fights the Maw directly. She loses three of the absorbed kingdoms temporarily (Mizoram, Tripura, Arunachal — overrun by herald-led forgetting-armies). She survives but is wounded.
+- **First front: NE.** Kamalavarna fights the Maw directly. He loses three of the absorbed kingdoms temporarily (Mizoram, Tripura, Arunachal — overrun by herald-led forgetting-armies). He survives but is wounded.
 - **Second front: South.** A Maw-thrust reaches Hampi. The buried temple cracks further. Hampi-of-the-Bronze (the child) is *taken into the Maw* — vanishes.
-- **Third front: West.** Goa's occupation deepens. Shivagati's gaur-bond breaks temporarily — the bond *forgets her*. She is half-powered for two months.
+- **Third front: West.** Goa's occupation deepens. Shivagati's gaur-bond breaks temporarily — the bond *forgets him*. He is half-powered for two months.
 - **Fourth front: North.** Yamunadatta is targeted. Gangaputra protects him; the cost is Drona-of-the-Plain's life (the guru who turned out to be Adharma-Kendra's ally — dies seeking redemption).
 - **Fifth front: East.** Jagannathi's chariot is sabotaged by a herald-corrupted priest. The Rath Yatra fails again.
 - **Sixth front: Central.** Sutrakara (Dvadashashringa's 12-year-old daughter) is poisoned. She survives but loses her ability to speak.
@@ -135,21 +137,21 @@ By Act 2's end: every Dominant has bled. Each understands the Maw cannot be foug
 - All six Dominants ride to Haryana. Kurukshetraa (still living) hosts them. The blackbuck herds gather. The sacred animals from all six regions follow — twenty thousand beasts surround the plain.
 - The Maw appears as a sky-wound. Heralds at its front.
 - **First move: the Herald-naming.** Kurukshetraa names the Fourth Herald (Krodha) aloud — full lineage, full kingdom. He weeps. He returns to himself. He turns and walks back into the Maw of his own will to name *others* from inside.
-- **Second move: the Maw retaliates.** Three Heralds remain. The Maw tries to make Tungabhadra forget Hampi-of-the-Bronze. She does not. Her elephant-bond resists. The third Herald — her cousin — bows to her.
+- **Second move: the Maw retaliates.** Three Heralds remain. The Maw tries to make Tungabhadra forget Hampi-of-the-Bronze. He does not. His elephant-bond resists. The third Herald — his cousin — bows to him.
 - **Third move: the entry.** Someone must enter the Maw to give it final shape. The Six debate. Gangaputra volunteers. Tungabhadra refuses on his behalf — Yamunadatta needs him. Shivagati volunteers — the double-bond should hold. Tungabhadra refuses again: the West needs the bond. One by one the others are refused.
 - Tungabhadra enters alone.
 
 ### Inside the Maw (the trial in absence)
 
-- She walks until she meets her own forgotten ancestors. She speaks each name aloud. The Maw shrinks. She speaks Gangaputra's mother (her own aunt by Bloodline-A-to-B marriage). The Maw shrinks. She names every hero of every kingdom — including the dead Sagaradeva and Tlangvala and Tripurari. The Maw becomes small.
-- She meets the **great-ancestor of the Five Bloodlines** — a single figure, mythic. The figure has no face. She gives it one — she shapes its face from her own memory of every face she has ever known. The figure becomes a *seat*.
-- She sits on that seat. The Maw seals.
-- She returns. She is older. Her tattoo is full-body. She wears the seat she sat on — it has become her crown.
+- He walks until he meets his own forgotten ancestors. He speaks each name aloud. The Maw shrinks. He speaks Gangaputra's mother (his own aunt by Bloodline-A-to-B marriage). The Maw shrinks. He names every hero of every kingdom — including the dead Sagaradeva and Tlangvala and Tripurari. The Maw becomes small.
+- He meets the **great-ancestor of the Five Bloodlines** — a single figure, mythic. The figure has no face. He gives it one — he shapes its face from his own memory of every face he has ever known. The figure becomes a *seat*.
+- He sits on that seat. The Maw seals.
+- He returns. He is older. His tattoo is full-body. He wears the seat he sat on — it has become his crown.
 
 ### Epilogue — The Empty Seat (now filled)
 
 - The Grand Council sits. Seven seats. Tungabhadra is Maha-Adhipati.
-- She declares the council a *seven-equal* body, not a top-down throne. The seventh seat is not above the others — it is the seat that *holds* the others.
+- He declares the council a *seven-equal* body, not a top-down throne. The seventh seat is not above the others — it is the seat that *holds* the others.
 - The other five Dominants accept. (Kamalavarna accepts last, but accepts.)
 - The Heralds, now remembered, are scattered to the six regions as **keepers of forgotten things** — they walk Bharatavarsha collecting names that might be lost.
 - The horizon opens. The next continent is named: **(open user decision — recommended: Yavana-Khanda — the Greek-coded Mediterranean/West-Asia continent)**. The Void Maw, now sealed under Hampi, hummms once. The book closes.
@@ -159,7 +161,7 @@ By Act 2's end: every Dominant has bled. Each understands the Maw cannot be foug
 ## 7. New Characters in Chapter 4
 
 - **The Great Ancestor** — appears only inside the Maw. Voiceless. Faceless until Tungabhadra shapes it. The cosmic seat-spirit.
-- **Hampi-of-the-Bronze (rescued)** — the child returns from the Maw the moment Tungabhadra seats herself. She is now the heir-apparent of the South.
+- **Hampi-of-the-Bronze (rescued)** — the child returns from the Maw the moment Tungabhadra seats himself. She is now the heir-apparent of the South.
 - **Drona-of-the-Plain (death)** — guru dies redeemed.
 - **Sutrakara (mute child)** — Dvadashashringa's daughter, age 12, mute by chapter's end. She becomes the first non-hero on the Council (as Central's representative-by-witness).
 

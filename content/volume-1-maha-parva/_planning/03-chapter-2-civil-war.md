@@ -1,9 +1,11 @@
 # Chapter 2 — Civil War — Master Plan
 
+> Updated 2026-11-30: all thirty heroes are male — see 08-all-male-heroes-rewrite.md.
+
 > The threat is no longer outside. The Chapter-1 villains return not as direct attackers but as **catalysts** — each one exploiting the *defining flaw* of the hero who beat them. Every kingdom splinters along its own fault line. 30 kingdoms × 30 distinct catalysts (after back-fill).
 > Outcome: heroes who survive earn the *right* to attempt tattoo-3. Many fall. Villains seize regional ground. The Grand Council cannot convene — there is no peace to convene in.
 
-> **⚠ RESTRUCTURE (2026-05-18):** The Ch-2 hero deaths in §1 below say "3" — that is now **5**. The Karnataka pilot (§2.24) is the most affected: Tungabhadra dies (not just earns tattoo 2.5); Krishnadevaraya-Bhrata becomes Karnataka's new hero. Himavati (HP §8) and Meghanadi (Meghalaya §15) also die in Ch 2 instead of earning tattoo 2.5. Every female-hero kingdom needs an additional beat: either a DIE scene or a STEP BACK ceremony plus a NEW MALE HEIR introduced. See `07-cast-male-led-restructure.md` §4 (Female Cast Fate) and §5 (New Male Heroes) for the per-kingdom override list. Two new Ch-1 kingdoms (Sharada-Pitha, Sagara-Ratna) need Ch-2 storylines too — TBD; flag in `06-resumable-tasks.md` once back-fill is complete.
+> **⚠ RESTRUCTURE (2026-05-18):** The Ch-2 hero deaths in §1 below say "3" — that is now **5**. The Karnataka pilot (§2.24) is the most affected: Tungabhadra dies (not just earns tattoo 2.5); Krishnadevaraya-Bhrata becomes Karnataka's new hero. Himavati (HP §8) and Meghanadi (Meghalaya §15) also die in Ch 2 instead of earning tattoo 2.5. Every kingdom whose first hero dies or steps back (the list in `07-cast-male-led-restructure.md` §4) needs an additional beat: either a DIE scene or a STEP BACK ceremony plus a NEW HEIR introduced. See `07-cast-male-led-restructure.md` §4 and §5 for the per-kingdom override list. Two new Ch-1 kingdoms (Sharada-Pitha, Sagara-Ratna) need Ch-2 storylines too — TBD; flag in `06-resumable-tasks.md` once back-fill is complete.
 
 ---
 
@@ -53,7 +55,7 @@ Each entry below provides: **Crack | Loss | Tattoo-2.5 outcome | Faction split |
 - **Catalyst-villain:** Dandaka-Rakshasa returns as **Vana-Sevaka** ("forest-servant") — a *populist* leader of the urban faction. Same body, new mask. He argues development is salvation.
 - **Loss:** Dandakarni's adopted forest-daughter Aranya-Putri is **kidnapped to a steel town** as a "ward of the state."
 - **Faction split:** Vana-Pura (urban-tribals, ~40%) vs Aranya-Mata's Clan (deep-forest, ~60%).
-- **Outcome:** Tattoo 2.5 — Dandakarni earns the first stroke of the buffalo-foreleg but only by destroying a steel-town. The forest accepts. The cities call her terrorist.
+- **Outcome:** Tattoo 2.5 — Dandakarni earns the first stroke of the buffalo-foreleg but only by destroying a steel-town. The forest accepts. The cities call him terrorist.
 - **New characters:** Aranya-Putri (introduced — her plot drives Ch 3 reconciliation). Mahesh Vana-Sevaka — Dandaka-Rakshasa's public mask (the urban politician's name).
 - **Void Maw sign:** A herd of buffalo migrate *north into Dandakaranya from outside Bharatavarsha* — birds will not perch on them.
 
@@ -93,16 +95,16 @@ Each entry below provides: **Crack | Loss | Tattoo-2.5 outcome | Faction split |
 - **Catalyst-villain:** Chakra-Bheda returns as **the Fourth Cult** — claims to unify all three; secretly turns each against the others.
 - **Loss:** The Rath Yatra is **cancelled for the first time in 800 years**. The chariot stands in the street, abandoned. Animal-bond signal: the sambar deer of Odisha leave the kingdom.
 - **Faction split:** Shabara vs Brahmin vs Merchant — three-way civil war, plus the Fourth-Cult shadow.
-- **Outcome:** Tattoo 2.5 — Jagannathi earns the deer-foreleg-first-stroke by **pulling the chariot herself**, alone, the full Rath Yatra distance, in three days. The cults follow her. Chakra-Bheda is exposed.
+- **Outcome:** Tattoo 2.5 — Jagannathi earns the deer-foreleg-first-stroke by **pulling the chariot himself**, alone, the full Rath Yatra distance, in three days. The cults follow him. Chakra-Bheda is exposed.
 - **New characters:** **Subhadra-of-the-Wood** — a Shabara elder who knows the original log-tradition. Becomes Jagannathi's Ch 3 council voice.
 - **Void Maw sign:** The Konark sun-temple's wheel begins to turn — counterclockwise.
 
 #### 6. Sundara-Vana — West Bengal — *The Twin Delta*
-- **Crack:** Family schism. Sundarvani's father (a Suryavamsha noble) sides with Kala-Nadi (her dark twin) and tries to legitimise the shadow-sister as the "rightful heir."
+- **Crack:** Family schism. Sundarvani's father (a Suryavamsha noble) sides with Kala-Nadi (his dark twin) and tries to legitimise the shadow-sister as the "rightful heir."
 - **Catalyst-villain:** Kala-Nadi does not return — she rises. She walks out of the delta openly for the first time, mirror-perfect, claiming Sundarvani's house.
-- **Loss:** Sundarvani's child (the one she was overprotective of, the bond she could not loosen) is **claimed by Kala-Nadi as her own** — and the child believes the dark twin.
+- **Loss:** Sundarvani's child (the one he was overprotective of, the bond he could not loosen) is **claimed by Kala-Nadi as her own** — and the child believes the dark twin.
 - **Faction split:** City Bengalis (with the father) vs Delta Bengalis (with Sundarvani) vs Naxalite-style insurgents (with no one but their grievance).
-- **Outcome:** Tattoo 2.5 — Sundarvani earns the fishing-cat-foreleg-first-stroke by **letting the child choose** and accepting the child chose wrong. Her tattoo grows through loss, not victory.
+- **Outcome:** Tattoo 2.5 — Sundarvani earns the fishing-cat-foreleg-first-stroke by **letting the child choose** and accepting the child chose wrong. His tattoo grows through loss, not victory.
 - **New characters:** **Ganesh-Babu** — Sundarvani's father, the Suryavamsha-linked patriarch. The Ch 2 antagonist within the house.
 - **Void Maw sign:** The Sundarbans tigers (off-camera, not the kingdom's sacred animal) leave their islands in a single night.
 
@@ -110,22 +112,22 @@ Each entry below provides: **Crack | Loss | Tattoo-2.5 outcome | Faction split |
 
 ### NORTH
 
-#### 7. Kurukshetra-Bhoomi — Haryana — *The Marriage Fire*
+#### 7. Kurukshetra-Bhoomi — Haryana — *The Brotherhood Fire*
 - **Crack:** Caste-clan feuds reignite. Honor-killings begin. Kurukshetraa's idealism cannot stop the village councils.
-- **Catalyst-villain:** Kuru-Bhasma is now **Kurukshetraa's husband** (Bloodline B + B cousin-marriage gone wrong — they were betrothed before Ch 1, married in the gap). He runs the council of Khap elders.
-- **Loss:** Kurukshetraa orders a Khap to dissolve. A village burns instead. She watches it from horseback.
-- **Faction split:** Reform Khaps vs Traditional Khaps. The blackbuck herds split — she sees the omen too late.
-- **Outcome:** Tattoo 2.5 — She earns the blackbuck-foreleg-first-stroke by **declaring her own marriage void** in open court — choosing dharma over the husband.
-- **New characters:** **Yajna-Devi** — Kurukshetraa's mother-in-law, a Bloodline-B matriarch who turns to her side in the courtroom moment.
+- **Catalyst-villain:** Kuru-Bhasma is now **Kurukshetraa's sworn brother** (Bloodline B + B cousin sworn-brotherhood gone wrong — they were pledged before Ch 1, bound by pagdi-badal in the gap). He runs the council of Khap elders.
+- **Loss:** Kurukshetraa orders a Khap to dissolve. A village burns instead. He watches it from horseback.
+- **Faction split:** Reform Khaps vs Traditional Khaps. The blackbuck herds split — he sees the omen too late.
+- **Outcome:** Tattoo 2.5 — He earns the blackbuck-foreleg-first-stroke by **declaring his own sworn brotherhood void** in open court — choosing dharma over the sworn brother.
+- **New characters:** **Yajna-Devi** — Kurukshetraa's dharma-mother, a Bloodline-B matriarch who turns to his side in the courtroom moment.
 - **Void Maw sign:** Ash falls from a clear sky over Kurukshetra plain for three nights.
 
 #### 8. Hima-Chhaya — Himachal Pradesh — *The Avalanche of Names*
-- **Crack:** Buddhist monasteries and warrior-valleys cannot agree on who owns the high passes. Himavati's isolation prevents her from mediating in time.
+- **Crack:** Buddhist monasteries and warrior-valleys cannot agree on who owns the high passes. Himavati's isolation prevents him from mediating in time.
 - **Catalyst-villain:** Hima-Asura returns as **a storm with a human voice** — speaks to the lonely. Recruits monks and warriors with the same words.
-- **Loss:** Himavati's only confidante (a monk who once broke her isolation) is killed by the storm-form. She cannot grieve openly.
-- **Faction split:** Monastic Order vs Valley Warriors. Both speak through her.
-- **Outcome:** Tattoo 2.5 — She finally **speaks publicly** — addresses both factions, names her grief. The snow-leopard-foreleg-first-stroke appears. The cost: she will never be private again.
-- **New characters:** **Lama Tashi-of-Spiti** — the killed monk's brother. He carries the second voice she will hear.
+- **Loss:** Himavati's only confidante (a monk who once broke his isolation) is killed by the storm-form. He cannot grieve openly.
+- **Faction split:** Monastic Order vs Valley Warriors. Both speak through him.
+- **Outcome:** Tattoo 2.5 — He finally **speaks publicly** — addresses both factions, names his grief. The snow-leopard-foreleg-first-stroke appears. The cost: he will never be private again.
+- **New characters:** **Lama Tashi-of-Spiti** — the killed monk's brother. He carries the second voice he will hear.
 - **Void Maw sign:** A western tragopan is found singing in winter. Birds of this species do not sing in winter.
 
 #### 9. Panch-Nada — Punjab — *The Poisoned River*
@@ -149,10 +151,10 @@ Each entry below provides: **Crack | Loss | Tattoo-2.5 outcome | Faction split |
 #### 11. Deva-Bhumi — Uttarakhand — *The Pilgrim's Tax*
 - **Crack:** The pilgrimage roads are commercialised. A road-tax is imposed. Old pilgrim families revolt; new corporations defend the tax.
 - **Catalyst-villain:** Hima-Mara returns as **the Tax Commissioner** — death-as-bureaucracy made literal. Her form: a woman with a ledger.
-- **Loss:** A landslide kills 300 pilgrims when a road-corporation's blasting destabilises a sacred pass. Kasturika could have warned them; the bureaucracy buried her report.
+- **Loss:** A landslide kills 300 pilgrims when a road-corporation's blasting destabilises a sacred pass. Kasturika could have warned them; the bureaucracy buried his report.
 - **Faction split:** Pilgrim-Sangha vs Yatra Corporation vs the silent monasteries (who side with neither).
-- **Outcome:** Tattoo 2.5 — Kasturika finally allows the feminine-healing tradition to lead. The musk-deer-foreleg-first-stroke appears the moment she stops "protecting" and starts healing.
-- **New characters:** **Bhairavi-Mata** — an old healer-woman Kasturika had dismissed; becomes her co-equal.
+- **Outcome:** Tattoo 2.5 — Kasturika finally allows the feminine-healing tradition to lead. The musk-deer-foreleg-first-stroke appears the moment he stops "protecting" and starts healing.
+- **New characters:** **Bhairavi-Mata** — an old healer-woman Kasturika had dismissed; becomes his co-equal.
 - **Void Maw sign:** Kedarnath's stone Nandi turns its head one inch east, overnight.
 
 ---
@@ -169,11 +171,11 @@ Each entry below provides: **Crack | Loss | Tattoo-2.5 outcome | Faction split |
 - **Void Maw sign:** The First Herald appears here. A man with no shadow walks through the dawn-tribe village. People who see him forget what he looks like.
 
 #### 13. Ganda-Kshetra — Assam — *The Suppressed Coven*
-- **Crack:** Tantric covens splinter. The most powerful — the ones Kamalavarna suppressed (she feared her own power) — defect.
+- **Crack:** Tantric covens splinter. The most powerful — the ones Kamalavarna suppressed (he feared his own power) — defect.
 - **Catalyst-villain:** Kama-Mara is now the **High Priestess of the Open Coven** — she runs public tantric rituals. They work. People come.
 - **Loss:** Kamalavarna's mother-figure — the matriarch of the Kamakhya temple — dies during a ritual Kama-Mara performs. Kamalavarna could not be there in time.
 - **Faction split:** Suppressed Coven (Kama-Mara's followers, ~half the women) vs Temple Order (with Kamalavarna).
-- **Outcome:** Tattoo 2.5 — Kamalavarna finally performs the **forbidden tantric rite she suppressed** in Ch 1. She earns the rhino-foreleg-first-stroke at the cost of becoming partly what she feared.
+- **Outcome:** Tattoo 2.5 — Kamalavarna finally performs the **forbidden tantric rite he suppressed** in Ch 1. He earns the rhino-foreleg-first-stroke at the cost of becoming partly what he feared.
 - **New characters:** **Bhairavi-Aaee** — a wandering tantric ascetic, will turn out to be Kamalavarna's biological mother (lineage reveal).
 - **Void Maw sign:** The Brahmaputra is found flowing backward for one hour at Saraighat. The rhinos kneel.
 
@@ -189,9 +191,9 @@ Each entry below provides: **Crack | Loss | Tattoo-2.5 outcome | Faction split |
 #### 15. Megha-Maata — Meghalaya — *The Patrilineal Storm*
 - **Crack:** Patrilineal claimants (from Assam intermarriages, from outside) sue the matrilineal Khasi council for recognition. The matrilineal council fractures from inside.
 - **Catalyst-villain:** Megha-Daitya is now a **patrilineal claimant prince** demanding inheritance. He is technically *not wrong*.
-- **Loss:** Meghanadi steps aside in deference (her self-erasure flaw) and lets her sister-cousin be claimed. The cousin is killed.
+- **Loss:** Meghanadi steps aside in deference (his self-erasure flaw) and lets his niece-cousin be claimed. The cousin is killed.
 - **Faction split:** Khasi matrilineal vs Garo (mixed) vs the Patrilineal Petition.
-- **Outcome:** Tattoo 2.5 — Meghanadi stops erasing herself. Speaks in council. The clouded-leopard-foreleg-first-stroke appears as the storm breaks her favor.
+- **Outcome:** Tattoo 2.5 — Meghanadi stops erasing himself. Speaks in council. The clouded-leopard-foreleg-first-stroke appears as the storm breaks his favor.
 - **New characters:** **U-Mawkynrew** — an elder Garo woman who teaches Meghanadi that silence is not the same as devotion.
 - **Void Maw sign:** Cherrapunji has a single dry day in monsoon season. The first in living memory.
 
@@ -267,16 +269,16 @@ Each entry below provides: **Crack | Loss | Tattoo-2.5 outcome | Faction split |
 - **Catalyst-villain:** Palinisi controls the assembly's microphone-equivalents. Every voice has to be authorised. Authorisations slow.
 - **Loss:** Kurinjiselvi's mentor — Sage Agastya's apprentice — is silenced in council. The apprentice dies of "natural causes" within the week.
 - **Faction split:** Authorised Voices (small, controlled, with Palinisi) vs Unauthorised Voices (large, dispersed, with Kurinjiselvi) vs the Tamilakam neutrals (the literary class).
-- **Outcome:** Tattoo 2.5 — Kurinjiselvi acts before her Kurinji flower has fully bloomed. She accepts the half-bloom is enough. The Nilgiri tahr-foreleg-first-stroke appears in the council chamber as she speaks unauthorised.
+- **Outcome:** Tattoo 2.5 — Kurinjiselvi acts before his Kurinji flower has fully bloomed. He accepts the half-bloom is enough. The Nilgiri tahr-foreleg-first-stroke appears in the council chamber as he speaks unauthorised.
 - **New characters:** **Avvaiyar-the-Younger** — a Sangam poet-child (12) who memorises every silenced voice. She is the living archive.
 - **Void Maw sign:** A Tamil epic-page in the Madurai library shows new lines no one wrote.
 
 #### 24. Vijayanagara Reborn — Karnataka — *The Restoration vs Reform Schism* (PILOT)
-- **Crack:** Imperial Restoration faction (rebuild the Vijayanagara Empire as it was) vs Reform Progressives (build something new on Hampi's ruins). Tungabhadra is caught between honoring her predecessors and breaking violence-cycles.
+- **Crack:** Imperial Restoration faction (rebuild the Vijayanagara Empire as it was) vs Reform Progressives (build something new on Hampi's ruins). Tungabhadra is caught between honoring his predecessors and breaking violence-cycles.
 - **Catalyst-villain:** Bhoomi-Takshaka returns as **the Restoration Architect** — a woman of dignity and visible vision who claims her serpent-network is the *original* Vijayanagara security infrastructure. Many believe her.
-- **Loss:** Tungabhadra's ward Hampi-of-the-Bronze is taken by the Restorationists as their "true heir" symbol. Tungabhadra cannot retrieve the child by force without becoming what she fears.
+- **Loss:** Tungabhadra's ward Hampi-of-the-Bronze is taken by the Restorationists as their "true heir" symbol. Tungabhadra cannot retrieve the child by force without becoming what he fears.
 - **Faction split:** Restorationists (with Bhoomi-Takshaka, Bloodline-A dispossessed branch + nobility) vs Reformers (with Tungabhadra, with Sage Vidyaranya's spirit) vs the Tribal Hadali / Lambani (a third faction Tungabhadra had previously ignored).
-- **Outcome:** Tattoo 2.5 — Tungabhadra **destroys her own ancestral throne-stone** publicly. The third-stroke of the elephant-foreleg appears as she destroys what she loved. Hampi-of-the-Bronze chooses her freely afterward.
+- **Outcome:** Tattoo 2.5 — Tungabhadra **destroys his own ancestral throne-stone** publicly. The third-stroke of the elephant-foreleg appears as he destroys what he loved. Hampi-of-the-Bronze chooses him freely afterward.
 - **New characters:** **Krishnadevaraya-Bhrata** — Bhoomi-Takshaka's male twin (introduced); a quiet architect. Will be a Ch 3 ally. **Hampi-of-the-Bronze** — child, ~10, becomes Tungabhadra's heir-presumptive.
 - **Void Maw sign:** The Third Herald — a child born in the temple-earthquake — appears in Hampi.
 
@@ -308,19 +310,19 @@ This kingdom's Chapter 2 story is the **template**. Write it first. All other Ch
 #### 27. Swarajya Sahyadri — Maharashtra — *The Forty-Seven Forts*
 - **Crack:** 47 fort-commanders declare independence. Vanaraksha gathers them under his primogeniture claim.
 - **Catalyst-villain:** Vanaraksha (Shivagati's elder brother) is, technically, the rightful heir by primogeniture. He has been waiting since Ch 1.
-- **Loss:** The Goa Gaur-bond arrives unexpectedly in Shivagati's lap (Sagaradeva's death). She is now bonded to *two* animals: the Indian Giant Squirrel and the Gaur. The forts find this unprecedented and split into "she-is-blessed" and "she-is-cursed" camps.
+- **Loss:** The Goa Gaur-bond arrives unexpectedly in Shivagati's lap (Sagaradeva's death). He is now bonded to *two* animals: the Indian Giant Squirrel and the Gaur. The forts find this unprecedented and split into "he-is-blessed" and "he-is-cursed" camps.
 - **Faction split:** 47 forts → roughly 24-23 — close to even.
-- **Outcome:** Tattoo 2.5 — Shivagati commits. Picks one fort. Storms it personally. Survives. The squirrel-foreleg-first-stroke appears. The gaur-bond she accepts visually too — a second tattoo begins forming. (She is the only Ch-2 hero with two animal bonds, which becomes important in Ch 4.)
-- **New characters:** **Tanaji-the-Second** — a fort-commander who chooses her not for blood reasons but for skill. The first true voluntary follower.
+- **Outcome:** Tattoo 2.5 — Shivagati commits. Picks one fort. Storms it personally. Survives. The squirrel-foreleg-first-stroke appears. The gaur-bond he accepts visually too — a second tattoo begins forming. (He is the only Ch-2 hero with two animal bonds, which becomes important in Ch 4.)
+- **New characters:** **Tanaji-the-Second** — a fort-commander who chooses him not for blood reasons but for skill. The first true voluntary follower.
 - **Void Maw sign:** The Indian Giant Squirrel's nest, at the very top of a Sahyadri tree, is found burned. No fire below.
 
 #### 28. Maru-Maya — Rajasthan — *The Forged Fates*
 - **Crack:** Maru-Yama publishes the **Mrityu-Patra** — a forged "fate-scroll" giving each desert-clan a *different* prophesied destiny. The clans fight to fulfill their forged fates.
 - **Catalyst-villain:** Maru-Yama as forger-prophet. He believes the fates. The forgery is real to him.
-- **Loss:** Mrigatrishna's intuitive readings of the desert are *publicly contradicted* by the forged scroll. Her credibility collapses. Clans she taught abandon her.
+- **Loss:** Mrigatrishna's intuitive readings of the desert are *publicly contradicted* by the forged scroll. His credibility collapses. Clans he taught abandon him.
 - **Faction split:** Scroll-clans (with their forged fates) vs Intuitive-clan (with Mrigatrishna) vs the City-clan of Jaipur (politically calculating, third).
-- **Outcome:** Tattoo 2.5 — Mrigatrishna learns to **plan**. She uses logic for the first time. The chinkara-foreleg-first-stroke appears in a strategy room, not on the dunes. (Inversion: her Shakuni-hero parallel gains a Yudhishthira-trait.)
-- **New characters:** **Ratan-Singh-of-the-Ledger** — a desert accountant who teaches Mrigatrishna to count. He is the antidote to her intuition-only flaw.
+- **Outcome:** Tattoo 2.5 — Mrigatrishna learns to **plan**. He uses logic for the first time. The chinkara-foreleg-first-stroke appears in a strategy room, not on the dunes. (Inversion: his Shakuni-hero parallel gains a Yudhishthira-trait.)
+- **New characters:** **Ratan-Singh-of-the-Ledger** — a desert accountant who teaches Mrigatrishna to count. He is the antidote to his intuition-only flaw.
 - **Void Maw sign:** A Great Indian Bustard's track in the Thar sand does not match the bird that made it. The track has too many toes.
 
 ---

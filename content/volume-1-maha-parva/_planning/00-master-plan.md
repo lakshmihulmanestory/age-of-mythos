@@ -1,10 +1,12 @@
 # Volume I — Maha Parva — Master Plan (Chapters 2 → 4)
 
+> Updated 2026-11-30: all thirty heroes are male — see 08-all-male-heroes-rewrite.md.
+
 **Status (updated 2026-11-29):** Written, not signed off. Chapter 2 has all 30 kingdom stories; Chapter 3 has its 6 Dominant stories; Chapter 4 has its spine. Open work and decisions are tracked in `06-resumable-tasks.md`; the plain-language summary is `project_planning/RESUME.md`. *(Originally: "Planning phase. No story prose written yet.")*
 **Authoritative scope:** Volume I (India / Bharatavarsha continent) only. Chapter 1 is complete; this plan covers Chapters 2, 3, 4.
 **Multi-session ready:** This plan is built so any future session can open `06-resumable-tasks.md`, pick the next unchecked item, and continue without losing context.
 
-> **⚠ READ FIRST — Cast restructure (2026-05-18):** User locked in a male-led saga from Chapter 2 onward. Chapters 3 & 4 have all-male Regional Dominants. Maha-Adhipati is **Krishnadevaraya-Bhrata** (NOT Tungabhadra — she dies in late Ch 2). Total kingdoms = **30** (28 + Sharada-Pitha + Sagara-Ratna). **Any conflict between this file and `07-cast-male-led-restructure.md` is resolved in favor of `07`.**
+> **⚠ READ FIRST — Cast restructure (2026-05-18):** User locked in a male-led saga from Chapter 2 onward. Chapters 3 & 4 have all-male Regional Dominants. Maha-Adhipati is **Krishnadevaraya-Bhrata** (NOT Tungabhadra — he dies in late Ch 2). Total kingdoms = **30** (28 + Sharada-Pitha + Sagara-Ratna). **Any conflict between this file and `07-cast-male-led-restructure.md` is resolved in favor of `07`.**
 
 ---
 
@@ -115,7 +117,7 @@ Within each cluster, write the **Regional Dominant first** (the one chosen for C
 | Central | Hridaya-Sthana (MP) | Dvadashashringa |
 | Northeast | Sangai-Nata (**Manipur**, not Assam) | Moirangthem |
 
-**The Maha-Adhipati (Chapter 4 victor):** **Krishnadevaraya-Bhrata** of Vijayanagara Reborn. Tungabhadra dies in late Ch 2; the elephant-bond transfers to him. Karnataka remains the franchise spine but its leader is now male. See `07-cast-male-led-restructure.md` §3 for his full arc.
+**The Maha-Adhipati (Chapter 4 victor):** **Krishnadevaraya-Bhrata** of Vijayanagara Reborn. Tungabhadra dies in late Ch 2; the elephant-bond transfers to him. Karnataka remains the franchise spine but under a new leader. See `07-cast-male-led-restructure.md` §3 for his full arc.
 
 ---
 

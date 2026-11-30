@@ -12,8 +12,8 @@ The detailed task lists live in `content/volume-1-maha-parva/_planning/`. This p
 - **Volume I (Maha Parva, India) is written from start to end as a first draft.** All four chapters can be read on the website, in English and Kannada, with audio.
 - **None of it has been signed off.** Five review points are waiting for the Lore Master.
 - **The Chapter 1 rewrite into full-length legends has barely started: 1 of 30.**
-- **The project has been idle for three months.** Last commit: 4 August 2026. Last file added: 29 August 2026.
-- **One decision blocks the main writing work** — the Chapter 1 rewrite changes heroes and animals that Chapters 2–4 depend on. See §4.
+- **Work restarted on 29 November 2026** after three idle months: every story now has its own folder, and on 30 November all thirty heroes were made male across all four chapters.
+- **Open questions remain** on wording, kingdom animals and plot contradictions between chapters. See §4.
 
 ---
 
@@ -61,7 +61,9 @@ Master checklist for Chapters 2–4: **165 tasks done, 43 open.**
 
 **Volume I wrap** — root page update, cover or poster, final check for broken links (W1 to W4).
 
-**Not saved in git** — the 29 November reorganisation (every story's audio, text, pictures, handwriting and kids' book moved into its own folder — see `docs/STORY-FOLDERS.md`), the kingdom workbook PDF, the six planning PDFs, the PDF build tools, `image-prompts/GOD-PROMPTS.md`, and changes to `Volume-1-Kingdoms-Index.csv` and `.gitignore`.
+**Audio and pictures after the male rewrite** — narration in English and Kannada is deferred (task W5); pictures of the fourteen heroes (W6) and a native read of the Kannada edits (W7) are open.
+
+**Git** — the reorganisation and the male rewrite are committed on the branch `all-male-heroes-and-story-folders`. It is not merged into `main` and not pushed.
 
 ---
 
@@ -69,11 +71,13 @@ Master checklist for Chapters 2–4: **165 tasks done, 43 open.**
 
 ### A. Hero gender — decided 2026-11-30; follow-ups open
 
-**Decided:** all thirty heroes are male. The fourteen kingdoms that had a female hero were rewritten in all four chapters, English and Kannada, and the shared data now matches. Rules, per-kingdom decisions and status are in `content/volume-1-maha-parva/_planning/08-all-male-heroes-rewrite.md`.
+**Decided:** all thirty heroes are male. The fourteen kingdoms that had a female hero were rewritten in all four chapters, English and Kannada, and the shared data, the planning files and the Kingdoms Index now match. Rules, per-kingdom decisions and status are in `content/volume-1-maha-parva/_planning/08-all-male-heroes-rewrite.md`.
 
 Still open after that rewrite:
 
-- **Audio and pictures** for the fourteen still belong to the old versions, in all four chapters.
+- **Audio and pictures** for the fourteen still belong to the old versions, in all four chapters. Audio is deferred.
+- **Kingdoms Index:** the `main_actor` and `my_ref` columns for the fourteen still name actresses; Chapter 3 rows for Karnataka, Odisha and Gujarat still list villains who die in Chapter 2.
+- **Dzulevira's step-back title** "Naga-Pita" (was "Naga-Mata") was coined for the planning files and needs approval.
 - **Chapter 3–4 wording to approve:** Kamalavarna as Moirangthem's cousin (was wife); the Kamakhya "co-priesthood seat"; "The fallen brother witnesses"; Aranya-Pita; Kurinjiselvi-Ayya. Listed in §8 of the rule sheet.
 - **Plot contradictions between chapters** found during the rewrite and left as they are: which of Shivagati and Vanaraksha is older; Hampi-of-the-Bronze (girl of 11 or boy of 15); Meghanadi alive in Chapter 3 after dying in Chapter 2; the date and manner of Krishnaveni's death; Sundarvani and Kala-Nadi's ages. Also in §8.
 - **Plot changes to approve:** Haryana (marriage to the villain → sworn brotherhood), Nagaland (father "wanted a warrior son, got a dreamer"), Meghalaya (successor is now "first inheritor from outside the bloodline"), West Bengal (late husband → late wife Dipa Choudhury; the sister passing as her brother).
@@ -101,9 +105,9 @@ Still open after that rewrite:
 
 ## 5. What to do next, in order
 
-1. **Save the unsaved work to git.** Ten minutes. Nothing written since August is protected.
-2. **Decide §4A.** Everything in the Chapter 1 rewrite waits on this.
-3. **Run the Karnataka test** if option 1 is chosen: bring Chapter 2 Karnataka in line with the new legend.
+1. **Merge the branch `all-male-heroes-and-story-folders` into `main` and push.**
+2. **Answer the open items in §4A** — wording to approve and the plot contradictions.
+3. **Redesign the five legend designs that were female-led** (Tamil Nadu, Andhra Pradesh, Uttarakhand, Himachal Pradesh, Meghalaya) before those legends are written.
 4. **Write the next legends** — Kerala, then Tamil Nadu, then Andhra Pradesh. No more than three per session. The South batch (five stories) is the first real milestone.
 5. **Give the five reviews in §4B**, starting with 2A.5, because the pilot sets the voice for everything after it.
 6. **Fix task 4E, then write 4E and 4F** — nine short stories that complete Chapter 4.
@@ -112,7 +116,7 @@ Still open after that rewrite:
 
 ### Weekend-sized goals
 
-- Weekend 1: git save; decision on §4A; Karnataka test.
+- Weekend 1: merge and push; answers on §4A.
 - Weekend 2: Kerala legend.
 - Weekend 3: Tamil Nadu legend.
 - Weekend 4: Andhra Pradesh legend; review of the Karnataka Chapter 2 pilot.

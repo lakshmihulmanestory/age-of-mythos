@@ -1,10 +1,12 @@
 # Cross-Kingdom Relationship Graph & Family Trees
 
+> Updated 2026-11-30: all thirty heroes are male — see 08-all-male-heroes-rewrite.md.
+
 > The Mahabharata's power is not in its battles — it is in the fact that everyone in it is *related*.
 > Cousins fight cousins. Gurus teach both sides. Mothers shelter rivals.
 > This file builds that web for the kingdoms before any Chapter 2 story is written.
 
-> **⚠ RESTRUCTURE (2026-05-18):** Bloodline A now centers on **Krishnadevaraya-Bhrata** (not Tungabhadra — she dies in late Ch 2 and her elephant-bond transfers to him). Council seven faces (§6) is now all male. Two new kingdoms (Sharada-Pitha Kashmir + Sagara-Ratna Andaman) added: Sharad-Pandit joins Bloodline B (Suryavamsha), Onge-Nakshatra joins Bloodline E (Sagaravamsha). Many female heroes die or step back — see `07-cast-male-led-restructure.md` §4 for the per-kingdom fate table.
+> **⚠ RESTRUCTURE (2026-05-18):** Bloodline A now centers on **Krishnadevaraya-Bhrata** (not Tungabhadra — he dies in late Ch 2 and his elephant-bond transfers to Krishnadevaraya-Bhrata). Council seven faces (§6) is now all male. Two new kingdoms (Sharada-Pitha Kashmir + Sagara-Ratna Andaman) added: Sharad-Pandit joins Bloodline B (Suryavamsha), Onge-Nakshatra joins Bloodline E (Sagaravamsha). Many heroes die or step back — see `07-cast-male-led-restructure.md` §4 for the per-kingdom fate table.
 
 ---
 
@@ -17,12 +19,12 @@ Descended from the elephant-rider founders of the buried temple-cities. Their cr
 
 | Hero / Villain | Kingdom | Relation in lineage |
 |---|---|---|
-| Tungabhadra (H) | Karnataka | Direct heir — Maha-Empress of the line |
+| Tungabhadra (H) | Karnataka | Direct heir — Maha-Emperor of the line |
 | Bhoomi-Takshaka (V) | Karnataka | Cousin-sister, dispossessed branch |
 | Parashurama (H) | Kerala | Granduncle (the line's oldest living elder) |
 | Kala-Hasta (V) | Kerala | Parashurama's exiled disciple, *not* blood but inherits the legacy |
 | Vanajara (H) | Jharkhand | Distant cousin via the Eastern Ghats migration |
-| Krishnaveni (H) | Andhra Pradesh | Half-sister to Tungabhadra (different mothers — see node `M-Ganga`) |
+| Krishnaveni (H) | Andhra Pradesh | Half-brother to Tungabhadra (different mothers — see node `M-Ganga`) |
 | Kalaniksha (V) | Andhra Pradesh | Krishnaveni's twin (lost at birth, returned hostile) |
 
 Founder myth: A clan that rode the war elephants of the original Vijayanagara, scattered when the empire fell, but kept the seismic-bond intact across exile.
@@ -34,8 +36,8 @@ Descended from the Surya-king of Hastinapura. The classic Mahabharata-throne lin
 |---|---|---|
 | Gangaputra (H) | Uttar Pradesh | The Suryavamsha throne-heir (the Arjuna analogue) |
 | Adharma (V) | Uttar Pradesh | Half-brother (Karna-shadow — born first, raised wrong) |
-| Kurukshetraa (H) | Haryana | First cousin — daughter of Gangaputra's father's brother |
-| Kuru-Bhasma (V) | Haryana | Kurukshetraa's husband-turned-rival (the bitter marriage) |
+| Kurukshetraa (H) | Haryana | First cousin — son of Gangaputra's father's brother |
+| Kuru-Bhasma (V) | Haryana | Kurukshetraa's sworn-brother-turned-rival (the bitter brotherhood) |
 | Dvadashashringa (H) | Madhya Pradesh | Younger half-brother of Gangaputra (the Yudhishthira-mind to Gangaputra's Arjuna-arm) |
 | Adharma-Kendra (V) | Madhya Pradesh | Maternal uncle to Gangaputra and Dvadashashringa (the Shakuni position) |
 | Panchanada (H) | Punjab | Cousin via the Kuru-Panchala marriage |
@@ -48,11 +50,11 @@ Descended from the moon-king of Pragjyotisha. Tantric, secret, matrilineal.
 
 | Hero / Villain | Kingdom | Relation |
 |---|---|---|
-| Kamalavarna (H) | Assam | Matriarch of the line (the line is matrilineal) |
+| Kamalavarna (H) | Assam | Elder and maternal uncle of the line (the line is matrilineal) |
 | Kama-Mara (V) | Assam | Kamalavarna's mother's sister's daughter — first-cousin and dark-cult inheritor |
-| Meghanadi (H) | Meghalaya | Younger sister to Kamalavarna |
+| Meghanadi (H) | Meghalaya | Younger brother to Kamalavarna |
 | Megha-Daitya (V) | Meghalaya | The line's only male claimant — pushed out by matrilineal rule |
-| Dzulevira (H) | Nagaland | Niece (Kamalavarna's elder sister's daughter) |
+| Dzulevira (H) | Nagaland | Nephew (Kamalavarna's elder sister's son) |
 | Naga-Rakshasa (V) | Nagaland | A serpent-bound man Kamalavarna's mother once spared |
 | Sundarvani (H) | West Bengal | Distant cousin via the Brahmaputra-Ganga delta |
 | Kala-Nadi (V) | West Bengal | Sundarvani's own twin (split at birth in the delta) |
@@ -91,7 +93,7 @@ Descended from the ocean-king who married the desert-queen. The reconcilers of o
 | Maha-Vega (V) | Goa | Sagaradeva's storm-cursed half-brother |
 | Simhavikrama (H) | Gujarat | First cousin — the desert-edge of the line |
 | Kala-Simha (V) | Gujarat | Simhavikrama's nephew (his elder sister's son) claiming primogeniture |
-| Shivagati (F, H) | Maharashtra | Mountain-side niece of Sagaradeva |
+| Shivagati (H) | Maharashtra | Mountain-side nephew of Sagaradeva |
 | Vanaraksha (V) | Maharashtra | Shivagati's literal elder brother (already canonical) |
 | Mrigatrishna (H) | Rajasthan | Cousin via the desert-queen's line |
 | Maru-Yama (V) | Rajasthan | The desert-queen's ghost-servant who outlived her |
@@ -107,11 +109,11 @@ The five bloodlines are not isolated — they are **woven by marriage**. These n
 | Union | Bloodline cross | What it produces in Ch 2–4 |
 |---|---|---|
 | Gangaputra's mother was Gajavamsha-born | B + A | Gangaputra (UP) and Tungabhadra (Karnataka) are *first cousins*. Becomes a Ch 4 unification fulcrum. |
-| Kurukshetraa's grandmother was Vana-Kula | B + D | She has a forest-mother whose voice returns in her tattoo-3 trial. |
-| Sundarvani married into Bloodline B via her father | C + B | Her child (introduced in Ch 2) is the Adharma-shadow's nephew — explains why Bengal can't stay neutral. |
-| Shivagati's mother was Chandravamsha | E + C | She is Kamalavarna's first cousin once removed. Their alliance in Ch 3 is blood, not strategy. |
+| Kurukshetraa's grandmother was Vana-Kula | B + D | He has a forest-mother whose voice returns in his tattoo-3 trial. |
+| Sundarvani married into Bloodline B via his father | C + B | His child (introduced in Ch 2) is the Adharma-shadow's nephew — explains why Bengal can't stay neutral. |
+| Shivagati's mother was Chandravamsha | E + C | He is Kamalavarna's first cousin once removed. Their alliance in Ch 3 is blood, not strategy. |
 | Parashurama trained both Tungabhadra and Kala-Hasta | A (internal) | The Drona/Karna fracture lives inside Kerala. |
-| Krishnaveni and Kalaniksha as lost twins | A (internal) | Andhra Pradesh is *one woman split* — the kingdom is the body. |
+| Krishnaveni and Kalaniksha as lost twins | A (internal) | Andhra Pradesh is *one womb split* — the kingdom is the body. |
 | Dandakarni and Dandaka-Rakshasa as twin siblings | D (internal) | Chhattisgarh's civil war is literally siblings. |
 | Moirangthem's wife is Dzulevira's elder sister | C (internal) | Manipur and Nagaland share a child by Ch 3. |
 
@@ -194,7 +196,7 @@ The Grand Council has seven seats, six regional + one supreme. The plan is:
 | 4 | West | Shivagati |
 | 5 | Central | Dvadashashringa |
 | 6 | Northeast | Kamalavarna |
-| 7 | Maha-Adhipati (supreme) | Tungabhadra (also holds her regional seat — or her seat passes to Kerala's surviving line) |
+| 7 | Maha-Adhipati (supreme) | Tungabhadra (also holds his regional seat — or his seat passes to Kerala's surviving line) |
 
 Note: the Bloodline ties mean these seven are not strangers — Tungabhadra and Gangaputra are first cousins. Kamalavarna and Shivagati are also cousins (C+E). So Chapter 4's "unification" is partly a family reunion under duress.
 
@@ -205,7 +207,7 @@ Note: the Bloodline ties mean these seven are not strangers — Tungabhadra and 
 These are NEW characters not in Chapter 1's `heroes.csv` / `villains.csv`. They must be added when their kingdom's story is written.
 
 ### Children & Heirs (introduced Ch 2)
-- **Hampi-of-the-Bronze** — Tungabhadra's young ward (orphan from the Buried Temple). Becomes her Chapter 3 conscience.
+- **Hampi-of-the-Bronze** — Tungabhadra's young ward (orphan from the Buried Temple). Becomes his Chapter 3 conscience.
 - **Yamunadatta** — Gangaputra and a Bloodline-A noblewoman's son (the half-cousin-heir). Spark for UP civil war.
 - **Aranya-Putri** — Dandakarni's adopted forest-daughter. Spark for the urban/tribal split.
 - **Sangaputra** — Moirangthem and his wife's (Dzulevira's elder sister's) child — symbolic of the Manipur-Nagaland weave.
@@ -236,7 +238,7 @@ The three heralds converge in Chapter 4. They are not villains — they are *war
    ┌────┼────┐                ┌─────┼─────┐                ┌────┼────┐
    │    │    │                │     │     │                │    │    │
    Karnataka  Kerala  AP      UP   MP  Punjab Haryana    Assam Meghalaya Manipur Nagaland Bengal
-   (Tungabhadra/Bhoomi)       (Gangaputra/Adharma)        (Kamalavarna and Chandravamsha sisters)
+   (Tungabhadra/Bhoomi)       (Gangaputra/Adharma)        (Kamalavarna and the Chandravamsha kin)
                               (Dvadashashringa)
                               (Panchanada/Kurukshetraa)
 
