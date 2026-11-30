@@ -1,6 +1,6 @@
 # Age of Mythos — Where We Are and What Is Next
 
-**Checked against the files on disk: 2026-11-29.**
+**Checked against the files on disk: 2026-11-29; hero-gender section updated 2026-11-30.**
 This page replaces the old May 2026 checkpoint, which described a folder layout (`data/heroes.csv`, `karnataka-portrait.html`, 28 kingdoms) that no longer exists.
 
 The detailed task lists live in `content/volume-1-maha-parva/_planning/`. This page is the plain-language summary of them.
@@ -69,12 +69,13 @@ Master checklist for Chapters 2–4: **165 tasks done, 43 open.**
 
 ### A. Hero gender — decided 2026-11-30; follow-ups open
 
-**Decided:** all thirty heroes are male. The fourteen kingdoms that had a female hero were rewritten in Chapter 1 and Chapter 2, English and Kannada, and the shared data now matches. Rules, per-kingdom decisions and status are in `content/volume-1-maha-parva/_planning/08-all-male-heroes-rewrite.md`.
+**Decided:** all thirty heroes are male. The fourteen kingdoms that had a female hero were rewritten in all four chapters, English and Kannada, and the shared data now matches. Rules, per-kingdom decisions and status are in `content/volume-1-maha-parva/_planning/08-all-male-heroes-rewrite.md`.
 
 Still open after that rewrite:
 
-- **Chapters 3 and 4** still describe these fourteen heroes as women.
-- **Audio and pictures** for the fourteen still belong to the old versions.
+- **Audio and pictures** for the fourteen still belong to the old versions, in all four chapters.
+- **Chapter 3–4 wording to approve:** Kamalavarna as Moirangthem's cousin (was wife); the Kamakhya "co-priesthood seat"; "The fallen brother witnesses"; Aranya-Pita; Kurinjiselvi-Ayya. Listed in §8 of the rule sheet.
+- **Plot contradictions between chapters** found during the rewrite and left as they are: which of Shivagati and Vanaraksha is older; Hampi-of-the-Bronze (girl of 11 or boy of 15); Meghanadi alive in Chapter 3 after dying in Chapter 2; the date and manner of Krishnaveni's death; Sundarvani and Kala-Nadi's ages. Also in §8.
 - **Plot changes to approve:** Haryana (marriage to the villain → sworn brotherhood), Nagaland (father "wanted a warrior son, got a dreamer"), Meghalaya (successor is now "first inheritor from outside the bloodline"), West Bengal (late husband → late wife Dipa Choudhury; the sister passing as her brother).
 - **Names to decide:** Mrigatrishna's birth name "Padmavati"; forms of address "Bopai", "Kunwar", "Deva", "-babu"; the Mahabharata parallels (Draupadi, Kunti, Gandhari) on heroes who are now men.
 - **Other characters to decide:** Saraswati of Gujarat (still a female state-hero in Chapter 2), Himgarbha (female regional leader, "once the Snow Ghost"), Kamalavarna's daughter Padmini, Bhoomi-Takshaka (a woman in Chapter 2, a man in the new Karnataka legend).

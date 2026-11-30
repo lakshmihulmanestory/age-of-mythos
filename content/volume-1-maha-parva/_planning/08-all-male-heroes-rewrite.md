@@ -4,7 +4,7 @@
 
 This overrides rule R8 of `chapter-1-legends/00-rework-master-plan.md` ("25 male-led, 5 female-led").
 
-Chapters 3 and 4 are **not** covered by this pass and still describe these heroes as women.
+Chapters 3 and 4 were brought in line on the same day, by the same rules (see §7 and §8).
 
 ---
 
@@ -106,13 +106,41 @@ Stories for all fourteen kingdoms, Chapter 1 and Chapter 2, English and Kannada,
 - Mentions of these heroes in the other sixteen kingdoms' Chapter 2 files, the Void Maw catalogue (`maw-signs.md`) and the Chapter 2 landing page.
 - Shared data: `heroes.csv` (all thirty heroes male), `villains.csv`, the reference CSVs, the three Chapter 2 CSVs, `kingdom-identity-data.js`, `characters-data.js`, `state-stories-data.js`, `connections.html`, `tattoo-system.html`.
 - Root documents: `Volume-1-Family-Tree.md`, `Volume-1-Maha-Parva-Summary.md`, `Story-Workbook-Index.md`.
+- Chapter 3: the six Dominant stories (English, Kannada, overview pages, the Manipur narration script) and the chapter landing and Aftermath pages. Chapter 4: all six stories and the landing page, English and Kannada.
 
 **Not done**
-- **Chapters 3 and 4** still describe these heroes as women (about fifty sentences in the story text, plus pages), and still use the old Chapter 2 terms such as "void-marriage".
-- **Narration audio**, English and Kannada, for the 28 rewritten stories still reads the old text.
+- **Narration audio**, English and Kannada, for the 28 rewritten Chapter 1–2 stories and for Chapters 3 and 4 still reads the old text.
+- **Planning files** `02-relationship-graph.md`, `04`, `05`, `06` and `07` still use the old terms (void-marriage, Kamakhya high-priestess, wife of Moirangthem).
 - **Pictures** of these fourteen heroes still show women.
 - **Older Chapter 1 plot data** in `state-stories-data.js`, `characters-data.js`, `heroes.csv` and `villains.csv` was changed for gender only; it still carries the older plots and villain names, not the plots of the rewritten stories.
 - **Generated pages** `stories/<sub-story>/index.html` are stale until the static site is rebuilt.
 - **Kannada** was edited by rule, not read by a native speaker. Coined terms (sworn brotherhood, dharma-mother, uncle-father, jymphong, Bopai) need a native read.
 
 **Waiting on the Lore Master** — see `project_planning/RESUME.md` §4.
+
+## 8. Chapters 3 and 4 — choices made (2026-11-30)
+
+| Where | Was | Now |
+|---|---|---|
+| Manipur Ch 3 | Kamalavarna is Moirangthem's wife ("Chandravamsha marriage-tie", "a husband and wife story") | Kamalavarna is Moirangthem's cousin ("kinship-tie", "a story of two cousins"), as in Chapter 2 Assam |
+| Kamakhya seat, Ch 3–4 | co-High-Priestess seat; dual-priestess | Kamalavarna is High Priest, Kama-Mara stays High Priestess; "co-priesthood seat", "dual-priesthood" |
+| Meghanadi, Ch 3 | Kamalavarna's younger sister; "sister-bond" | younger brother; "brother-bond" |
+| Dzulevira, Ch 3 | niece of Kamalavarna | nephew |
+| Shivagati and Vanaraksha, Ch 3–4 | "Duel of Sister and Brother"; "The sister witnesses" | "Duel of Two Brothers"; "The fallen brother witnesses" |
+| Dandakarni's step-back title | Aranya-Mata-the-Second | Aranya-Pita |
+| Kurinjiselvi's address | Kurinjiselvi-Mata-of-the-Sangam | Kurinjiselvi-Ayya-of-the-Sangam |
+| Kurukshetraa, Ch 3 | Kurukshetraa-Aunt; void-marriage-bond | Kurukshetraa-Uncle; void-brotherhood-bond |
+| Krishnaveni | foster-cousin-sister of Krishnadevaraya-Bhrata | foster-cousin-brother |
+| Kamalavarna's dress, Ch 3 | vermillion saree | vermillion chador |
+| Chapter 3 landing page | "female heroes step back to counsellor seats" | "many / other heroes step back" |
+
+**Contradictions found, not changed (plot, not gender)**
+- Who is older, Shivagati or Vanaraksha: Chapter 2 and Chapter 4 say Vanaraksha; the Chapter 3 story gives Shivagati 47 and Vanaraksha 43, and its Kannada calls Shivagati the elder.
+- Bhoomi-Takshaka: a woman in Chapter 2; a man (twin brother of Krishnadevaraya-Bhrata, father of Hampi) in Chapter 4 and the Aftermath page.
+- Hampi-of-the-Bronze: a girl of eleven in the Karnataka Chapter 3 story; a boy of fifteen on the Aftermath page.
+- Meghanadi dies in Chapter 2 but appears alive in the Manipur and Karnataka Chapter 3 stories.
+- Krishnaveni's death: twin mutual-kill on 23 January 2027 in the Karnataka story; 4 November 2026 by Pulakeshi-Babu on the Aftermath page.
+- Sundarvani and Kala-Nadi: twins born 1988 in Chapter 2; aged 41 and 47 in the Odisha Chapter 3 story. The Aftermath page calls Kala-Nadi "him".
+- Kama-Mara: Kamalavarna's half-sister in Chapter 2; "dark-cousin" in the Manipur Chapter 3 story.
+- Notes saying "male-led succession per restructure §1" remain on the Chapter 3 pages and imply the earlier heroes were women.
+- The squirrel Sahyadri-Shivagati stays "she", and is still called "the Eleven-Year-Old Sister" in two Gujarat headings.
