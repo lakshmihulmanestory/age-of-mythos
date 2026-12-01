@@ -112,7 +112,7 @@ Within each cluster, write the **Regional Dominant first** (the one chosen for C
 |---|---|---|
 | South | Vijayanagara Reborn (Karnataka) | **Krishnadevaraya-Bhrata** (new — Bhoomi-Takshaka's redeemed twin) |
 | North | Ganga-Simhasana (UP) | Gangaputra |
-| East | Kalinga-Chakra (Odisha) | **Jagannath-Bandhu** (new — male priest, after Jagannathi's death) |
+| East | Kalinga-Chakra (Odisha) | **Jagannath-Bandhu** (new — male priest, after Jagannatha's death) |
 | West | Simha-Dwara (**Gujarat**, not Maharashtra) | Simhavikrama |
 | Central | Hridaya-Sthana (MP) | Dvadashashringa |
 | Northeast | Sangai-Nata (**Manipur**, not Assam) | Moirangthem |

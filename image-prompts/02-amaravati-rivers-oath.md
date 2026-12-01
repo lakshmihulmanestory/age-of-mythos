@@ -1,6 +1,6 @@
 # Dharmakshetra-Amaravati — The River's Oath (Andhra Pradesh)
 
-**Image-generation prompt pack.** Story of Krishnaveni, the urumi-wielding river-guardian, vs.
+**Image-generation prompt pack.** Story of Krishnavenu, the urumi-wielding river-guardian, vs.
 Narakasura Reborn, the Blood Emperor who boils water, on the banks of the Krishna and Godavari.
 
 ---
@@ -23,7 +23,7 @@ scorched crimson, ember-orange, steam-white and cracked-earth ochre.
 
 ## 1. HEROES
 
-### Krishnaveni — the River Guardian (protagonist)
+### Krishnavenu — the River Guardian (protagonist)
 
 ```
 A strong graceful South Indian woman warrior, mid-30s, the beloved river-guardian of Amaravati,

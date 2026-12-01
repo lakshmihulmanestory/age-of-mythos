@@ -1,5 +1,5 @@
 # Deep-Dive (Ch 2 — Civil War) — *Deva-Bhumi*
-**Kingdom:** Deva-Bhumi (Uttarakhand) · **Region:** North · **Hero:** Kasturika · **Civil war:** a forged IAS officer ("Lalita Aulakh") seizes the Pilgrimage-Tax cell; a buried flood-warning kills pilgrims
+**Kingdom:** Deva-Bhumi (Uttarakhand) · **Region:** North · **Hero:** Kasturinatha · **Civil war:** a forged IAS officer ("Lalita Aulakh") seizes the Pilgrimage-Tax cell; a buried flood-warning kills pilgrims
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -18,16 +18,16 @@
 | Family / sibling bonding | 5 | The healer–protector pairing |
 | Volume interconnection | 9 | **The Aulakh surname surfaces openly here**; North cluster; Kedar arc |
 | Film / visual potential | 7 | Tax office, pilgrim disaster, rotated temple-stone (Maw-sign) |
-| Publish-readiness | 6 | Strong real-world hook; needs Kasturika centered more |
+| Publish-readiness | 6 | Strong real-world hook; needs Kasturinatha centered more |
 
 ### 2. Cast (depth & web)
-- **Kasturika** — survivor-healer turned administrator.
+- **Kasturinatha** — survivor-healer turned administrator.
 - **"Lalita Aulakh, IAS"** — the forged Tax Commissioner (Aulakh network).
 - **The dead pilgrims** — victims of the buried warning.
-- *Gaps:* center **Kasturika** more; continue **Kedar-Rakshasa** (Ch1); a mother.
+- *Gaps:* center **Kasturinatha** more; continue **Kedar-Rakshasa** (Ch1); a mother.
 
 ### 3. What to Add (publishable & filmable)
-- Make **Kasturika** the active protagonist (the opening is the villain's POV — balance it).
+- Make **Kasturinatha** the active protagonist (the opening is the villain's POV — balance it).
 - Use the **Aulakh surname** here to crystallise the network for readers.
 - Continue **Kedar-Rakshasa's** grief-arc (does corruption reignite his rage?).
 - Show the **rotated temple-stone** Maw-sign and its meaning.
@@ -36,7 +36,7 @@
 Char Dham yatra & pilgrimage tax · IAS cadre fraud · 2013 Kedarnath disaster · disaster early-warning failures · Himalayan Monal · musk deer.
 
 ### 5. ✅ Task Checklist
-- [ ] **Center Kasturika** (balance the villain-POV opening)
+- [ ] **Center Kasturinatha** (balance the villain-POV opening)
 - [ ] Use the **Aulakh surname** to crystallise the network
 - [ ] Continue **Kedar-Rakshasa's** arc
 - [ ] Show the **rotated-stone** Maw-sign payoff

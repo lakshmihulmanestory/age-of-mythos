@@ -1,5 +1,5 @@
 # Deep-Dive — *The Serpent and the Root Bridge*
-**Kingdom:** Megha-Maata (Meghalaya) · **Region:** Northeast · **Hero:** Meghanadi (clouded leopard) · **Villain:** U Thlen (the blood-serpent of greed)
+**Kingdom:** Megha-Maata (Meghalaya) · **Region:** Northeast · **Hero:** Meghanada (clouded leopard) · **Villain:** U Thlen (the blood-serpent of greed)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -21,7 +21,7 @@
 | Publish-readiness | 7 | Distinctive & moving; needs the niece-choice dramatised |
 
 ### 2. Cast (depth & web)
-- **Meghanadi** — maternal uncle (u kñi) of the matrilineal house; cloud-staff; clouded-leopard bond.
+- **Meghanada** — maternal uncle (u kñi) of the matrilineal house; cloud-staff; clouded-leopard bond.
 - **U Thlen** — serpent reassembled from centuries of blood-bargains.
 - **His niece** (his sister's daughter, the house's heiress) — wants to leave for Nagaland (the line's survival at stake).
 - **The nameless grandmother** who planted the 500-year bridge.

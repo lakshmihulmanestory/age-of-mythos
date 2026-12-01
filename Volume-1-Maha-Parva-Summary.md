@@ -45,35 +45,35 @@ A few systems run underneath every story. Knowing them makes the whole volume cl
 **A tour of the legends by region:**
 
 - **Central (Madhyadesa)**
-  - *Blood and Iron* — **Dandakarni** (wild‑buffalo) defends the tribal forest against **Loh‑Rakshasa**, the iron‑armed demon of mining; his own brother has defected to the machines.
+  - *Blood and Iron* — **Dandakarna** (wild‑buffalo) defends the tribal forest against **Loh‑Rakshasa**, the iron‑armed demon of mining; his own brother has defected to the machines.
   - *The Twelve‑Move War* — chess‑master **Dvadashashringa** (barasingha) fences in words with **Naimisha‑Naag**, a serpent who argues that everything that rises will fall, so why rise.
 - **East (Purvapatha)**
-  - *The War Against Grief Itself* — builder‑king **Jagannathi** heals **Kalinga‑Yama**, the walking grief of 100,000 war dead, by building a Wheel of Remembrance.
+  - *The War Against Grief Itself* — builder‑king **Jagannatha** heals **Kalinga‑Yama**, the walking grief of 100,000 war dead, by building a Wheel of Remembrance.
   - *The Unlocking* — island navigator **Onge‑Nakshatra** unites the scattered Andaman & Nicobar tribes into one fleet to free the ghost‑prisoners of the Cellular Jail from the colonial wraith **Kalapani‑Asura**. (Also the seed of Volume II — the southern horizon past Indira Point.)
-  - *The Swamp That Swallows* — fishing‑cat hunter **Sundarvani** vs **Kali‑Tantrik**, who raises the Sundarbans' drowned dead.
+  - *The Swamp That Swallows* — fishing‑cat hunter **Sundarvak** vs **Kali‑Tantrik**, who raises the Sundarbans' drowned dead.
   - *The Poet and the Conqueror* — **Vajramukha**, fist and verse in one body, against **Ashoka‑Chaya**, the resurrected war‑rage of the emperor who renounced war.
   - *The War Beneath the Roots* — young guerrilla **Vanajara** vs **Khanij‑Raja**, the mineral‑king devouring Jharkhand's forests.
 - **North (Uttarapatha)**
-  - *The Child Who Survived the Mountain* — tiny **Kasturika** (musk deer) tries to reach the grief of **Kedar‑Rakshasa**, a priest broken by the Kedarnath flood.
+  - *The Child Who Survived the Mountain* — tiny **Kasturinatha** (musk deer) tries to reach the grief of **Kedar‑Rakshasa**, a priest broken by the Kedarnath flood.
   - *The Son the River Claimed* — prophecy‑burdened **Gangaputra** debates **Kansa‑Putra**, who weaponizes the people's real grievances against the system.
-  - *The Ghost and the Fire* — the silent snow‑leopard **Himavati** vs the eco‑zealot **Himaalaya‑Rakshasa**, who would drown people to "save the planet."
-  - *The Field That Never Forgets* — **Kurukshetraa**, born on the Mahabharata battlefield, argues dharma at dawn with **Kali‑Yoddha**, who insists dharma is a lie.
+  - *The Ghost and the Fire* — the silent snow‑leopard **Himavan** vs the eco‑zealot **Himaalaya‑Rakshasa**, who would drown people to "save the planet."
+  - *The Field That Never Forgets* — **Kurukshetrapala**, born on the Mahabharata battlefield, argues dharma at dawn with **Kali‑Yoddha**, who insists dharma is a lie.
   - *The Man Who Could Not Lose* — **Panchanada** (five rivers) offers a shared meal to **Durjaya Singh**, cursed with invincibility and the loneliness it brings.
   - *The Snow Library* — scribe **Sharad‑Pandit** stops the librarian **Avantivarman‑Bhrasta** from "correcting" Kashmir's plural history into one clean lie — by reading the burned scrolls aloud before ten thousand witnesses. *(A thematic keystone: what is read aloud cannot be burned — the seed of the whole "naming" cosmology.)*
 - **Northeast (Pragjyotisha)**
   - *The War Between Dawn and Night* — **Udayagiri** (dawn) and his abducted sister **Tamasi** (night) — a sibling argument the universe takes too seriously.
   - *The Monk, the Mountain, and the Thief* — monk **Kanchenjunga** vs the treasure‑thief **Yaksha‑Nidhi**.
   - *The Dao and the Dream* — **Dzulevira**, the Naga warrior who refuses to kill, vs **Ao‑Rakshas**, ghost of the old headhunter pride.
-  - *The Serpent and the Root Bridge* — maternal uncle **Meghanadi** holds the blood‑serpent **U Thlen** with a 500‑year‑old living root bridge — patience against urgency.
+  - *The Serpent and the Root Bridge* — maternal uncle **Meghanada** holds the blood‑serpent **U Thlen** with a 500‑year‑old living root bridge — patience against urgency.
   - *The Last Dance of the Sangai* — dancer‑warrior **Moirangthem** duels the corrupted dance‑god **Thangjing‑Lai**.
   - *The Man Who Could Not Refuse* — **Tlangvala**, whose cultural compulsion to give is exploited to death by the serpent **Chhinlung‑Naag**.
   - *The Engineer and the Flying Cities* — inventor **Tripurari** races to finish his towers before **Tripura‑Asura** aligns his three flying fortresses.
 - **South (Dakshinapatha)**
   - *The War of Mirrors* — spy **Chittaranga** (mismatched eyes) defeats the shadow‑sultan **Qutb‑Chaaya** by extinguishing every light in Golkonda. His untattooed twin sister is "the Unspotted" — the seer, not the sword.
-  - *The River's Oath* — whip‑warrior **Krishnaveni** answers the boiling‑blood emperor **Narakasura Reborn** not with a kill but with a drink of water, exposing that the upstream villages were robbed to feed his own paradise.
+  - *The River's Oath* — whip‑warrior **Krishnavenu** answers the boiling‑blood emperor **Narakasura Reborn** not with a kill but with a drink of water, exposing that the upstream villages were robbed to feed his own paradise.
   - *The 109th Form* — the oldest hero in the saga, **Parashurama VII**, must finally strike his lost brother **Maya‑Sura**, and wins only by mourning him first.
 - **West (Paschimapatha)**
-  - *The War Against Sand Itself* — illusionist **Mrigatrishna** seeks the seven stepwells to wake "the memory of water" against the sand‑demon **Maru‑Rakshasa**.
+  - *The War Against Sand Itself* — illusionist **Mrigatrishnu** seeks the seven stepwells to wake "the memory of water" against the sand‑demon **Maru‑Rakshasa**.
   - *The Fleet of the Drowned* — **Sagaradeva** vs the ghost‑fleet captain **Samudra‑Daitya**, banished only by a bell of both temple bronze and church brass.
   - *Two Lions, One Throne* — roaring **Simhavikrama** vs his patient, bitter brother **Mrugendra** and his silent salt‑desert army.
   - *The War of Two Brothers* — fort‑climber **Shivagati** hunts his brother **Ranveer**, who sells the secrets of Maharashtra's 350 forts.
@@ -126,7 +126,7 @@ A few systems run underneath every story. Knowing them makes the whole volume cl
 
 The Sanctuary votes **5–1** to name **Krishnadevaraya‑Bhrata** as Volume‑I **Maha‑Adhipati** (supreme one). The single dissent comes from **Moirangthem** of the Northeast — a "Pause‑Cell" that withholds consent, insisting the supreme seat "is not yet needed." That unresolved dissent matters: it leaves a **seventh seat cracked**, and the crack is exactly where the Maw will pour in.
 
-**The reluctant king:** Krishnadevaraya‑Bhrata never wanted the seat. He is the **brother of the villain who broke Karnataka** — his own twin, **Bhoomi‑Takshaka**, whose actions destroyed Hampi and killed his cousin **Tungabhadra** and the southern hero **Krishnaveni**. He would rather sit on the stone step outside the chamber. The mark creeps across his shoulder to half‑body anyway. He inherits a throne he refused, carrying his dead twin's bronze‑dust in his pocket and raising the orphan **Hampi‑of‑the‑Bronze** in his twin's place.
+**The reluctant king:** Krishnadevaraya‑Bhrata never wanted the seat. He is the **brother of the villain who broke Karnataka** — his own twin, **Bhoomi‑Takshaka**, whose actions destroyed Hampi and killed his cousin **Tungabhadra** and the southern hero **Krishnavenu**. He would rather sit on the stone step outside the chamber. The mark creeps across his shoulder to half‑body anyway. He inherits a throne he refused, carrying his dead twin's bronze‑dust in his pocket and raising the orphan **Hampi‑of‑the‑Bronze** in his twin's place.
 
 **What it sets up:** Six powers, one reluctant king, one cracked seat — and a sky beginning to tear. The whole continent is now a single body, and that body has a wound.
 
@@ -143,7 +143,7 @@ The Sanctuary votes **5–1** to name **Krishnadevaraya‑Bhrata** as Volume‑I
 
 **The convergence — Kurukshetra.** The six Dominants ride to the ancient battlefield in cardinal order. Twenty thousand sacred beasts — every cohort from every region — surround the plain, not to fight but to **witness**. The four Heralds are given their forgotten names back in a "Naming‑Rite."
 
-**The climax — the only Stage‑IV mark.** Only a hero whose tattoo holds the memory of **all six regions** can give the Maw a form. **Krishnadevaraya‑Bhrata walks into it alone, carrying no weapon** — only his dead twin's bronze‑dust. Inside, he meets the dead and the forgotten and **names them, one by one**: first his twin **Bhoomi‑Takshaka** ("I have not forgotten you. I will not."), then **Tungabhadra**, then **Krishnaveni** and the fallen heroes, then the thousands of nameless famine‑ and massacre‑dead, then at last the faceless **Great Ancestor** himself — whose face he shapes from his memory of every face he has ever known. The ancestor becomes a **seat**; the king sits on it; the seat becomes a **crown**. The Maw **seals**. He returns wearing the saga's **only Stage‑IV‑supreme mark**, and the boy returns whole.
+**The climax — the only Stage‑IV mark.** Only a hero whose tattoo holds the memory of **all six regions** can give the Maw a form. **Krishnadevaraya‑Bhrata walks into it alone, carrying no weapon** — only his dead twin's bronze‑dust. Inside, he meets the dead and the forgotten and **names them, one by one**: first his twin **Bhoomi‑Takshaka** ("I have not forgotten you. I will not."), then **Tungabhadra**, then **Krishnavenu** and the fallen heroes, then the thousands of nameless famine‑ and massacre‑dead, then at last the faceless **Great Ancestor** himself — whose face he shapes from his memory of every face he has ever known. The ancestor becomes a **seat**; the king sits on it; the seat becomes a **crown**. The Maw **seals**. He returns wearing the saga's **only Stage‑IV‑supreme mark**, and the boy returns whole.
 
 **The resolution — a council, not a throne.** Twenty‑nine days later at Hampi, the cracked seventh seat is whole. The Maha‑Adhipati declares the council **a seven‑equal body, not a top‑down throne**: *"I am not your king. I am the mouth that holds the name."* The four Heralds become **"keepers of forgotten things,"** walking Bharatavarsha to collect and speak forgotten names aloud forever. The rule of the land becomes the rule of the whole saga: **name first, then judge.** The Maw is sealed but not extinguished — it hums beneath Hampi, a scar that holds.
 

@@ -1,5 +1,5 @@
 # Deep-Dive (Ch 2 — Civil War) — *Sundara-Vana*
-**Kingdom:** Sundara-Vana (West Bengal) · **Region:** East · **Hero:** Sundarvani · **Civil war:** a figure with his own face rises from the mudflat; the "let him rise" discipline
+**Kingdom:** Sundara-Vana (West Bengal) · **Region:** East · **Hero:** Sundarvak · **Civil war:** a figure with his own face rises from the mudflat; the "let him rise" discipline
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -21,7 +21,7 @@
 | Publish-readiness | 6 | Haunting; needs the double's identity & a plot |
 
 ### 2. Cast (depth & web)
-- **Sundarvani** — fishing-cat hero; reader of tides.
+- **Sundarvak** — fishing-cat hero; reader of tides.
 - **The mudflat-risen double** — his own face; identity = the mystery.
 - **The grandmother** — source of the "let him rise" couplet.
 - *Gaps:* the **vanished mother's** resolution; a village; a human antagonist.

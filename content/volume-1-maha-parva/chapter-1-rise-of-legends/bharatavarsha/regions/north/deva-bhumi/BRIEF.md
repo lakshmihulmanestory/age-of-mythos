@@ -22,7 +22,7 @@ Write the full-length legend for this kingdom: **8,000–15,000 words**, set in 
 
 ## The design for this kingdom
 
-- **Hero:** Kasturi "Kastu" Rawat → **Kasturika** · ♀ · 19
+- **Hero:** Kasturi "Kastu" Rawat → **Kasturinatha** · ♀ · 19
 - **Zero:** A near-empty "ghost village." Father gone to the plains, mother carrying loads. She is pulled out of school to fetch water and fodder. *Shape: a girl's future taken before it starts.*
 - **Work:** Hill porter and fodder-cutter → mountain-rescue runner
 - **Totem:** **Musk deer** — *mode: hunted for what it carries*. The totem is a victim; its poachers are the villains. She protects it, not the reverse.
@@ -120,7 +120,7 @@ Use this order every time; vary the flavour, never the function.
 
 ## 3. Names: modern person, earned legend-title
 
-The canon names in `Volume-1-Kingdoms-Index.csv` (Tungabhadra, Vajramukha, Kasturika…) are **not birth names** — they are the **titles the people give the hero at movement 11.** Every hero therefore has:
+The canon names in `Volume-1-Kingdoms-Index.csv` (Tungabhadra, Vajramukha, Kasturinatha…) are **not birth names** — they are the **titles the people give the hero at movement 11.** Every hero therefore has:
 
 - a **real modern regional birth name** (what the mother calls them), and
 - the **canon mythic title** (what the kingdom calls them afterwards).

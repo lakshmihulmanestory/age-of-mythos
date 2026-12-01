@@ -1,5 +1,5 @@
 # Deep-Dive — *The Swamp That Swallows*
-**Kingdom:** Sundara-Vana (West Bengal / Sundarbans) · **Region:** East · **Hero:** Sundarvani (fishing cat) · **Villain:** Kali-Tantrik (the necromancer of the drowned)
+**Kingdom:** Sundara-Vana (West Bengal / Sundarbans) · **Region:** East · **Hero:** Sundarvak (fishing cat) · **Villain:** Kali-Tantrik (the necromancer of the drowned)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -21,7 +21,7 @@
 | Publish-readiness | 6 | Haunting mood; needs scenes, arc, and villain depth |
 
 ### 2. Cast (depth & web)
-- **Sundarvani** — fishing-cat hunter; haunted by his mother's choice.
+- **Sundarvak** — fishing-cat hunter; haunted by his mother's choice.
 - **Kali-Tantrik** — raises the flood-dead with a skull-staff.
 - **The vanished mother** — alive? undead? the central mystery.
 - **Bonbibi** — forest-goddess who blessed the net.
@@ -30,7 +30,7 @@
 ### 3. What to Add (publishable & filmable)
 - **Resolve (or deliberately deepen) the mother mystery** as the story's climax.
 - Give **Kali-Tantrik a tragedy** — did he lose his own family to the flood?
-- Add a **community** Sundarvani must protect (named tiger-widows).
+- Add a **community** Sundarvak must protect (named tiger-widows).
 - A **moral trap**: to defeat the tantric he must risk releasing his mother forever.
 
 ### 4. Real-World Anchors

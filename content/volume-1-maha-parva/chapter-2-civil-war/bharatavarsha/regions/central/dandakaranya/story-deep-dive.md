@@ -1,5 +1,5 @@
 # Deep-Dive (Ch 2 — Civil War) — *Dandakaranya*
-**Kingdom:** Dandakaranya (Chhattisgarh) · **Region:** Central · **Hero:** Dandakarni · **New thread:** the adopted daughter **Aranya-Putri** (Maria-Gond orphan)
+**Kingdom:** Dandakaranya (Chhattisgarh) · **Region:** Central · **Hero:** Dandakarna · **New thread:** the adopted daughter **Aranya-Putri** (Maria-Gond orphan)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -7,7 +7,7 @@
 | Emotional sentiment (rasa) | 9 | *Karuna* + *vatsalya*; an orphan of displacement adopted by the forest-father |
 | Comedy / lightness | 1 | Heavy subject (Maoist displacement, typhoid) — needs warmth |
 | Heroism | 8 | Heroism as adoption & sanctuary, not just combat |
-| Hero character arc | 7 | Dandakarni from fighter → forest-father / state-administrator |
+| Hero character arc | 7 | Dandakarna from fighter → forest-father / state-administrator |
 | Villain character arc | 5 | The "villain" is structural (displacement, mining) — give it a face |
 | Muscle / action power | 6 | Wild-buffalo Vana-Pati; Vana-Yuddha protocol |
 | Intelligence / strategy | 7 | Tribal sovereignty, federation governance |
@@ -21,7 +21,7 @@
 | Publish-readiness | 6 | Strong emotional spine; villain & plot need building |
 
 ### 2. Cast (depth & web)
-- **Dandakarni** — now forest-father & administrator.
+- **Dandakarna** — now forest-father & administrator.
 - **Aranya-Putri** — Maria-Gond orphan he adopts (grows into Aranya-Devi-the-Younger, Ch4).
 - **Buddhamati-Madvi & Mahesh-Madvi** — the dead birth-parents (Sarpanch family).
 - **Vana-Pati** — the wild-buffalo bond.

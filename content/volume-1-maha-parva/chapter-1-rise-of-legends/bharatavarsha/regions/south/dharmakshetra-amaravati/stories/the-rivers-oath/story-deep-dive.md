@@ -1,5 +1,5 @@
 # Deep-Dive — *The River's Oath*
-**Kingdom:** Dharmakshetra-Amaravati (Andhra Pradesh) · **Region:** South · **Hero:** Krishnaveni (blackbuck / twin urumi) · **Villain:** Narakasura Reborn (the Blood Emperor)
+**Kingdom:** Dharmakshetra-Amaravati (Andhra Pradesh) · **Region:** South · **Hero:** Krishnavenu (blackbuck / twin urumi) · **Villain:** Narakasura Reborn (the Blood Emperor)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -16,12 +16,12 @@
 | Mother sentiment | 5 | The villain's dead wife/daughter; could deepen hero's mother |
 | Father sentiment | 6 | Naraka as grieving father — strong; hero's father absent |
 | Family / sibling bonding | 8 | Brother Bhimavaram; the river-school children |
-| Volume interconnection | 9 | South cluster; **Krishnaveni dies before Ch4** (named in the Maw) |
+| Volume interconnection | 9 | South cluster; **Krishnavenu dies before Ch4** (named in the Maw) |
 | Film / visual potential | 10 | Whip-swords splitting water, boiled rivers, springs bursting from earth |
 | Publish-readiness | 9 | A complete, powerful two-half film already |
 
 ### 2. Cast (depth & web)
-- **Krishnaveni** — river-son; teaches swimming & justice.
+- **Krishnavenu** — river-son; teaches swimming & justice.
 - **Narakasura Reborn / Naraka** — engineer who lost daughter & wife to thirst.
 - **Bhimavaram** — his brother; the Delta Shield; comic warmth.
 - **Rishi Amareshwara** — blind river-sage with the riddle.
@@ -30,7 +30,7 @@
 
 ### 3. What to Add (publishable & filmable)
 - Protect it. Deepen **Naraka's dead family** flashback (the moral weight).
-- Give Krishnaveni **a parent/mentor** thread of his own.
+- Give Krishnavenu **a parent/mentor** thread of his own.
 - Plant his **bond to Krishnadevaraya** so his Ch4 death lands harder.
 - Add a **political faction** in Amaravati resisting restitution.
 
@@ -39,7 +39,7 @@ Krishna–Godavari river disputes & dams · Amaravati capital saga · upstream/d
 
 ### 5. ✅ Task Checklist
 - [ ] Deepen **Naraka's lost wife & daughter** flashback
-- [ ] Add a **parent/mentor** for Krishnaveni
+- [ ] Add a **parent/mentor** for Krishnavenu
 - [ ] Plant his **Krishnadevaraya bond** (Ch4 death payoff)
 - [ ] Add an **anti-restitution faction** in Amaravati
 - [ ] Expand **Bhimavaram's** comic-warm role

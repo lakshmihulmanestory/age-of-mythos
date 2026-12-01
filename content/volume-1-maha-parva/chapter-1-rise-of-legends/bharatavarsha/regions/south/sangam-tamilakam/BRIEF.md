@@ -22,7 +22,7 @@ Write the full-length legend for this kingdom: **8,000–15,000 words**, set in 
 
 ## The design for this kingdom
 
-- **Hero:** Selvi Kurinji "Chelvi" Pandian → **Kurinjiselvi** · ♀ · 24
+- **Hero:** Selvi Kurinji "Chelvi" Pandian → **Kurinjiselvan** · ♀ · 24
 - **Zero:** Landless honey-gathering family in the Nilgiris. Deaf in one ear from a fall. Sings in a temple only because it costs nothing. *Shape: born with nothing.*
 - **Work:** Rock-bee honey gatherer → singer & musicologist
 - **Totem:** **Giant rock bee (Apis dorsata)** — *mode: a swarm that answers pitch*. The totem responds to her **art**, not her strength. No other story does this.
@@ -120,7 +120,7 @@ Use this order every time; vary the flavour, never the function.
 
 ## 3. Names: modern person, earned legend-title
 
-The canon names in `Volume-1-Kingdoms-Index.csv` (Tungabhadra, Vajramukha, Kasturika…) are **not birth names** — they are the **titles the people give the hero at movement 11.** Every hero therefore has:
+The canon names in `Volume-1-Kingdoms-Index.csv` (Tungabhadra, Vajramukha, Kasturinatha…) are **not birth names** — they are the **titles the people give the hero at movement 11.** Every hero therefore has:
 
 - a **real modern regional birth name** (what the mother calls them), and
 - the **canon mythic title** (what the kingdom calls them afterwards).

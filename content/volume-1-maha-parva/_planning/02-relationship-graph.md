@@ -24,8 +24,8 @@ Descended from the elephant-rider founders of the buried temple-cities. Their cr
 | Parashurama (H) | Kerala | Granduncle (the line's oldest living elder) |
 | Kala-Hasta (V) | Kerala | Parashurama's exiled disciple, *not* blood but inherits the legacy |
 | Vanajara (H) | Jharkhand | Distant cousin via the Eastern Ghats migration |
-| Krishnaveni (H) | Andhra Pradesh | Half-brother to Tungabhadra (different mothers — see node `M-Ganga`) |
-| Kalaniksha (V) | Andhra Pradesh | Krishnaveni's twin (lost at birth, returned hostile) |
+| Krishnavenu (H) | Andhra Pradesh | Half-brother to Tungabhadra (different mothers — see node `M-Ganga`) |
+| Kalaniksha (V) | Andhra Pradesh | Krishnavenu's twin (lost at birth, returned hostile) |
 
 Founder myth: A clan that rode the war elephants of the original Vijayanagara, scattered when the empire fell, but kept the seismic-bond intact across exile.
 
@@ -36,8 +36,8 @@ Descended from the Surya-king of Hastinapura. The classic Mahabharata-throne lin
 |---|---|---|
 | Gangaputra (H) | Uttar Pradesh | The Suryavamsha throne-heir (the Arjuna analogue) |
 | Adharma (V) | Uttar Pradesh | Half-brother (Karna-shadow — born first, raised wrong) |
-| Kurukshetraa (H) | Haryana | First cousin — son of Gangaputra's father's brother |
-| Kuru-Bhasma (V) | Haryana | Kurukshetraa's sworn-brother-turned-rival (the bitter brotherhood) |
+| Kurukshetrapala (H) | Haryana | First cousin — son of Gangaputra's father's brother |
+| Kuru-Bhasma (V) | Haryana | Kurukshetrapala's sworn-brother-turned-rival (the bitter brotherhood) |
 | Dvadashashringa (H) | Madhya Pradesh | Younger half-brother of Gangaputra (the Yudhishthira-mind to Gangaputra's Arjuna-arm) |
 | Adharma-Kendra (V) | Madhya Pradesh | Maternal uncle to Gangaputra and Dvadashashringa (the Shakuni position) |
 | Panchanada (H) | Punjab | Cousin via the Kuru-Panchala marriage |
@@ -52,12 +52,12 @@ Descended from the moon-king of Pragjyotisha. Tantric, secret, matrilineal.
 |---|---|---|
 | Kamalavarna (H) | Assam | Elder and maternal uncle of the line (the line is matrilineal) |
 | Kama-Mara (V) | Assam | Kamalavarna's mother's sister's daughter — first-cousin and dark-cult inheritor |
-| Meghanadi (H) | Meghalaya | Younger brother to Kamalavarna |
+| Meghanada (H) | Meghalaya | Younger brother to Kamalavarna |
 | Megha-Daitya (V) | Meghalaya | The line's only male claimant — pushed out by matrilineal rule |
 | Dzulevira (H) | Nagaland | Nephew (Kamalavarna's elder sister's son) |
 | Naga-Rakshasa (V) | Nagaland | A serpent-bound man Kamalavarna's mother once spared |
-| Sundarvani (H) | West Bengal | Distant cousin via the Brahmaputra-Ganga delta |
-| Kala-Nadi (V) | West Bengal | Sundarvani's own twin (split at birth in the delta) |
+| Sundarvak (H) | West Bengal | Distant cousin via the Brahmaputra-Ganga delta |
+| Kala-Nadi (V) | West Bengal | Sundarvak's own twin (split at birth in the delta) |
 | Sangaputra-line | Manipur | (the Sangai is the line's totem; Moirangthem is a son of this house) |
 | Moirangthem (H) | Manipur | Cousin |
 | Tamasa-Nrita (V) | Manipur | Moirangthem's dance-guru who turned |
@@ -69,8 +69,8 @@ Descended from the forest-mothers of the Dandakaranya — older than empire.
 
 | Hero / Villain | Kingdom | Relation |
 |---|---|---|
-| Dandakarni (H) | Chhattisgarh | The line's living head — eldest of the wild |
-| Dandaka-Rakshasa (V) | Chhattisgarh | Dandakarni's twin brother — the city-pulled half |
+| Dandakarna (H) | Chhattisgarh | The line's living head — eldest of the wild |
+| Dandaka-Rakshasa (V) | Chhattisgarh | Dandakarna's twin brother — the city-pulled half |
 | Vanajara (H) | Jharkhand | Younger cousin — but also cross-bound to Bloodline A |
 | Vana-Raksha (V) | Jharkhand | Vanajara's adoptive elder (clan-uncle, not blood) |
 | Kanchenjunga (H) | Sikkim | Cousin via the eastern forest migration |
@@ -95,7 +95,7 @@ Descended from the ocean-king who married the desert-queen. The reconcilers of o
 | Kala-Simha (V) | Gujarat | Simhavikrama's nephew (his elder sister's son) claiming primogeniture |
 | Shivagati (H) | Maharashtra | Mountain-side nephew of Sagaradeva |
 | Vanaraksha (V) | Maharashtra | Shivagati's literal elder brother (already canonical) |
-| Mrigatrishna (H) | Rajasthan | Cousin via the desert-queen's line |
+| Mrigatrishnu (H) | Rajasthan | Cousin via the desert-queen's line |
 | Maru-Yama (V) | Rajasthan | The desert-queen's ghost-servant who outlived her |
 
 Founder myth: Where the sea met the desert, a king and queen built a bridge of stone. Their children inherit both the salt and the sand.
@@ -109,12 +109,12 @@ The five bloodlines are not isolated — they are **woven by marriage**. These n
 | Union | Bloodline cross | What it produces in Ch 2–4 |
 |---|---|---|
 | Gangaputra's mother was Gajavamsha-born | B + A | Gangaputra (UP) and Tungabhadra (Karnataka) are *first cousins*. Becomes a Ch 4 unification fulcrum. |
-| Kurukshetraa's grandmother was Vana-Kula | B + D | He has a forest-mother whose voice returns in his tattoo-3 trial. |
-| Sundarvani married into Bloodline B via his father | C + B | His child (introduced in Ch 2) is the Adharma-shadow's nephew — explains why Bengal can't stay neutral. |
+| Kurukshetrapala's grandmother was Vana-Kula | B + D | He has a forest-mother whose voice returns in his tattoo-3 trial. |
+| Sundarvak married into Bloodline B via his father | C + B | His child (introduced in Ch 2) is the Adharma-shadow's nephew — explains why Bengal can't stay neutral. |
 | Shivagati's mother was Chandravamsha | E + C | He is Kamalavarna's first cousin once removed. Their alliance in Ch 3 is blood, not strategy. |
 | Parashurama trained both Tungabhadra and Kala-Hasta | A (internal) | The Drona/Karna fracture lives inside Kerala. |
-| Krishnaveni and Kalaniksha as lost twins | A (internal) | Andhra Pradesh is *one womb split* — the kingdom is the body. |
-| Dandakarni and Dandaka-Rakshasa as twin siblings | D (internal) | Chhattisgarh's civil war is literally siblings. |
+| Krishnavenu and Kalaniksha as lost twins | A (internal) | Andhra Pradesh is *one womb split* — the kingdom is the body. |
+| Dandakarna and Dandaka-Rakshasa as twin siblings | D (internal) | Chhattisgarh's civil war is literally siblings. |
 | Moirangthem's wife is Dzulevira's elder sister | C (internal) | Manipur and Nagaland share a child by Ch 3. |
 
 ---
@@ -125,13 +125,13 @@ There are seven living gurus across Bharatavarsha. Each teaches multiple heroes.
 
 | Guru | Tradition | Teaches | Hidden truth (revealed Ch 2–3) |
 |---|---|---|---|
-| **Sage Vidyaranya** (spirit) | Vijayanagara philosophy | Tungabhadra; also visited Krishnaveni once | Was once mortal-married to Bhoomi-Takshaka's grandmother. He carries guilt. |
-| **Mahaguru Drona-of-the-Plain** | Kuru warrior code | Gangaputra, Kurukshetraa, Panchanada | His true loyalty is to Adharma-Kendra (his maternal uncle's debt). |
-| **The Silent Mother** (a clouded leopard who speaks in dreams) | Animal-bond mysticism | Kamalavarna, Meghanadi, Dzulevira | She is the line's founder herself, undying. |
+| **Sage Vidyaranya** (spirit) | Vijayanagara philosophy | Tungabhadra; also visited Krishnavenu once | Was once mortal-married to Bhoomi-Takshaka's grandmother. He carries guilt. |
+| **Mahaguru Drona-of-the-Plain** | Kuru warrior code | Gangaputra, Kurukshetrapala, Panchanada | His true loyalty is to Adharma-Kendra (his maternal uncle's debt). |
+| **The Silent Mother** (a clouded leopard who speaks in dreams) | Animal-bond mysticism | Kamalavarna, Meghanada, Dzulevira | She is the line's founder herself, undying. |
 | **Old Parashurama** (himself, as guru) | The 108 forms | Trains: every Bloodline A hero who comes to him; refused Kala-Hasta | Refused to teach the 109th not from honor but from fear — he discovered it and could not unlearn it. |
-| **Sage Agastya** (river-bound) | Sangam knowledge | Kurinjiselvi, Sagaradeva, Mrigatrishna (briefly) | Knows the location of all five surviving Sangam texts; one of them names the Void Maw. |
-| **Bodhi Lama** | Beyul compassion tradition | Kanchenjunga, Himavati, Tlangvala | He was once Krodha's first companion before exile — could have stopped him and didn't. |
-| **Aranya-Mata** (forest mother) | Vana-Kula clan rites | Dandakarni, Vanajara, Udayagiri | She knows Bloodline D's "stolen members" — heroes who are Vana-Kula but don't know it. |
+| **Sage Agastya** (river-bound) | Sangam knowledge | Kurinjiselvan, Sagaradeva, Mrigatrishnu (briefly) | Knows the location of all five surviving Sangam texts; one of them names the Void Maw. |
+| **Bodhi Lama** | Beyul compassion tradition | Kanchenjunga, Himavan, Tlangvala | He was once Krodha's first companion before exile — could have stopped him and didn't. |
+| **Aranya-Mata** (forest mother) | Vana-Kula clan rites | Dandakarna, Vanajara, Udayagiri | She knows Bloodline D's "stolen members" — heroes who are Vana-Kula but don't know it. |
 
 When a guru speaks across kingdoms (Ch 2), the kingdoms have to reckon with the fact that their elders share secrets the heroes don't.
 
@@ -171,13 +171,13 @@ Some hero/villain pairs mirror *each other* — i.e., the same Mahabharata role 
 
 | Role | Heroes who embody it | Villains who embody it |
 |---|---|---|
-| Bhima (raw strength + dharma) | Tungabhadra, Dandakarni, Vajramukha, Kamalavarna | (no pure Bhima villain) |
-| Yudhishthira (king-mind) | Hridaya-Sthana, Kalinga-Chakra, Kurukshetraa, Beyul | — |
+| Bhima (raw strength + dharma) | Tungabhadra, Dandakarna, Vajramukha, Kamalavarna | (no pure Bhima villain) |
+| Yudhishthira (king-mind) | Hridaya-Sthana, Kalinga-Chakra, Kurukshetrapala, Beyul | — |
 | Arjuna (chosen warrior) | Gangaputra, Panchanada, Moirangthem, Chittaranga | — |
-| Draupadi (collective dignity) | Hima-Chhaya, Sundarvani, Dzulevira, Krishnaveni, Sangam Tamilakam | — |
+| Draupadi (collective dignity) | Hima-Chhaya, Sundarvak, Dzulevira, Krishnavenu, Sangam Tamilakam | — |
 | Karna (right deed, wrong banner) | Arunachal-Udayagiri, Goa-Sagaradeva, Parashurama-Kshetra (as guru) | Panchavish, Parashurama-Kshetra's Kala-Hasta, Sagaradeva's Maha-Vega |
 | Duryodhana (entitled rage) | — | Hima-Asura, Megha-Daitya, Kuru-Bhasma, Simha-Dwara's Kala-Simha, Kama-Mara, Palinisi, Vanaraksha, Tlangvala's Parvata-Asura |
-| Shakuni (intelligence weaponized) | Maru-Maya's Mrigatrishna (rare hero-Shakuni) | Adharma-Kendra, Chakra-Bheda, Kalaniksha |
+| Shakuni (intelligence weaponized) | Maru-Maya's Mrigatrishnu (rare hero-Shakuni) | Adharma-Kendra, Chakra-Bheda, Kalaniksha |
 | Ashwatthama (grief-broken) | — | Tungabhadra-villain Bhoomi-Takshaka, Naga-Rakshasa, Krodha, Maru-Yama, Tamasa-Nrita, Kuru-Bhasma |
 
 This map tells the planner: when writing a Karna-hero, remember three other Karna-heroes exist — they will meet in Chapter 3 and have to choose which Karna they are.
@@ -192,7 +192,7 @@ The Grand Council has seven seats, six regional + one supreme. The plan is:
 |---|---|---|
 | 1 | South | Tungabhadra |
 | 2 | North | Gangaputra |
-| 3 | East | Jagannathi |
+| 3 | East | Jagannatha |
 | 4 | West | Shivagati |
 | 5 | Central | Dvadashashringa |
 | 6 | Northeast | Kamalavarna |
@@ -209,7 +209,7 @@ These are NEW characters not in Chapter 1's `heroes.csv` / `villains.csv`. They 
 ### Children & Heirs (introduced Ch 2)
 - **Hampi-of-the-Bronze** — Tungabhadra's young ward (orphan from the Buried Temple). Becomes his Chapter 3 conscience.
 - **Yamunadatta** — Gangaputra and a Bloodline-A noblewoman's son (the half-cousin-heir). Spark for UP civil war.
-- **Aranya-Putri** — Dandakarni's adopted forest-daughter. Spark for the urban/tribal split.
+- **Aranya-Putri** — Dandakarna's adopted forest-daughter. Spark for the urban/tribal split.
 - **Sangaputra** — Moirangthem and his wife's (Dzulevira's elder sister's) child — symbolic of the Manipur-Nagaland weave.
 
 ### Council Elders & Antagonists (introduced Ch 2)
@@ -240,7 +240,7 @@ The three heralds converge in Chapter 4. They are not villains — they are *war
    Karnataka  Kerala  AP      UP   MP  Punjab Haryana    Assam Meghalaya Manipur Nagaland Bengal
    (Tungabhadra/Bhoomi)       (Gangaputra/Adharma)        (Kamalavarna and the Chandravamsha kin)
                               (Dvadashashringa)
-                              (Panchanada/Kurukshetraa)
+                              (Panchanada/Kurukshetrapala)
 
 
                           GREAT-ANCESTOR (mythic, unnamed)
@@ -253,13 +253,13 @@ The three heralds converge in Chapter 4. They are not villains — they are *war
    ┌───────┬────┴───┬───────┬────────┐           ┌──────┼──────┐
    Chhat. Jharkhand Sikkim Mizoram Arunachal     Goa  Gujarat Maharashtra Rajasthan
    Tripura
-   (Dandakarni and the wild siblings)            (Sagaradeva and the stone-sea clan)
+   (Dandakarna and the wild siblings)            (Sagaradeva and the stone-sea clan)
 
 
 Cross-marriages (named earlier):
 - Gangaputra's mother  : Gajavamsha-born → links B ↔ A
-- Kurukshetraa's gma   : Vana-Kula      → links B ↔ D
-- Sundarvani's father  : Suryavamsha    → links C ↔ B
+- Kurukshetrapala's gma   : Vana-Kula      → links B ↔ D
+- Sundarvak's father  : Suryavamsha    → links C ↔ B
 - Shivagati's mother   : Chandravamsha  → links E ↔ C
 
 = Five bloodlines, but a six-pointed star of marriages — every line touches at least two others.
@@ -274,5 +274,5 @@ This is the seed. The full named family tree (with all parents, gurus, children)
 1. **Don't reveal bloodlines in Chapter 1 retrofits.** Chapter 1 is canon. Bloodlines surface only in Chapter 2 onward via ancestral visions, family-shrine inscriptions, or council scrolls.
 2. **A villain's bloodline grants sympathy.** When the villain claims a blood-tie, the hero must hesitate.
 3. **A guru's secret is a Chekhov's gun.** Once written into a story, the secret must explode by Chapter 4.
-4. **No "lost prince returns" cliché.** When lost-twins like Krishnaveni/Kalaniksha exist, the lost half is already known to the kingdom — the kingdom just refused to remember.
+4. **No "lost prince returns" cliché.** When lost-twins like Krishnavenu/Kalaniksha exist, the lost half is already known to the kingdom — the kingdom just refused to remember.
 5. **Maintain Mahabharata fractality.** Every alliance must contain at least one cousin on each side.

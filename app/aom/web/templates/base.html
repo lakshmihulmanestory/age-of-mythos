@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Spectral:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/static/aom.css">
+  <link rel="stylesheet" href="/static/aom.css?v={{ asset_version() }}">
   {% block head %}{% endblock %}
 </head>
 <body{% block body_attrs %}{% endblock %}>
@@ -29,7 +29,7 @@
   <footer class="foot">
     Age of Mythos · a living mythology of the continents · stories edited in plain text, read here.
   </footer>
-  <script src="/static/aom.js"></script>
+  <script src="/static/aom.js?v={{ asset_version() }}"></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

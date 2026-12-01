@@ -24,7 +24,7 @@ STORIES = [
         ),
         "color_theme": "blood-rust iron-red, Bastar bell-metal bronze, deep forest-shadow olive, ochre tribal earth, charcoal machine-black, iron-oxide river red-brown",
         "entities": [
-            ("hero", "Dandakarni", (
+            ("hero", "Dandakarna", (
                 "a fierce Gond tribal woman warrior mid-20s of the Bastar forest, raised among wild "
                 "buffalo, muscular and unstoppable, a wild-buffalo tattoo across her chest, coarse "
                 "handwoven tribal wrap dyed in earth tones, brass tribal jewellery and a feathered "

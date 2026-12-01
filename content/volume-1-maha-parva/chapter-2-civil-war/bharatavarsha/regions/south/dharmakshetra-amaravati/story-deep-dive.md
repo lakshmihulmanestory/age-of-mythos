@@ -1,5 +1,5 @@
 # Deep-Dive (Ch 2 — Civil War) — *Dharmakshetra-Amaravati*
-**Kingdom:** Dharmakshetra-Amaravati (Andhra Pradesh) · **Region:** South · **Hero:** Krishnaveni · **Civil war:** 300 fishermen march on the Prakasham Barrage; a land-and-water rights crisis; the held urumi-stroke (mercy as discipline)
+**Kingdom:** Dharmakshetra-Amaravati (Andhra Pradesh) · **Region:** South · **Hero:** Krishnavenu · **Civil war:** 300 fishermen march on the Prakasham Barrage; a land-and-water rights crisis; the held urumi-stroke (mercy as discipline)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -16,12 +16,12 @@
 | Mother sentiment | 5 | Could deepen |
 | Father sentiment | 5 | Could deepen |
 | Family / sibling bonding | 9 | Brother Bhimavaram; a sister-conflict at the climax |
-| Volume interconnection | 9 | South cluster; **Krishnaveni dies before Ch4** (named first-tier in the Maw) |
+| Volume interconnection | 9 | South cluster; **Krishnavenu dies before Ch4** (named first-tier in the Maw) |
 | Film / visual potential | 10 | 300 barefoot fishermen on a 1.2-km bridge; the held urumi |
 | Publish-readiness | 7 | Powerful; needs the antagonist & the sister-conflict built |
 
 ### 2. Cast (depth & web)
-- **Krishnaveni** — restorative-justice hero; mercy-discipline.
+- **Krishnavenu** — restorative-justice hero; mercy-discipline.
 - **Bhimavaram** — his brother (Delta Shield; comic warmth).
 - **The 300 fishermen** — the peaceful march.
 - *The sister* at the climax (the held stroke) — give her identity & stakes.
@@ -30,7 +30,7 @@
 ### 3. What to Add (publishable & filmable)
 - Name the **land/water antagonist** (developer/official; Aulakh link).
 - Develop the **sister-conflict** behind the held urumi-stroke.
-- Foreshadow **Krishnaveni's death** (Ch4) so it lands as the Maha-Adhipati's grief.
+- Foreshadow **Krishnavenu's death** (Ch4) so it lands as the Maha-Adhipati's grief.
 - Keep **Bhimavaram's** warmth as comic relief.
 
 ### 4. Real-World Anchors
@@ -39,7 +39,7 @@ Amaravati capital controversy · Krishna-Godavari delta land/water rights · fis
 ### 5. ✅ Task Checklist
 - [ ] Name the **land/water antagonist** (Aulakh link)
 - [ ] Develop the **sister-conflict** (held urumi)
-- [ ] Foreshadow **Krishnaveni's death** (Ch4)
+- [ ] Foreshadow **Krishnavenu's death** (Ch4)
 - [ ] Keep **Bhimavaram's** comic warmth
 - [ ] Add **mother/father** texture
 - [ ] Sensory pass: bridge march, delta, held blade

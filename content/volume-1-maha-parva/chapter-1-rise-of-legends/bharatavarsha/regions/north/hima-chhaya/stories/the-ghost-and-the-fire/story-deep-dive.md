@@ -1,5 +1,5 @@
 # Deep-Dive — *The Ghost and the Fire*
-**Kingdom:** Hima-Chhaya (Himachal Pradesh) · **Region:** North · **Hero:** Himavati (snow leopard) · **Villain:** Himaalaya-Rakshasa (the eco-extremist)
+**Kingdom:** Hima-Chhaya (Himachal Pradesh) · **Region:** North · **Hero:** Himavan (snow leopard) · **Villain:** Himaalaya-Rakshasa (the eco-extremist)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -21,7 +21,7 @@
 | Publish-readiness | 6 | Atmospheric; needs a fuller mid-arc and a rematch |
 
 ### 2. Cast (depth & web)
-- **Himavati** — the Snow Ghost; silent, unbeaten.
+- **Himavan** — the Snow Ghost; silent, unbeaten.
 - **His father** — greatest climber, lost both feet; carves deities.
 - **Himaalaya-Rakshasa** — eco-zealot who'd drown people to save Earth.
 - *Gaps:* a **mother**, the **confidante** (named in Ch2) — introduce earlier.

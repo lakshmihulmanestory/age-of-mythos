@@ -47,12 +47,13 @@
     <div class="castgrid">
       {% for c in heroes %}
       <article class="charcard">
-        {% set hero_art = k.hero_tile or k.hero_image %}
-        {% if hero_art %}<div class="mimg cover portrait"><img src="{{ hero_art }}" alt="{{ c.name }}" loading="lazy"></div>{% endif %}
+        {% set p = portraits.get(c.id) or {} %}
+        {% if p.tile %}<div class="mimg cover portrait actorphoto"><img src="{{ p.tile }}" alt="{{ p.actor }} as {{ c.name }}" loading="lazy"></div>{% endif %}
         <div class="cc-body">
           <div class="role">Hero</div>
           <h4>{{ c.name }}</h4>
           {% if c.title %}<div class="cc-title">{{ c.title }}</div>{% endif %}
+          {% if p.actor %}<div class="cc-actor">Proposed cast: {{ p.actor }}{% if p.credit %} <span class="credit">· photo {{ p.credit }}</span>{% endif %}</div>{% endif %}
           <dl class="cc-facts">
             {% if c.deity %}<div><dt>Deity</dt><dd>{{ c.deity }}</dd></div>{% endif %}
             {% if c.sacred_animal %}<div><dt>Animal</dt><dd>{{ c.sacred_animal }}</dd></div>{% endif %}
@@ -65,12 +66,13 @@
       {% endfor %}
       {% for c in villains %}
       <article class="charcard villain">
-        {% set villain_art = k.villain_tile or (k.images_by_type.get('villain') or [none])[0] %}
-        {% if villain_art %}<div class="mimg cover portrait"><img src="{{ villain_art }}" alt="{{ c.name }}" loading="lazy"></div>{% endif %}
+        {% set p = portraits.get(c.id) or {} %}
+        {% if p.tile %}<div class="mimg cover portrait actorphoto"><img src="{{ p.tile }}" alt="{{ p.actor }} as {{ c.name }}" loading="lazy"></div>{% endif %}
         <div class="cc-body">
           <div class="role">Villain</div>
           <h4>{{ c.name }}</h4>
           {% if c.title %}<div class="cc-title">{{ c.title }}</div>{% endif %}
+          {% if p.actor %}<div class="cc-actor">Proposed cast: {{ p.actor }}{% if p.credit %} <span class="credit">· photo {{ p.credit }}</span>{% endif %}</div>{% endif %}
           <dl class="cc-facts">
             {% if c.deity %}<div><dt>Dark deity</dt><dd>{{ c.deity }}</dd></div>{% endif %}
             {% if c.mahabharata_echo %}<div><dt>Echoes</dt><dd>{{ c.mahabharata_echo }}</dd></div>{% endif %}
@@ -79,6 +81,30 @@
           {% if c.motivation %}<p class="cc-note">{{ c.motivation }}</p>{% endif %}
         </div>
       </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {# ---------- proposed cast ---------- #}
+  {% if cast %}
+  <section class="artsec">
+    <div class="artsec-head"><h2>Proposed cast</h2><p>A wish-list for a screen adaptation. No actor named here is involved in this project.</p></div>
+    <div class="actorgrid">
+      {% for e in cast %}
+      <figure class="actor {{ 'villain' if e.role == 'villain' }}">
+        {% if e.actor.photo %}
+        <div class="mimg"><img src="{{ e.actor.photo }}" alt="{{ e.actor.name }}" loading="lazy"></div>
+        {% else %}
+        <div class="mimg noart"><span>{{ e.actor.name[:1] }}</span></div>
+        {% endif %}
+        <figcaption>
+          <b>{{ e.actor.name }}</b>
+          <span class="as">as {{ e.character }}</span>
+          <span class="meta">{{ e.role|capitalize }} · Chapter {{ e.chapters|sort|join(', ') }}</span>
+          {% if e.actor.photo and e.actor.photo_by %}<span class="credit">Photo: {% if e.actor.source %}<a href="{{ e.actor.source }}" rel="noopener" target="_blank">{{ e.actor.photo_by }}</a>{% else %}{{ e.actor.photo_by }}{% endif %}{% if e.actor.licence %}, {{ e.actor.licence }}{% endif %}</span>{% endif %}
+        </figcaption>
+      </figure>
       {% endfor %}
     </div>
   </section>

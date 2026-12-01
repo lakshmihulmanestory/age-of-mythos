@@ -14,7 +14,7 @@ Legend: `Animal | Bird | Hero (M/F) | Villain (M/F) | Deity | MB-hero | MB-villa
 ## CENTRAL (2)
 
 ### Dandakaranya — Chhattisgarh
-The Punished Forest. Buffalo | Hill Myna | Dandakarni (M) | Dandaka-Rakshasa (M) | Durga/Mahishasumardini | Bhima | Duryodhana+Bhima blend.
+The Punished Forest. Buffalo | Hill Myna | Dandakarna (M) | Dandaka-Rakshasa (M) | Durga/Mahishasumardini | Bhima | Duryodhana+Bhima blend.
 **Flaw seed:** Strength tied to wild identification; loses power when civilization demands action. → Ch 2 catalyst: tribal/urban schism.
 
 ### Hridaya-Sthana — Madhya Pradesh
@@ -34,11 +34,11 @@ The Forest Fire. Indian Elephant | Asian Koel | Vanajara (M) | Vana-Raksha (M) |
 **Flaw seed:** Believes education converts enemies; underestimates greed. → Ch 2 catalyst: mining barons vs forest custodians.
 
 ### Kalinga-Chakra — Odisha
-The Wheel of Kalinga. Sambar Deer | Indian Roller | Jagannathi (M) | Chakra-Bheda (M) | Jagannath | Yudhishthira | Shakuni.
+The Wheel of Kalinga. Sambar Deer | Indian Roller | Jagannatha (M) | Chakra-Bheda (M) | Jagannath | Yudhishthira | Shakuni.
 **Flaw seed:** Internal indecision; tries to honor every perspective. → Ch 2 catalyst: three Jagannath cults (Shabara tribal, Brahmin priestly, sea-merchant) declare independent rights.
 
 ### Sundara-Vana — West Bengal
-The Beautiful Darkness. Fishing Cat | White-throated Kingfisher | Sundarvani (M) | Kala-Nadi (F, shadow-self) | Ganga | Draupadi | Kunti.
+The Beautiful Darkness. Fishing Cat | White-throated Kingfisher | Sundarvak (M) | Kala-Nadi (F, shadow-self) | Ganga | Draupadi | Kunti.
 **Flaw seed:** Overprotectiveness of loved ones becomes a leverage point. → Ch 2 catalyst: family schism — sister-shadow Kala-Nadi turns his own house.
 
 ---
@@ -46,11 +46,11 @@ The Beautiful Darkness. Fishing Cat | White-throated Kingfisher | Sundarvani (M)
 ## NORTH (5)
 
 ### Kurukshetra-Bhoomi — Haryana
-The Sacred Battleground. Blackbuck | Black Francolin | Kurukshetraa (M) | Kuru-Bhasma (M) | Dharma-raj | Yudhishthira | Ashwatthama.
+The Sacred Battleground. Blackbuck | Black Francolin | Kurukshetrapala (M) | Kuru-Bhasma (M) | Dharma-raj | Yudhishthira | Ashwatthama.
 **Flaw seed:** Idealism about dharma blinds him to costs; sacrifices innocents. → Ch 2 catalyst: caste-clan feud reignites; honor-killings recruit grief.
 
 ### Hima-Chhaya — Himachal Pradesh
-The Snow Shadow. Snow Leopard | Western Tragopan | Himavati (M) | Hima-Asura (M, storm-trauma) | Durga | Draupadi | Duryodhana.
+The Snow Shadow. Snow Leopard | Western Tragopan | Himavan (M) | Hima-Asura (M, storm-trauma) | Durga | Draupadi | Duryodhana.
 **Flaw seed:** Emotional isolation justified as strength. → Ch 2 catalyst: monasteries vs warrior-valleys; his isolation is exploited.
 
 ### Panch-Nada — Punjab
@@ -62,7 +62,7 @@ The Throne on the Ganga. Barasingha | Sarus Crane | Gangaputra (M) | Adharma (M)
 **Flaw seed:** Split between personal destiny and kingdom duty. → Ch 2 catalyst: religious vs secular UP; Banaras underworld rises.
 
 ### Deva-Bhumi — Uttarakhand
-The Land of Gods. Alpine Musk Deer | Himalayan Monal | Kasturika (M) | Hima-Mara (F) | Shiva-Kedarnath | Sahadeva | Jayadratha.
+The Land of Gods. Alpine Musk Deer | Himalayan Monal | Kasturinatha (M) | Hima-Mara (F) | Shiva-Kedarnath | Sahadeva | Jayadratha.
 **Flaw seed:** Over-identified with masculine-protector role; rejects feminine healing. → Ch 2 catalyst: pilgrimage road becomes death-bureaucracy.
 
 ---
@@ -82,7 +82,7 @@ The Dance of the Floating Deer. Sangai Deer | Mrs. Hume's Pheasant | Moirangthem
 **Flaw seed:** Perfectionism in form; loses rhythm under chaos. → Ch 2 catalyst: dance-clans split — "raw vs form" rebellion.
 
 ### Megha-Maata — Meghalaya
-The Mother of Clouds. Clouded Leopard | Hill Myna | Meghanadi (M) | Megha-Daitya (M) | Indra | Kunti | Duryodhana.
+The Mother of Clouds. Clouded Leopard | Hill Myna | Meghanada (M) | Megha-Daitya (M) | Indra | Kunti | Duryodhana.
 **Flaw seed:** Self-erasure (the maternal uncle who speaks for a line he does not hold). → Ch 2 catalyst: matrilineal Khasi vs incoming patrilineal claims; he is bypassed.
 
 ### Tlawmngaihna-Desh — Mizoram
@@ -110,7 +110,7 @@ The Shadow Fortress. Spotted Deer | Indian Roller | Chittaranga (M) | Chitrabhed
 **Flaw seed:** Paranoia paralyzes even verified allies. → Ch 2 catalyst: city of mirrors fractures literally — thousand-face villain becomes the city itself.
 
 ### Dharmakshetra Amaravati — Andhra Pradesh
-Krishnaveni (M) | Kalaniksha (F) | river-son | Blackbuck | Indian Roller | Ganga | Draupadi | Shakuni.
+Krishnavenu (M) | Kalaniksha (F) | river-son | Blackbuck | Indian Roller | Ganga | Draupadi | Shakuni.
 **Flaw seed:** Mercy toward enemy. → Ch 2 catalyst: Kalaniksha (spared in Ch 1) returns and weaponizes that mercy publicly.
 
 ### Parashurama-Kshetra — Kerala
@@ -118,7 +118,7 @@ The Axe-Born Land. Indian Elephant | Malabar Hornbill | Parashurama (M, 58 yrs) 
 **Flaw seed:** Honor-codes bind him; refuses dark techniques. → Ch 2 catalyst: 108 form-schools split; the 109th forbidden form is taught openly.
 
 ### Sangam Tamilakam — Tamil Nadu
-The Eternal Assembly. Nilgiri Tahr | Emerald Dove | Kurinjiselvi (M) | Palinisi (F) | Parvati | Draupadi | Duryodhana.
+The Eternal Assembly. Nilgiri Tahr | Emerald Dove | Kurinjiselvan (M) | Palinisi (F) | Parvati | Draupadi | Duryodhana.
 **Flaw seed:** Patience bordering on passivity. → Ch 2 catalyst: Sangam assembly debates while Palinisi silences dissenters one by one.
 
 ### Vijayanagara Reborn — Karnataka *(pilot kingdom)*
@@ -142,7 +142,7 @@ The Self-Ruled Mountains. Indian Giant Squirrel | Yellow-footed Green Pigeon | S
 **Flaw seed:** Treats conflict as puzzle; lacks total commitment. → Ch 2 catalyst: 47 forts each declare independence; brother Vanaraksha gathers them under primogeniture claim.
 
 ### Maru-Maya — Rajasthan
-The Desert of Illusions. Chinkara | Great Indian Bustard | Mrigatrishna (M) | Maru-Yama (M, death-fate) | Maya-Devi+Shakti | Shakuni | Ashwatthama.
+The Desert of Illusions. Chinkara | Great Indian Bustard | Mrigatrishnu (M) | Maru-Yama (M, death-fate) | Maya-Devi+Shakti | Shakuni | Ashwatthama.
 **Flaw seed:** Overrelies on intuition; dismisses logic as cowardice. → Ch 2 catalyst: clans split over water-rights; Maru-Yama publishes a forged "fate-scroll" giving each clan a different prophesied destiny.
 
 ---

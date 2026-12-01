@@ -15,6 +15,15 @@ HERE = Path(__file__).resolve().parent
 templates = Jinja2Templates(directory=str(HERE / "templates"))
 
 
+def _asset_version() -> str:
+    """Changes whenever aom.css or aom.js changes, so browsers never keep a stale copy."""
+    static = HERE / "static"
+    return str(int(max((static / f).stat().st_mtime for f in ("aom.css", "aom.js"))))
+
+
+templates.env.globals["asset_version"] = _asset_version
+
+
 def _artlabel(url: str) -> str:
     """Turn an art URL into a readable caption, for either naming scheme."""
     import os
@@ -109,7 +118,10 @@ def chapter_page(request: Request, number: int, chapter: int):
         raise HTTPException(404, "chapter not found")
     stories = [c.story_meta(s) for s in ch.story_ids]
     kingdoms = [c.kingdom(s) for s in ch.kingdom_slugs if c.kingdom(s)]
-    return templates.TemplateResponse(request, "chapter.html", _ctx(request, vol=v, ch=ch, stories=stories, kingdoms=kingdoms))
+    from aom.core import cast
+    story_cast = {s.id: cast.for_story(s) for s in stories if s}
+    return templates.TemplateResponse(request, "chapter.html", _ctx(
+        request, vol=v, ch=ch, stories=stories, kingdoms=kingdoms, story_cast=story_cast))
 
 
 @app.get("/k/{slug}", response_class=HTMLResponse)
@@ -123,7 +135,11 @@ def kingdom_page(request: Request, slug: str):
     villains = [x for x in chars if x.role == "villain"]
     stories = [c.story_meta(s) for s in k.story_ids if c.story_meta(s)]
     stories.sort(key=lambda s: (s.chapter, s.order, s.title))
-    return templates.TemplateResponse(request, "kingdom.html", _ctx(request, k=k, heroes=heroes, villains=villains, stories=stories))
+    from aom.core import cast
+    portraits = {x.id: cast.portrait(slug, x.role, x.name) for x in heroes + villains}
+    return templates.TemplateResponse(request, "kingdom.html", _ctx(
+        request, k=k, heroes=heroes, villains=villains, stories=stories,
+        cast=cast.for_kingdom(slug), portraits=portraits))
 
 
 @app.get("/read/{sid}", response_class=HTMLResponse)
@@ -148,10 +164,12 @@ def read(request: Request, sid: str):
 def characters_page(request: Request):
     c = get_catalog()
     chars = sorted(c.characters.values(), key=lambda x: (x.role, x.name))
-    art = {x.id: c.character_art(x) for x in chars}
+    from aom.core import cast
+    art = {x.id: cast.portrait(x.kingdom_slug, x.role, x.name) for x in chars}
     kingdom_names = {k.slug: k.name for k in c.kingdoms.values()}
+    actors = {x.id: cast.for_character(x.kingdom_slug, x.role, x.name) for x in chars}
     return templates.TemplateResponse(request, "characters.html", _ctx(
-        request, characters=chars, art=art, kingdom_names=kingdom_names))
+        request, characters=chars, art=art, kingdom_names=kingdom_names, actors=actors))
 
 
 @app.get("/search", response_class=HTMLResponse)
@@ -218,6 +236,16 @@ def kingdom_generated_tile(slug: str, filename: str):
     return _serve_from(get_catalog().kingdom_generated_tile_dirs.get(slug), filename)
 
 
+@app.get("/cast/{filename}")
+def cast_photo(filename: str):
+    """Serve a proposed-cast photo from ``media/cast/``."""
+    from aom.core import cast
+    path = cast.photo_path(filename)
+    if not path:
+        raise HTTPException(404, "photo not found")
+    return FileResponse(path)
+
+
 @app.get("/story-audio/{filename}")
 def story_audio(filename: str):
     """Serve narration that lives in a story's own ``audio/`` folder."""
@@ -264,9 +292,10 @@ def connections(request: Request):
     if not (body and script):
         raise HTTPException(500, "connection map is not in the expected shape")
     c = get_catalog()
+    from aom.core import cast
     art: dict = {}
     for ch in c.characters.values():
-        a = c.character_art(ch)
+        a = cast.portrait(ch.kingdom_slug, ch.role, ch.name)
         if a:
             art.setdefault(ch.kingdom_id, {})["hero" if ch.role == "hero" else "vill"] = a
     links = {k.id: f"/k/{k.slug}" for k in c.kingdoms.values()}

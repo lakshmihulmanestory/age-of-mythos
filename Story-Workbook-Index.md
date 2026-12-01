@@ -18,12 +18,12 @@
 
 ## Chapter 1 Deep-Dives (by region)
 
-**Central:** Blood and Iron (Dandakarni) · The Twelve-Move War (Dvadashashringa)
-**East:** The War Against Grief Itself (Jagannathi) · The Unlocking (Onge-Nakshatra) · The Swamp That Swallows (Sundarvani) · The Poet and the Conqueror (Vajramukha) · The War Beneath the Roots (Vanajara)
-**North:** The Child Who Survived the Mountain (Kasturika) · The Son the River Claimed (Gangaputra) · The Ghost and the Fire (Himavati) · The Field That Never Forgets (Kurukshetraa) · The Man Who Could Not Lose (Panchanada) · The Snow Library (Sharad-Pandit)
-**Northeast:** The War Between Dawn and Night (Udayagiri) · The Monk, the Mountain, and the Thief (Kanchenjunga) · The Dao and the Dream (Dzulevira) · The Serpent and the Root Bridge (Meghanadi) · The Last Dance of the Sangai (Moirangthem) · The Man Who Could Not Refuse (Tlangvala) · The Engineer and the Flying Cities (Tripurari)
-**South:** The War of Mirrors (Chittaranga) · The River's Oath (Krishnaveni) · The 109th Form (Parashurama VII)
-**West:** The War Against Sand Itself (Mrigatrishna) · The Fleet of the Drowned (Sagaradeva) · Two Lions, One Throne (Simhavikrama) · The War of Two Brothers (Shivagati)
+**Central:** Blood and Iron (Dandakarna) · The Twelve-Move War (Dvadashashringa)
+**East:** The War Against Grief Itself (Jagannatha) · The Unlocking (Onge-Nakshatra) · The Swamp That Swallows (Sundarvak) · The Poet and the Conqueror (Vajramukha) · The War Beneath the Roots (Vanajara)
+**North:** The Child Who Survived the Mountain (Kasturinatha) · The Son the River Claimed (Gangaputra) · The Ghost and the Fire (Himavan) · The Field That Never Forgets (Kurukshetrapala) · The Man Who Could Not Lose (Panchanada) · The Snow Library (Sharad-Pandit)
+**Northeast:** The War Between Dawn and Night (Udayagiri) · The Monk, the Mountain, and the Thief (Kanchenjunga) · The Dao and the Dream (Dzulevira) · The Serpent and the Root Bridge (Meghanada) · The Last Dance of the Sangai (Moirangthem) · The Man Who Could Not Refuse (Tlangvala) · The Engineer and the Flying Cities (Tripurari)
+**South:** The War of Mirrors (Chittaranga) · The River's Oath (Krishnavenu) · The 109th Form (Parashurama VII)
+**West:** The War Against Sand Itself (Mrigatrishnu) · The Fleet of the Drowned (Sagaradeva) · Two Lions, One Throne (Simhavikrama) · The War of Two Brothers (Shivagati)
 
 ---
 
@@ -31,17 +31,17 @@
 *When you upgrade any single story, keep these threads intact — they are the load-bearing walls of the whole novel.*
 
 ### A. The Six Regional Dominants (who each hero becomes)
-- **South →** Krishnadevaraya-Bhrata (rises *behind* the Vijayanagara story; the future Maha-Adhipati). Chittaranga, Krishnaveni, Parashurama VII feed the South cluster.
-- **West →** **Simhavikrama** (Gujarat lion) fused with the **Goan gaur** (from *The Fleet of the Drowned*); **Shivagati** is his witness; **Mrigatrishna** his counsellor-elder.
-- **North →** **Gangaputra** (abdicates to heir **Yamunadatta**); **Kurukshetraa** becomes regent; **Panchanada/Himavati/Sharad-Pandit/Kasturika** are his cluster.
-- **East →** Jagannath-Bandhu (Jagannathi's line); **Onge-Nakshatra, Sundarvani, Vajramukha, Vanajara** feed the East cluster.
-- **Central →** **Dvadashashringa**; his daughter **Sutrakara** rises *above* his seat; Dandakarni's line federates under him.
-- **Northeast →** **Moirangthem** (the lone dissenter); the seven NE kingdoms (Kanchenjunga/Udayagiri/Dzulevira/Meghanadi/Tlangvala/Tripurari) form his cluster.
+- **South →** Krishnadevaraya-Bhrata (rises *behind* the Vijayanagara story; the future Maha-Adhipati). Chittaranga, Krishnavenu, Parashurama VII feed the South cluster.
+- **West →** **Simhavikrama** (Gujarat lion) fused with the **Goan gaur** (from *The Fleet of the Drowned*); **Shivagati** is his witness; **Mrigatrishnu** his counsellor-elder.
+- **North →** **Gangaputra** (abdicates to heir **Yamunadatta**); **Kurukshetrapala** becomes regent; **Panchanada/Himavan/Sharad-Pandit/Kasturinatha** are his cluster.
+- **East →** Jagannath-Bandhu (Jagannatha's line); **Onge-Nakshatra, Sundarvak, Vajramukha, Vanajara** feed the East cluster.
+- **Central →** **Dvadashashringa**; his daughter **Sutrakara** rises *above* his seat; Dandakarna's line federates under him.
+- **Northeast →** **Moirangthem** (the lone dissenter); the seven NE kingdoms (Kanchenjunga/Udayagiri/Dzulevira/Meghanada/Tlangvala/Tripurari) form his cluster.
 
 ### B. Threads that must be planted in Chapter 1 (for later payoff)
 - **"What is read aloud cannot be burned"** (*The Snow Library*) = the literal cure for the **Maw** in Ch 4. This is the volume's thematic root — keep it sacred.
 - **The Maha-Adhipati seed:** Krishnadevaraya-Bhrata and his villain-twin Bhoomi-Takshaka; the orphan **Hampi-of-the-Bronze**.
-- **Krishnaveni's bond** to the future king — his death is named first inside the Maw (Ch4).
+- **Krishnavenu's bond** to the future king — his death is named first inside the Maw (Ch4).
 - **The Goan gaur migration** (*Fleet of the Drowned* → *Two Lions* / *Two Brothers*) fuses the West.
 - **Krodha** of Sikkim (plant in *The Monk…*) → a Maw-Herald who walks *back into the Maw* (Ch4).
 - **Sutrakara** (plant in *The Twelve-Move War*) → the youngest at the Sanctuary; poisoned in Ch4.

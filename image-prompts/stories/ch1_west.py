@@ -25,7 +25,7 @@ STORIES = [
         ),
         "color_theme": "golden desert-sand and Jaisalmer sandstone-amber, Rajput indigo-blue, bandhani pink-red, fused-glass shard-blue, mirage-shimmer white, dry bone-beige",
         "entities": [
-            ("hero", "Mrigatrishna", (
+            ("hero", "Mrigatrishnu", (
                 "a clever resourceful Rajasthani woman spy-warrior who knows truth from mirage, sharp "
                 "desert-survivor eyes, a chinkara gazelle tattoo flickering between solid and "
                 "dissolving, Rajput-style attire with bandhani veil indigo accents and mirror-work, "

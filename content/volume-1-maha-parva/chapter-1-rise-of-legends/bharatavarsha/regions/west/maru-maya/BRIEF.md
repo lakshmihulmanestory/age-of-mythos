@@ -22,7 +22,7 @@ Write the full-length legend for this kingdom: **8,000–15,000 words**, set in 
 
 ## The design for this kingdom
 
-- **Hero:** Mrigank "Mriga" Bhati → **Mrigatrishna** · ♂ · 17 *(youngest hero)*
+- **Hero:** Mrigank "Mriga" Bhati → **Mrigatrishnu** · ♂ · 17 *(youngest hero)*
 - **Zero:** Water-cart boy in Jaisalmer. The village well fails, the village empties, and he is the one left behind. *Shape: born with nothing, then abandoned.*
 - **Work:** Water-diviner's apprentice / desert guide
 - **Totem:** **Great Indian bustard (godawan)** — *mode: the almost-extinct one*. Nine birds left. The story's stakes **are** the animal's survival.
@@ -120,7 +120,7 @@ Use this order every time; vary the flavour, never the function.
 
 ## 3. Names: modern person, earned legend-title
 
-The canon names in `Volume-1-Kingdoms-Index.csv` (Tungabhadra, Vajramukha, Kasturika…) are **not birth names** — they are the **titles the people give the hero at movement 11.** Every hero therefore has:
+The canon names in `Volume-1-Kingdoms-Index.csv` (Tungabhadra, Vajramukha, Kasturinatha…) are **not birth names** — they are the **titles the people give the hero at movement 11.** Every hero therefore has:
 
 - a **real modern regional birth name** (what the mother calls them), and
 - the **canon mythic title** (what the kingdom calls them afterwards).

@@ -22,7 +22,7 @@ Write the full-length legend for this kingdom: **8,000–15,000 words**, set in 
 
 ## The design for this kingdom
 
-- **Hero:** Himani "Himmu" Thakur → **Himavati** · ♀ · 28
+- **Hero:** Himani "Himmu" Thakur → **Himavan** · ♀ · 28
 - **Zero:** One hailstorm year kills her knee and her family's orchard together. Then an avalanche is presumed to have killed her. She walks back down a **ghost**. *Shape: champion erased.*
 - **Work:** Apple grower and winter athlete → avalanche rescue
 - **Totem:** **Snow leopard** — *mode: never seen, only tracked*. Hero and totem do not meet until the final page. Totem as **absence**.
@@ -120,7 +120,7 @@ Use this order every time; vary the flavour, never the function.
 
 ## 3. Names: modern person, earned legend-title
 
-The canon names in `Volume-1-Kingdoms-Index.csv` (Tungabhadra, Vajramukha, Kasturika…) are **not birth names** — they are the **titles the people give the hero at movement 11.** Every hero therefore has:
+The canon names in `Volume-1-Kingdoms-Index.csv` (Tungabhadra, Vajramukha, Kasturinatha…) are **not birth names** — they are the **titles the people give the hero at movement 11.** Every hero therefore has:
 
 - a **real modern regional birth name** (what the mother calls them), and
 - the **canon mythic title** (what the kingdom calls them afterwards).

@@ -151,7 +151,7 @@ STORIES = [
         ),
         "color_theme": "turquoise and aquamarine water, cyan river-spray, wet slate-grey, water-silver vs scorched crimson and ember-orange, steam-white, cracked-earth ochre",
         "entities": [
-            ("hero", "Krishnaveni-River-Guardian", (
+            ("hero", "Krishnavenu-River-Guardian", (
                 "a strong graceful South Indian woman warrior mid-30s, beloved river-guardian of "
                 "Amaravati, twin urumi flexible ribbon whip-swords coiled around both forearms like "
                 "sleeping serpents, wet dark hair, river-blue and white warrior sari-armor woven with "
@@ -281,7 +281,7 @@ STORIES = [
         ),
         "color_theme": "Kurinji violet and amethyst-purple, magenta-pink bloom, mountain cloud-grey and basalt black, amber-bronze veena warmth vs cold electromagnetic blue-white",
         "entities": [
-            ("hero", "Kurinjiselvi-Mountain-Bloom", (
+            ("hero", "Kurinjiselvan-Mountain-Bloom", (
                 "a lean angular Tamil woman warrior age 36, dark skin weathered by ten years of "
                 "mountain solitude, steady amber hearth-fire eyes, hair cropped close and threaded "
                 "with blue Kurinji petals, a Nilgiri Tahr mountain goat tattoo climbing the length of "

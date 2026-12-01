@@ -26,7 +26,7 @@ STORIES = [
         ),
         "color_theme": "grief slate-blue and ash-grey, Konark khondalite grey-green stone, sun-wheel gold, terracotta Pattachitra red, muted sandstone, sorrowful twilight",
         "entities": [
-            ("hero", "Jagannathi", (
+            ("hero", "Jagannatha", (
                 "a calm strong Odia woman builder-warrior, the temple-builder, thoughtful "
                 "compassionate eyes, a sambar-deer tattoo, draped in ikat-woven Odia cotton sari in "
                 "muted earth-and-blue tones, holding a stonemason's tools and a chisel, standing "
@@ -191,7 +191,7 @@ STORIES = [
         ),
         "color_theme": "murky mangrove black-green, tidal mud-brown, bone-white skull, electric kingfisher-blue and orange accent, moonless indigo-black, swamp-water sheen",
         "entities": [
-            ("hero", "Sundarvani", (
+            ("hero", "Sundarvak", (
                 "a patient watchful Bengali woman warrior of the Sundarbans, lean and quiet with "
                 "swamp-water calm, a fishing-cat tattoo, wearing a mud-toned cotton sari tucked for "
                 "wading, a bonded fishing cat at her side, holding a woven mangrove-bark net, "

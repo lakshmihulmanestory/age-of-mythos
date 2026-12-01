@@ -1,5 +1,5 @@
 # Deep-Dive — *The War Against Sand Itself*
-**Kingdom:** Maru-Maya (Rajasthan) · **Region:** West · **Hero:** Mrigatrishna (chinkara / illusionist) · **Villain:** Maru-Rakshasa (the sandstorm demon)
+**Kingdom:** Maru-Maya (Rajasthan) · **Region:** West · **Hero:** Mrigatrishnu (chinkara / illusionist) · **Villain:** Maru-Rakshasa (the sandstorm demon)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -21,7 +21,7 @@
 | Publish-readiness | 6 | Evocative; villain & arc need the most work |
 
 ### 2. Cast (depth & web)
-- **Mrigatrishna** — illusionist-survivor; chinkara bond.
+- **Mrigatrishnu** — illusionist-survivor; chinkara bond.
 - **Maru-Rakshasa** — twelve-foot sand-demon; riverbed-stone eyes.
 - **Meera Bai's Ghost** — the coded-devotion guide.
 - *Seed:* the **foster-grandfather** & the land-deed forgeries (Ch2's "Maru-Yama").

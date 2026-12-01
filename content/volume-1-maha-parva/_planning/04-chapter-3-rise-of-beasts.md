@@ -6,7 +6,7 @@
 > 30 kingdoms become **6 Regional Dominants** + 24 absorbed/fallen. Each Dominant earns tattoo level 3 by surviving the Beast-Rising. The Grand Council is forged by force.
 > The Void Maw is no longer signs — it is sound. The mouth has opened. Heralds walk openly.
 
-> **⚠ RESTRUCTURE (2026-05-18):** All 6 Regional Dominants are now MALE. §2 below names Tungabhadra (S), Jagannathi (E), Shivagati (W), Kamalavarna (NE) — these are OVERRIDDEN. New table: South=Krishnadevaraya-Bhrata (Karnataka), East=Jagannath-Bandhu (Odisha), **West=Simhavikrama (Gujarat, not Maharashtra — Maharashtra is absorbed)**, **Northeast=Moirangthem (Manipur, not Assam — Kamalavarna becomes High Priest of Kamakhya)**. Unity Trials in §5 must be re-derived for the male Dominants. The double-bond mechanic (originally Shivagati squirrel+gaur) transfers to **Simhavikrama (lion + Goan gaur)**. Several Dominants are NEW male heroes introduced in Ch 2 (Krishnadevaraya-Bhrata, Jagannath-Bandhu) — they earn tattoo-3 in Ch 3 having earned tattoo-1/2 in Ch 2. See `07-cast-male-led-restructure.md` §1, §3, §4, §5.
+> **⚠ RESTRUCTURE (2026-05-18):** All 6 Regional Dominants are now MALE. §2 below names Tungabhadra (S), Jagannatha (E), Shivagati (W), Kamalavarna (NE) — these are OVERRIDDEN. New table: South=Krishnadevaraya-Bhrata (Karnataka), East=Jagannath-Bandhu (Odisha), **West=Simhavikrama (Gujarat, not Maharashtra — Maharashtra is absorbed)**, **Northeast=Moirangthem (Manipur, not Assam — Kamalavarna becomes High Priest of Kamakhya)**. Unity Trials in §5 must be re-derived for the male Dominants. The double-bond mechanic (originally Shivagati squirrel+gaur) transfers to **Simhavikrama (lion + Goan gaur)**. Several Dominants are NEW male heroes introduced in Ch 2 (Krishnadevaraya-Bhrata, Jagannath-Bandhu) — they earn tattoo-3 in Ch 3 having earned tattoo-1/2 in Ch 2. See `07-cast-male-led-restructure.md` §1, §3, §4, §5.
 
 ---
 
@@ -27,39 +27,39 @@ The two arcs converge at the chapter's climax: the **first convening of the Six*
 ### Region 1 — South Bharatavarsha
 **Dominant: Vijayanagara Reborn (Karnataka) — Tungabhadra.**
 - **Why:** Already the franchise pilot; Bloodline-A heart; Parashurama's chosen successor for the 109th form; the Indian Elephant is the largest, oldest sacred-animal awakening.
-- **Absorbed: Kerala (Parashurama steps down, transfers the 108-form school under Tungabhadra's banner) | Andhra Pradesh (Krishnaveni reveals as cousin-brother; joins willingly) | Tamil Nadu (Kurinjiselvi joins as the South's voice in the council; not absorbed but federated under Karnataka) | Telangana (Chittaranga's mirror-city is split — half absorbed, half independent technical city-state).**
+- **Absorbed: Kerala (Parashurama steps down, transfers the 108-form school under Tungabhadra's banner) | Andhra Pradesh (Krishnavenu reveals as cousin-brother; joins willingly) | Tamil Nadu (Kurinjiselvan joins as the South's voice in the council; not absorbed but federated under Karnataka) | Telangana (Chittaranga's mirror-city is split — half absorbed, half independent technical city-state).**
 - **Alternative if user changes mind:** Kerala (Parashurama-Kshetra) is the only viable alternative.
 
 ### Region 2 — North Bharatavarsha
 **Dominant: Ganga-Simhasana (Uttar Pradesh) — but ruled by Gangaputra-as-protector, with young Yamunadatta as throne-figure.**
 - **Why:** The Ganga throne is canonically the seat of Bharatavarsha's central political memory. Gangaputra (Arjuna parallel) is the natural North heart. The Krishna-shadow in him fulfils — he serves another's throne rather than holding his own.
-- **Absorbed: Haryana (Kurukshetraa lives, joins as Yamunadatta's regent) | Madhya Pradesh (Dvadashashringa is Yamunadatta's actual uncle by Bloodline-B; pledges) | Punjab (Panchanada — equal alliance, NOT absorption — Punjab keeps sovereignty but defers militarily) | Uttarakhand (Kasturika joins; brings the sacred-pass tradition) | Himachal Pradesh (Himavati joins; brings the monastic order).**
+- **Absorbed: Haryana (Kurukshetrapala lives, joins as Yamunadatta's regent) | Madhya Pradesh (Dvadashashringa is Yamunadatta's actual uncle by Bloodline-B; pledges) | Punjab (Panchanada — equal alliance, NOT absorption — Punjab keeps sovereignty but defers militarily) | Uttarakhand (Kasturinatha joins; brings the sacred-pass tradition) | Himachal Pradesh (Himavan joins; brings the monastic order).**
 - **Note:** This is the *largest* dominant by population and the trickiest politically — five kingdoms united, three resistant.
-- **Alternative:** Haryana (Kurukshetraa) — but he's better as Yamunadatta's regent.
+- **Alternative:** Haryana (Kurukshetrapala) — but he's better as Yamunadatta's regent.
 
 ### Region 3 — East Bharatavarsha
-**Dominant: Kalinga-Chakra (Odisha) — Jagannathi.**
-- **Why:** Jagannath is the only deity in Bharatavarsha that is *non-sectarian* — tribal, brahmanic, merchant. Once Jagannathi pulls the chariot in Ch 2, he becomes the only figure all three cults accept. The Yudhishthira parallel fits a Dominant who rules by being trusted.
-- **Absorbed: Bihar (Vajramukha and Maitreyi the Younger marry; Bihar joins as the *brain* of the East dominant) | Jharkhand (Vanajara stays; defers; the coal question is unresolved going into Ch 4) | West Bengal (Sundarvani joins; his father's faction is broken; Kala-Nadi remains free — a live threat).**
-- **Alternative:** West Bengal (Sundarvani) — but his family wound makes him too divided for regional rule.
+**Dominant: Kalinga-Chakra (Odisha) — Jagannatha.**
+- **Why:** Jagannath is the only deity in Bharatavarsha that is *non-sectarian* — tribal, brahmanic, merchant. Once Jagannatha pulls the chariot in Ch 2, he becomes the only figure all three cults accept. The Yudhishthira parallel fits a Dominant who rules by being trusted.
+- **Absorbed: Bihar (Vajramukha and Maitreyi the Younger marry; Bihar joins as the *brain* of the East dominant) | Jharkhand (Vanajara stays; defers; the coal question is unresolved going into Ch 4) | West Bengal (Sundarvak joins; his father's faction is broken; Kala-Nadi remains free — a live threat).**
+- **Alternative:** West Bengal (Sundarvak) — but his family wound makes him too divided for regional rule.
 
 ### Region 4 — West Bharatavarsha
 **Dominant: Swarajya Sahyadri (Maharashtra) — Shivagati.**
 - **Why:** He is the only Chapter-2 survivor who emerged with **two animal bonds** (squirrel + gaur from Goa). The unprecedented double-bond is the cosmic sign that he carries more than one kingdom's load. Hanuman-Abhimanyu archetype fits the West's self-rule ethos.
-- **Absorbed: Goa (occupied throughout Ch 3; resistance led by Ferreira-de-Sangam, federated under Shivagati) | Gujarat (Simhavikrama joins after a near-loss against Pakistan-coded external pressure; the lion + squirrel pair becomes the regional emblem) | Rajasthan (Mrigatrishna joins as Shivagati's strategy advisor; the Shakuni-hero finds his Yudhishthira-partner).**
+- **Absorbed: Goa (occupied throughout Ch 3; resistance led by Ferreira-de-Sangam, federated under Shivagati) | Gujarat (Simhavikrama joins after a near-loss against Pakistan-coded external pressure; the lion + squirrel pair becomes the regional emblem) | Rajasthan (Mrigatrishnu joins as Shivagati's strategy advisor; the Shakuni-hero finds his Yudhishthira-partner).**
 - **Alternative:** Gujarat (Simhavikrama). But Shivagati's double-bond is the cosmic signal.
 
 ### Region 5 — Central Bharatavarsha
 **Dominant: Hridaya-Sthana (Madhya Pradesh) — Dvadashashringa.**
 - **Why:** Geographically central. Bloodline-B link to Gangaputra makes Central the *moderator* region between North and South. Dvadashashringa's Yudhishthira mind, freed from his 12-court paralysis in Ch 2, can finally rule.
-- **Absorbed: Chhattisgarh (Dandakarni joins as the *forest-conscience* of Central; his tribal faction is recognized as a co-equal council-voice — a first in any region).**
+- **Absorbed: Chhattisgarh (Dandakarna joins as the *forest-conscience* of Central; his tribal faction is recognized as a co-equal council-voice — a first in any region).**
 - **Note:** Central is the *smallest* dominant by kingdom count (just 2). This is intentional — Central rules by balance, not by mass. Both Hridaya-Sthana and Dandakaranya retain near-full sovereignty inside a loose pact.
-- **Alternative:** Chhattisgarh (Dandakarni). But the heartland-deer is the natural Yudhishthira seat.
+- **Alternative:** Chhattisgarh (Dandakarna). But the heartland-deer is the natural Yudhishthira seat.
 
 ### Region 6 — Northeast Bharatavarsha
 **Dominant: Ganda-Kshetra (Assam) — Kamalavarna.**
 - **Why:** He is the elder and maternal uncle of the matrilineal Chandravamsha line (Bloodline C). Once he stops fearing his power in Ch 2, he is the most cosmically powerful hero of all 28 — tantric Shakti has no equal. The rhino-bond is the rarest awakening.
-- **Absorbed: Meghalaya (Meghanadi is Kamalavarna's younger brother; joins naturally) | Manipur (Moirangthem's wife is Chandravamsha; family ties bring Manipur in) | Nagaland (Dzulevira is nephew; he joins reluctantly, retains tribal autonomy) | Sikkim (Kanchenjunga is cousin via Vana-Kula crossover; joins as the spiritual conscience) | Arunachal Pradesh (Udayagiri joins after the First Herald is dealt with) | Mizoram (under Hmangaihi, the niece of Tlangvala; joins) | Tripura (under Triputra; joins; the kingdom is rebuilding under his hand).**
+- **Absorbed: Meghalaya (Meghanada is Kamalavarna's younger brother; joins naturally) | Manipur (Moirangthem's wife is Chandravamsha; family ties bring Manipur in) | Nagaland (Dzulevira is nephew; he joins reluctantly, retains tribal autonomy) | Sikkim (Kanchenjunga is cousin via Vana-Kula crossover; joins as the spiritual conscience) | Arunachal Pradesh (Udayagiri joins after the First Herald is dealt with) | Mizoram (under Hmangaihi, the niece of Tlangvala; joins) | Tripura (under Triputra; joins; the kingdom is rebuilding under his hand).**
 - **Note:** This is the *most fragmented* dominant — 8 kingdoms with strong regional identities. Kamalavarna's tantric authority is the only force that can hold them. Chapter 3 NE is a test of *how a matrilineal line works at scale*.
 - **Alternative:** Manipur (Moirangthem). But the Sangai-Nata kingdom is too small as a base.
 
@@ -106,22 +106,22 @@ Each of these kingdoms gets a Chapter 3 page documenting **how it folded**. Not 
 | Kingdom | Folds to | Mechanism of folding | Surviving hero |
 |---|---|---|---|
 | Kerala (Parashurama-Kshetra) | Karnataka | Voluntary transfer of the 108-form school; Parashurama steps back to guru-status | Parashurama → guru; Sivakami-Acharyini → female 108-form grandmaster |
-| Andhra Pradesh (Dharmakshetra Amaravati) | Karnataka | Bloodline-A cousin-claim acknowledged publicly; alliance by blood | Krishnaveni |
-| Tamil Nadu (Sangam Tamilakam) | Karnataka (federated, not absorbed) | Sangam assembly votes federation, keeps internal sovereignty | Kurinjiselvi |
+| Andhra Pradesh (Dharmakshetra Amaravati) | Karnataka | Bloodline-A cousin-claim acknowledged publicly; alliance by blood | Krishnavenu |
+| Tamil Nadu (Sangam Tamilakam) | Karnataka (federated, not absorbed) | Sangam assembly votes federation, keeps internal sovereignty | Kurinjiselvan |
 | Telangana (Chaya-Golkonda) | Karnataka (partial) + independent | The mirror-city splits — physical Hyderabad federates with Karnataka, the "shadow-city" remains autonomous | Chittaranga (rules the physical city) |
-| Haryana (Kurukshetra-Bhoomi) | UP | Kurukshetraa becomes Yamunadatta's regent | Kurukshetraa |
+| Haryana (Kurukshetra-Bhoomi) | UP | Kurukshetrapala becomes Yamunadatta's regent | Kurukshetrapala |
 | Madhya Pradesh (Hridaya-Sthana) | (it IS the Central Dominant — but federates with UP for North-Central coordination) | Bloodline-B uncle-claim | Dvadashashringa |
 | Punjab (Panch-Nada) | UP (federated, sovereignty kept) | Five-river accord recognized under North umbrella | Panchanada |
-| Uttarakhand (Deva-Bhumi) | UP | Pilgrimage tax dissolved; pass-roads federated; Kasturika joins as protector of north passes | Kasturika |
-| Himachal Pradesh (Hima-Chhaya) | UP | Monastic-warrior pact ratified under UP banner | Himavati |
+| Uttarakhand (Deva-Bhumi) | UP | Pilgrimage tax dissolved; pass-roads federated; Kasturinatha joins as protector of north passes | Kasturinatha |
+| Himachal Pradesh (Hima-Chhaya) | UP | Monastic-warrior pact ratified under UP banner | Himavan |
 | Bihar (Vajra-Bhumi) | Odisha | Vajramukha + Maitreyi the Younger marry, Bihar joins as East's brain | Vajramukha & Maitreyi |
 | Jharkhand (Vana-Agni) | Odisha (deferential) | Vanajara pledges; coal question unresolved | Vanajara |
-| West Bengal (Sundara-Vana) | Odisha | Family wound healed in public ritual; Kala-Nadi exiled (still alive) | Sundarvani |
+| West Bengal (Sundara-Vana) | Odisha | Family wound healed in public ritual; Kala-Nadi exiled (still alive) | Sundarvak |
 | Goa (Samudra-Dvipa) | Maharashtra | Occupied; resistance under Ferreira federated with Shivagati | Ferreira-de-Sangam (the new face) |
 | Gujarat (Simha-Dwara) | Maharashtra | After near-loss to external pressure, joins under double-bond banner | Simhavikrama |
-| Rajasthan (Maru-Maya) | Maharashtra | Mrigatrishna becomes Shivagati's strategy chief | Mrigatrishna |
-| Chhattisgarh (Dandakaranya) | MP (federated) | Tribal-forest faction recognized as co-equal Central voice | Dandakarni |
-| Meghalaya (Megha-Maata) | Assam | Brother-bond | Meghanadi |
+| Rajasthan (Maru-Maya) | Maharashtra | Mrigatrishnu becomes Shivagati's strategy chief | Mrigatrishnu |
+| Chhattisgarh (Dandakaranya) | MP (federated) | Tribal-forest faction recognized as co-equal Central voice | Dandakarna |
+| Meghalaya (Megha-Maata) | Assam | Brother-bond | Meghanada |
 | Manipur (Sangai-Nata) | Assam | Family marriage tie | Moirangthem |
 | Nagaland (Dzukou-Rashtra) | Assam | Nephew, retains tribal autonomy | Dzulevira |
 | Sikkim (Beyul-Kshetra) | Assam | Cousin via Vana-Kula crossover; spiritual conscience seat | Kanchenjunga |
@@ -141,7 +141,7 @@ Each Dominant must accept a former hated person into their council. This is the 
 |---|---|---|
 | Tungabhadra (Karnataka) | **Krishnadevaraya-Bhrata** (Bhoomi-Takshaka's twin brother) | He is his dead-villain's mirror-brother. He represents the Restorationist ideology he destroyed. |
 | Gangaputra (UP, regent) | **Yamunadatta** himself — the son who unseated him | She is his own child but represents the *system* that defeated him. To serve the boy is to accept his own irrelevance. |
-| Jagannathi (Odisha) | **Subhadra-of-the-Wood** + the Shabara tribal council he ignored | He must give the *tribal* faction sovereign veto over the deity's seat. The brahmanic priests will resist. |
+| Jagannatha (Odisha) | **Subhadra-of-the-Wood** + the Shabara tribal council he ignored | He must give the *tribal* faction sovereign veto over the deity's seat. The brahmanic priests will resist. |
 | Shivagati (Maharashtra) | **Vanaraksha** (his own brother) | He defeated him in Ch 2. He survives. To rule the West he must give him a council seat. |
 | Dvadashashringa (MP) | **Sutrakara** (his own daughter, age 12) | She has the famine numbers he should have read. To rule properly he must elevate a child above his own court. |
 | Kamalavarna (Assam) | **Kama-Mara herself** (the dark-cousin) | Kama-Mara is not killed in Ch 2. To unify the matrilineal NE, Kamalavarna must invite his own shadow back to the Kamakhya temple. The cost: half the suppressed power Kamalavarna gained becomes *shared* with his enemy. |
@@ -156,7 +156,7 @@ The "Rise of Beasts" is not metaphor. In Ch 3, the sacred animals act as agents.
 |---|---|
 | South | The elephants of Hampi walk single-file from Karnataka into Tamil Nadu and back, drawing an unbroken figure-eight that takes seven days. Tungabhadra leads them, blindfolded, by feel. The land beneath their path is fertile for a generation. |
 | North | The barasingha herds of Kanha (MP) and Dudhwa (UP) merge into a single super-herd of ten thousand at Yamunadatta's coronation. They circle the throne three times and depart. |
-| East | The sambar deer return to Odisha. The Konark wheel turns counterclockwise once more, then stops. Jagannathi steps on it; it begins to turn clockwise again. |
+| East | The sambar deer return to Odisha. The Konark wheel turns counterclockwise once more, then stops. Jagannatha steps on it; it begins to turn clockwise again. |
 | West | A single Indian Giant Squirrel sits on Shivagati's shoulder for the entire trial. It does not eat for four days. The squirrel population of the Sahyadris triples in a season. |
 | Central | Twelve barasingha — exactly twelve — appear at the Hridaya-Sthana council chamber. They lie down in the seats of the twelve dissolved courts. Sutrakara feeds them. |
 | Northeast | Every rhino, leopard, mithun, sangai, serow, and red panda in the NE walks to the Brahmaputra at the same hour. They drink. They return. The river runs cleaner for a year. Kamalavarna witnesses with all the NE heroes beside him — the first time they stand together. |

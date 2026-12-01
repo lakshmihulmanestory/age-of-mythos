@@ -1,5 +1,5 @@
 # Deep-Dive (Ch 2 — Civil War) — *Kurukshetra-Bhoomi*
-**Kingdom:** Kurukshetra-Bhoomi (Haryana) · **Region:** North · **Hero:** Kurukshetraa · **Civil war:** the matriarch grandmother dies; a forced sworn-brotherhood / Khap dispute; he becomes regent
+**Kingdom:** Kurukshetra-Bhoomi (Haryana) · **Region:** North · **Hero:** Kurukshetrapala · **Civil war:** the matriarch grandmother dies; a forced sworn-brotherhood / Khap dispute; he becomes regent
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -21,7 +21,7 @@
 | Publish-readiness | 6 | Strong social drama; needs the villain & arc dramatised |
 
 ### 2. Cast (depth & web)
-- **Kurukshetraa** — battlefield hero → regent.
+- **Kurukshetrapala** — battlefield hero → regent.
 - **Mata Saraswati-Devi Yagnopavita** — the dying grandmother-matriarch.
 - **Kuru-Bhasma** — the Ch1 villain in administrative-rehab.
 - **Khap-Mukhia Lal-Singh** — the Khap authority (antagonist/ally?).

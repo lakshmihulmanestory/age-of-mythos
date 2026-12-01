@@ -1,5 +1,5 @@
 # Deep-Dive — *The Field That Never Forgets*
-**Kingdom:** Kurukshetra-Bhoomi (Haryana) · **Region:** North · **Hero:** Kurukshetraa (blackbuck / mace) · **Villain:** Kali-Yoddha (the doubt of dharma)
+**Kingdom:** Kurukshetra-Bhoomi (Haryana) · **Region:** North · **Hero:** Kurukshetrapala (blackbuck / mace) · **Villain:** Kali-Yoddha (the doubt of dharma)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -21,7 +21,7 @@
 | Publish-readiness | 6 | Powerful idea; needs human stakes beyond the debate |
 
 ### 2. Cast (depth & web)
-- **Kurukshetraa** — battlefield-born; mace that shouts *DHARMA*.
+- **Kurukshetrapala** — battlefield-born; mace that shouts *DHARMA*.
 - **Kali-Yoddha** — the walking doubt; converts by questioning.
 - **Bhishma's shadow** — the silent third presence.
 - **The Yagnopavita matriarchs** — his lineage (central in Ch2).
@@ -29,7 +29,7 @@
 
 ### 3. What to Add (publishable & filmable)
 - Show a **secondary character who loses** to Kali-Yoddha's doubt — proof of danger.
-- Give Kurukshetraa **a personal moral failure** to wrestle with.
+- Give Kurukshetrapala **a personal moral failure** to wrestle with.
 - Introduce the **matriarchal line & grandmother** here (Ch2 payoff).
 - Make the dawn-debates **escalate** with real-world consequences.
 
@@ -38,7 +38,7 @@ Mahabharata & the 18-day war · Kurukshetra/Jyotisar · Bhishma · arrowhead-hun
 
 ### 5. ✅ Task Checklist
 - [ ] Write a **peer who falls** to Kali-Yoddha (raises stakes)
-- [ ] Give Kurukshetraa a **personal moral wound**
+- [ ] Give Kurukshetrapala a **personal moral wound**
 - [ ] Introduce the **grandmother/matriarchal line** (Ch2 seed)
 - [ ] Make dawn-debates **escalate** with consequences
 - [ ] Add a **father** thread

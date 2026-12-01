@@ -1,5 +1,5 @@
 # Deep-Dive (Ch 2 — Civil War) — *Kalinga-Chakra*
-**Kingdom:** Kalinga-Chakra (Odisha) · **Region:** East · **Hero:** Jagannath-Bandhu (Jagannathi's line) · **Civil war:** three rival processions claim the Rath-Yatra road; the Shabara sovereignty dispute
+**Kingdom:** Kalinga-Chakra (Odisha) · **Region:** East · **Hero:** Jagannath-Bandhu (Jagannatha's line) · **Civil war:** three rival processions claim the Rath-Yatra road; the Shabara sovereignty dispute
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -14,14 +14,14 @@
 | Creativity / originality | 8 | The Konark wheel turning; a god's ownership disputed |
 | Real-world connection | 10 | Puri Rath-Yatra, Bada Danda, Shabara/Daita, Nabakalebara, Konark |
 | Mother sentiment | 4 | Underused |
-| Father sentiment | 5 | Lineage from Jagannathi; the Shabara matriarch Subhadra |
+| Father sentiment | 5 | Lineage from Jagannatha; the Shabara matriarch Subhadra |
 | Family / sibling bonding | 7 | The Shabara community as ancestral family of the deity |
 | Volume interconnection | 9 | **East Regional Dominant**; sambar bond; Konark wheel = Maw-sign |
 | Film / visual potential | 9 | Three processions on the grand road; the turning stone wheel |
 | Publish-readiness | 6 | Strong real-world hook; needs a sharper antagonist & arc |
 
 ### 2. Cast (depth & web)
-- **Jagannath-Bandhu** — Jagannathi's successor; East Dominant.
+- **Jagannath-Bandhu** — Jagannatha's successor; East Dominant.
 - **Subhadra-of-the-Wood** — senior Shabara matriarch; the tribal-sovereignty claim.
 - **The three rival processions** (temple orthodoxy vs Shabara vs reform).
 - *Gaps:* an **agitator/villain** stoking the split (Aulakh-funded?); Kalinga-Yama's legacy.

@@ -22,7 +22,7 @@ Write the full-length legend for this kingdom: **8,000–15,000 words**, set in 
 
 ## The design for this kingdom
 
-- **Hero:** Sundar "Sundu" Mondal → **Sundarvani** · ♂ · 38
+- **Hero:** Sundar "Sundu" Mondal → **Sundarvak** · ♂ · 38
 - **Zero:** Crab collector in the Sundarbans. A tiger takes his left arm, and the loss of the arm takes his licence. *Shape: maimed out of his trade.*
 - **Work:** Crab collector → boatman → embankment builder
 - **Totem:** **Fishing cat** — *mode: the small, unglamorous animal nobody respects*. Deliberately anti-heroic. It survives where the tiger cannot.
@@ -120,7 +120,7 @@ Use this order every time; vary the flavour, never the function.
 
 ## 3. Names: modern person, earned legend-title
 
-The canon names in `Volume-1-Kingdoms-Index.csv` (Tungabhadra, Vajramukha, Kasturika…) are **not birth names** — they are the **titles the people give the hero at movement 11.** Every hero therefore has:
+The canon names in `Volume-1-Kingdoms-Index.csv` (Tungabhadra, Vajramukha, Kasturinatha…) are **not birth names** — they are the **titles the people give the hero at movement 11.** Every hero therefore has:
 
 - a **real modern regional birth name** (what the mother calls them), and
 - the **canon mythic title** (what the kingdom calls them afterwards).

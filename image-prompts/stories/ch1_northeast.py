@@ -258,7 +258,7 @@ STORIES = [
         ),
         "color_theme": "cloud silver-grey and mist-white, living-root deep brown-green, gorge teal-shadow, lightning blue-white, clouded-leopard dappled grey-gold, monsoon slate",
         "entities": [
-            ("hero", "Meghanadi", (
+            ("hero", "Meghanada", (
                 "a wise strong Khasi woman warrior of a matriarchal land, steady patient eyes, a "
                 "clouded-leopard tattoo, Khasi jainsem dress and woven shawl, holding a cloud-staff "
                 "that draws lightning from perpetual storm-clouds, standing on a living-root bridge "
@@ -278,7 +278,7 @@ STORIES = [
                 "meet, weathered patient faces, jainsem dress, guiding young fig-roots across a gorge "
                 "frame, embodiment of generational patience, misty green light"
             ), None),
-            ("ally", "Meghanadis-Daughter", (
+            ("ally", "Meghanadas-Daughter", (
                 "a restless young Khasi woman, the heroine's daughter and heir of the matriline, "
                 "torn between staying and leaving for Nagaland, jainsem dress, conflicted expression "
                 "on a root bridge, soft mist"

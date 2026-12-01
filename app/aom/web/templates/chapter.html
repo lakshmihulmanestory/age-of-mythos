@@ -21,9 +21,14 @@
   <h2 class="section-title">{{ region_label.get(region, region) }}</h2>
   <div class="cards">
     {% for s in stories if s.region == region %}
-      {% set frames = catalog.story_card_images(s.id) %}
-      <a class="scard {{ 'has-photo' if frames }}" href="/read/{{ s.id }}">
-        {% if frames %}
+      {% set sc = story_cast.get(s.id) or {} %}
+      {% set frames = [] if (sc.hero or sc.villain) else catalog.story_card_images(s.id) %}
+      <a class="scard {{ 'has-photo' if (frames or sc.hero or sc.villain) }}" href="/read/{{ s.id }}">
+        {% if sc.hero or sc.villain %}
+        <div class="thumb duo">
+          {% for a in [sc.hero, sc.villain] if a %}<img src="{{ a.photo }}" alt="{{ a.name }}" loading="lazy">{% endfor %}
+        </div>
+        {% elif frames %}
         {# single quotes: tojson escapes ' but not ", so a double-quoted
            attribute would be cut off at the first URL #}
         <div class="thumb" data-frames='{{ frames|tojson }}'
@@ -36,8 +41,8 @@
           <h3>{{ s.title }}</h3>
           {% if s.subtitle %}<div class="motto">{{ s.subtitle }}</div>{% endif %}
           <div class="who">
-            {% if s.hero %}<span>⚔ {{ s.hero }}</span>{% endif %}
-            {% if s.villain %}<span>☠ {{ s.villain }}</span>{% endif %}
+            {% if s.hero %}<span>{% if sc.hero %}<img class="who-face" src="{{ sc.hero.photo }}" alt="" title="{{ sc.hero.name }}">{% else %}⚔{% endif %} {{ s.hero }}</span>{% endif %}
+            {% if s.villain %}<span class="v">{% if sc.villain %}<img class="who-face" src="{{ sc.villain.photo }}" alt="" title="{{ sc.villain.name }}">{% else %}☠{% endif %} {{ s.villain }}</span>{% endif %}
           </div>
         </div>
       </a>

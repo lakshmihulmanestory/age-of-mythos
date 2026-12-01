@@ -1,5 +1,5 @@
 # Deep-Dive — *Blood and Iron*
-**Kingdom:** Dandakaranya (Chhattisgarh) · **Region:** Central · **Hero:** Dandakarni (wild buffalo) · **Villain:** Loh-Rakshasa (the Iron Demon)
+**Kingdom:** Dandakaranya (Chhattisgarh) · **Region:** Central · **Hero:** Dandakarna (wild buffalo) · **Villain:** Loh-Rakshasa (the Iron Demon)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -21,7 +21,7 @@
 | Publish-readiness | 6 | Vivid but short; needs scenes and a real arc |
 
 ### 2. Cast (depth & web)
-- **Dandakarni** — foundling, wild-buffalo fury, war hammer.
+- **Dandakarna** — foundling, wild-buffalo fury, war hammer.
 - **Loh-Rakshasa** — excavator-armed demon of the industrial age.
 - **His brother** — blood-kin turned miner; believes mining will save the poor.
 - **Vanvasi Mata** — forest-mother spirit who speaks through Hill Mynas.
@@ -31,7 +31,7 @@
 ### 3. What to Add (publishable & filmable)
 - Give the **brother a full POV** — make his case for mining genuinely moral (jobs, hospitals), so the betrayal hurts both ways.
 - Give **Loh-Rakshasa an origin** — was he once a displaced tribal too?
-- Add a **mother thread** — who left Dandakarni at the forest edge?
+- Add a **mother thread** — who left Dandakarna at the forest edge?
 - A **comic-relief sidekick** among the Gond youth.
 - Stakes ladder: a **specific village** to save, with named faces.
 
@@ -44,7 +44,7 @@ Bastar & Gond/Maria culture · Indravati River · iron-ore belt (Bailadila) · S
 - [ ] Add the **mother mystery** thread
 - [ ] Insert **2 comic beats** with Gond youth
 - [ ] Name a **specific village + 3 villagers** to anchor the stakes
-- [ ] Build a clear **arc** for Dandakarni (instinct → strategy → choice)
+- [ ] Build a clear **arc** for Dandakarna (instinct → strategy → choice)
 - [ ] Sensory pass: forest sounds, drums, iron-red river
 - [ ] **Volume link:** plant Central-cluster federation seed (Dvadashashringa)
 - [ ] Polish to ~6,000 words

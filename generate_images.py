@@ -475,7 +475,7 @@ KINGDOMS = [
         "primary": "#1a6a3a",
         "accent":  "#44cc88",
         "symbol":  "dharma_wheel",
-        "hero":    "Krishnaveni",
+        "hero":    "Krishnavenu",
         "title":   "The River's Daughter",
     },
     {
@@ -499,7 +499,7 @@ KINGDOMS = [
         "primary": "#8a1a1a",
         "accent":  "#ff6644",
         "symbol":  "rising_sun_fish",
-        "hero":    "Kurinjiselvi",
+        "hero":    "Kurinjiselvan",
         "title":   "The Mountain Bloom",
     },
 
@@ -513,7 +513,7 @@ KINGDOMS = [
         "primary": "#8a6000",
         "accent":  "#ffcc44",
         "symbol":  "crescent_sword",
-        "hero":    "Mrigatrishna",
+        "hero":    "Mrigatrishnu",
         "title":   "The Mirage Walker",
     },
     {
@@ -563,7 +563,7 @@ KINGDOMS = [
         "primary": "#1a4080",
         "accent":  "#4488ff",
         "symbol":  "chakra_wheel",
-        "hero":    "Jagannathi",
+        "hero":    "Jagannatha",
         "title":   "The Wheel Bearer",
     },
     {
@@ -575,7 +575,7 @@ KINGDOMS = [
         "primary": "#1a5a3a",
         "accent":  "#44ddaa",
         "symbol":  "mangrove_river",
-        "hero":    "Sundarvani",
+        "hero":    "Sundarvak",
         "title":   "The Mangrove Keeper",
     },
     {
@@ -613,7 +613,7 @@ KINGDOMS = [
         "primary": "#0a3a5a",
         "accent":  "#44aaff",
         "symbol":  "snowflake_peak",
-        "hero":    "Kasturika",
+        "hero":    "Kasturinatha",
         "title":   "The Musk Bearer",
     },
     {
@@ -637,7 +637,7 @@ KINGDOMS = [
         "primary": "#1a3a6a",
         "accent":  "#88ccff",
         "symbol":  "mountain_star",
-        "hero":    "Himavati",
+        "hero":    "Himavan",
         "title":   "The Snow's Daughter",
     },
     {
@@ -649,7 +649,7 @@ KINGDOMS = [
         "primary": "#4a3a00",
         "accent":  "#ccaa00",
         "symbol":  "battlefield_bow",
-        "hero":    "Kurukshetraa",
+        "hero":    "Kurukshetrapala",
         "title":   "The Battlefield Born",
     },
     {
@@ -723,7 +723,7 @@ KINGDOMS = [
         "primary": "#003a5a",
         "accent":  "#44aaff",
         "symbol":  "cloud_rain",
-        "hero":    "Meghanadi",
+        "hero":    "Meghanada",
         "title":   "The Cloud Keeper",
     },
     {
@@ -773,7 +773,7 @@ KINGDOMS = [
         "primary": "#2a3a00",
         "accent":  "#88cc44",
         "symbol":  "forest_spear",
-        "hero":    "Dandakarni",
+        "hero":    "Dandakarna",
         "title":   "The Forest's Daughter",
     },
     {

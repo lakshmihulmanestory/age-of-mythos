@@ -1,6 +1,6 @@
 # Sangam-Tamilakam — The Song That Shatters (Tamil Nadu)
 
-**Image-generation prompt pack.** Story of Kurinjiselvi, the hermit warrior of the Nilgiris whose
+**Image-generation prompt pack.** Story of Kurinjiselvan, the hermit warrior of the Nilgiris whose
 truth-song counters the sonic tyranny of Ravana-Vadham, the Southern Shadow, and his ten-stringed
 veena weapon.
 
@@ -28,7 +28,7 @@ Kurinji blue-violet, shola-forest green, mountain cloud-grey and basalt black, m
 
 ## 1. HEROES
 
-### Kurinjiselvi — the Mountain Bloom (protagonist), age 36
+### Kurinjiselvan — the Mountain Bloom (protagonist), age 36
 
 ```
 A lean angular Tamil woman warrior, age 36, dark skin weathered by ten years of mountain solitude,

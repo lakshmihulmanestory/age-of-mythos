@@ -27,7 +27,7 @@ STORIES = [
         ),
         "color_theme": "glacier white and ice-blue, Monal iridescent rainbow accent, musk-deer warm brown, temple saffron-orange, slate mountain-grey, prayer-flag colour flecks",
         "entities": [
-            ("hero", "Kasturika", (
+            ("hero", "Kasturinatha", (
                 "a quiet patient Garhwali hill woman warrior, calm enormous eyes, the smallest tattoo "
                 "a thumbprint-sized musk deer on her wrist, warm Garhwali woollen dress and shawl, "
                 "carrying a knife and a blowpipe, standing on a snowy Himalayan ridge before a stone "
@@ -173,7 +173,7 @@ STORIES = [
         ),
         "color_theme": "snow-leopard pale grey and ice-blue-white, stark charcoal rock, ember-orange fire and steam-white counterpoint, frost-shadow blue, muted pahari wool tones",
         "entities": [
-            ("hero", "Himavati", (
+            ("hero", "Himavan", (
                 "a silent elusive Himachali woman warrior the Snow Ghost, pale grey climbing garb "
                 "blending into snow, a snow-leopard tattoo, twin climbing daggers, moving across a "
                 "high Himalayan slope leaving no footprint, watchful patient predator's stillness, "
@@ -248,7 +248,7 @@ STORIES = [
         ),
         "color_theme": "dust-gold ochre battlefield, dried-blood maroon, bronze armour, storm-grey ash sky, lightning-white, blackbuck black-and-white accents",
         "entities": [
-            ("hero", "Kurukshetraa", (
+            ("hero", "Kurukshetrapala", (
                 "a fierce Haryanvi woman warrior born of the battlefield, hard fearless eyes, a "
                 "blackbuck tattoo, rustic warrior dress with bronze ornaments, gripping a massive "
                 "ancient mace, standing in a dusty crater on the eternal battlefield at dawn, the "

@@ -12,3 +12,7 @@ reference/*
 # browser test logs and editor lock files
 .playwright-mcp/
 .~lock.*
+
+# local image generation (tools/generate_local_images.py)
+tools/.imagegen-venv/
+generated-local/

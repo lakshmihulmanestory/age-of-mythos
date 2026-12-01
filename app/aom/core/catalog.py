@@ -101,6 +101,8 @@ class Catalog:
         self.kingdom_generated_dirs: dict[str, Path] = {}       # slug -> media/generated
         self.kingdom_generated_tile_dirs: dict[str, Path] = {}  # slug -> media/generated-tiles
         assets.reset_index()
+        from . import cast
+        cast.reset()
         self.build()
 
     # -- build ------------------------------------------------------------- #

@@ -73,15 +73,17 @@ Master checklist for Chapters 2–4: **165 tasks done, 43 open.**
 
 **Decided:** all thirty heroes are male. The fourteen kingdoms that had a female hero were rewritten in all four chapters, English and Kannada, and the shared data, the planning files and the Kingdoms Index now match. Rules, per-kingdom decisions and status are in `content/volume-1-maha-parva/_planning/08-all-male-heroes-rewrite.md`.
 
+**Renamed 2026-12-01:** ten of the fourteen now carry a masculine name everywhere (Krishnavenu, Dandakarna, Kurukshetrapala, Himavan, Meghanada, Jagannatha, Mrigatrishnu, Kurinjiselvan, Kasturinatha, Sundarvak) — table in §9 of the rule sheet. File names keep the old names.
+
 Still open after that rewrite:
 
 - **Audio and pictures** for the fourteen still belong to the old versions, in all four chapters. Audio is deferred.
 - **Kingdoms Index:** the `main_actor` and `my_ref` columns for the fourteen still name actresses; Chapter 3 rows for Karnataka, Odisha and Gujarat still list villains who die in Chapter 2.
 - **Dzulevira's step-back title** "Naga-Pita" (was "Naga-Mata") was coined for the planning files and needs approval.
-- **Chapter 3–4 wording to approve:** Kamalavarna as Moirangthem's cousin (was wife); the Kamakhya "co-priesthood seat"; "The fallen brother witnesses"; Aranya-Pita; Kurinjiselvi-Ayya. Listed in §8 of the rule sheet.
-- **Plot contradictions between chapters** found during the rewrite and left as they are: which of Shivagati and Vanaraksha is older; Hampi-of-the-Bronze (girl of 11 or boy of 15); Meghanadi alive in Chapter 3 after dying in Chapter 2; the date and manner of Krishnaveni's death; Sundarvani and Kala-Nadi's ages. Also in §8.
+- **Chapter 3–4 wording to approve:** Kamalavarna as Moirangthem's cousin (was wife); the Kamakhya "co-priesthood seat"; "The fallen brother witnesses"; Aranya-Pita; Kurinjiselvan-Ayya. Listed in §8 of the rule sheet.
+- **Plot contradictions between chapters** found during the rewrite and left as they are: which of Shivagati and Vanaraksha is older; Hampi-of-the-Bronze (girl of 11 or boy of 15); Meghanada alive in Chapter 3 after dying in Chapter 2; the date and manner of Krishnavenu's death; Sundarvak and Kala-Nadi's ages. Also in §8.
 - **Plot changes to approve:** Haryana (marriage to the villain → sworn brotherhood), Nagaland (father "wanted a warrior son, got a dreamer"), Meghalaya (successor is now "first inheritor from outside the bloodline"), West Bengal (late husband → late wife Dipa Choudhury; the sister passing as her brother).
-- **Names to decide:** Mrigatrishna's birth name "Padmavati"; forms of address "Bopai", "Kunwar", "Deva", "-babu"; the Mahabharata parallels (Draupadi, Kunti, Gandhari) on heroes who are now men.
+- **Names to decide:** Mrigatrishnu's birth name "Padmavati"; forms of address "Bopai", "Kunwar", "Deva", "-babu"; the Mahabharata parallels (Draupadi, Kunti, Gandhari) on heroes who are now men.
 - **Other characters to decide:** Saraswati of Gujarat (still a female state-hero in Chapter 2), Himgarbha (female regional leader, "once the Snow Ghost"), Kamalavarna's daughter Padmini, Bhoomi-Takshaka (a woman in Chapter 2, a man in the new Karnataka legend).
 - **Still unresolved from before:** the kingdom animals differ between the Chapter 1 legend designs and Chapters 2–4 (Karnataka: Gandabherunda against elephant), and the Chapter 1 short stories name most villains differently from Chapters 2–4.
 - **Stale Chapter 1 kingdom pages:** nine kingdoms' overview, identity and rules pages name a placeholder hero and kingdom — Assam (Joymati), Haryana (Yodhini), Himachal Pradesh (Pahari), Meghalaya (Tirot), Nagaland (Angami), Odisha (Ashoka), Rajasthan (Padmavati), Uttarakhand (Hima), West Bengal (Tagore).
@@ -99,7 +101,7 @@ Still open after that rewrite:
 ### C. Smaller questions
 
 - **Maps:** draw Kashmir and Andaman now, or leave until the wrap?
-- **Task 4E has the wrong names.** It lists Jagannathi, Shivagati and Kamalavarna. By the locked cast, the stories belong to Jagannath-Bandhu (Odisha), Simhavikrama (Gujarat) and Moirangthem (Manipur). Confirm and the task will be corrected.
+- **Task 4E has the wrong names.** It lists Jagannatha, Shivagati and Kamalavarna. By the locked cast, the stories belong to Jagannath-Bandhu (Odisha), Simhavikrama (Gujarat) and Moirangthem (Manipur). Confirm and the task will be corrected.
 
 ---
 

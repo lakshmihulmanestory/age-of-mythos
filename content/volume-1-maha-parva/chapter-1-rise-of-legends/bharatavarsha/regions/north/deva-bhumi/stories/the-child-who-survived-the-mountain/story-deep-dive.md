@@ -1,5 +1,5 @@
 # Deep-Dive — *The Child Who Survived the Mountain*
-**Kingdom:** Deva-Bhumi (Uttarakhand) · **Region:** North · **Hero:** Kasturika (musk deer) · **Villain:** Kedar-Rakshasa (the priest broken by the flood)
+**Kingdom:** Deva-Bhumi (Uttarakhand) · **Region:** North · **Hero:** Kasturinatha (musk deer) · **Villain:** Kedar-Rakshasa (the priest broken by the flood)
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -21,7 +21,7 @@
 | Publish-readiness | 7 | Emotionally complete; needs a fuller confrontation arc |
 
 ### 2. Cast (depth & web)
-- **Kasturika** — avalanche survivor; tiny musk-deer tattoo.
+- **Kasturinatha** — avalanche survivor; tiny musk-deer tattoo.
 - **Kedar-Rakshasa** — priest who stopped praying after Kedarnath.
 - **His lost congregation** — swept away mid-prayer (flashback gold).
 - **His lost parents & siblings** — the avalanche family.
@@ -29,7 +29,7 @@
 
 ### 3. What to Add (publishable & filmable)
 - Give Kedar-Rakshasa a **growing movement** of the bereaved — social stakes.
-- Add a **surviving sibling** for Kasturika (family thread).
+- Add a **surviving sibling** for Kasturinatha (family thread).
 - A **second disaster** mid-story tests whether his philosophy holds.
 - Let the duel be **emotional rounds**, each shrinking his rage by an inch.
 
@@ -38,7 +38,7 @@
 
 ### 5. ✅ Task Checklist
 - [ ] Build Kedar-Rakshasa's **movement of the bereaved**
-- [ ] Add a **surviving sibling** for Kasturika
+- [ ] Add a **surviving sibling** for Kasturinatha
 - [ ] Stage a **second disaster** as the midpoint test
 - [ ] Structure the finale as **emotional rounds** (faith vs grief)
 - [ ] Full **flashback** of the congregation swept away

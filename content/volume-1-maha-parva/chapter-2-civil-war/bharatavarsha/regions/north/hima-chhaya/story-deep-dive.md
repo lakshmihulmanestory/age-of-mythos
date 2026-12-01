@@ -1,5 +1,5 @@
 # Deep-Dive (Ch 2 — Civil War) — *Hima-Chhaya*
-**Kingdom:** Hima-Chhaya (Himachal Pradesh) · **Region:** North · **Hero:** Himavati · **Civil war:** a cloud-borne voice; the confidante is named — and dies 16 days later; the snow leopard "chooses the village"; the Lama-brother inherits
+**Kingdom:** Hima-Chhaya (Himachal Pradesh) · **Region:** North · **Hero:** Himavan · **Civil war:** a cloud-borne voice; the confidante is named — and dies 16 days later; the snow leopard "chooses the village"; the Lama-brother inherits
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -7,7 +7,7 @@
 | Emotional sentiment (rasa) | 9 | *Karuna*; naming a confidante, then losing her |
 | Comedy / lightness | 1 | Austere |
 | Heroism | 8 | Sacrifice; passing the bond on |
-| Hero character arc | 9 | Himavati's death and the inheritance — a full, tragic arc |
+| Hero character arc | 9 | Himavan's death and the inheritance — a full, tragic arc |
 | Villain character arc | 6 | The cloud-voice/Maw-resonance — needs a clearer agent |
 | Muscle / action power | 6 | Climbing daggers; mostly atmospheric |
 | Intelligence / strategy | 6 | Syncretic-tradition reinstatement; dual hero-Lama administration |
@@ -21,7 +21,7 @@
 | Publish-readiness | 6 | Poignant; needs the antagonist & confidante developed |
 
 ### 2. Cast (depth & web)
-- **Himavati** — the Snow Ghost; speaks his confidante's name, dies 16 days later.
+- **Himavan** — the Snow Ghost; speaks his confidante's name, dies 16 days later.
 - **The confidante** — introduce earlier (Ch1) so the loss lands.
 - **The Lama-brother** — inherits the bond/role.
 - **The father** — the footless mountaineer (continue from Ch1).
@@ -30,7 +30,7 @@
 ### 3. What to Add (publishable & filmable)
 - Build the **confidante** into a real relationship before her death.
 - Give the **cloud-voice** a concrete agent (Maw-Herald? Aulakh?).
-- Make **Himavati's death** the emotional climax; the inheritance the resolution.
+- Make **Himavan's death** the emotional climax; the inheritance the resolution.
 - Continue the **father** as mentor through the loss.
 
 ### 4. Real-World Anchors
@@ -39,7 +39,7 @@ Kinnaur & Spiti valleys · Tabo monastery & Kalachakra tradition · Bhoti–Kinn
 ### 5. ✅ Task Checklist
 - [ ] Develop the **confidante** (Ch1 seed → Ch2 death)
 - [ ] Give the **cloud-voice** a concrete agent
-- [ ] Make **Himavati's death** the climax; inheritance the resolution
+- [ ] Make **Himavan's death** the climax; inheritance the resolution
 - [ ] Continue the **father-mentor** thread
 - [ ] Add a **mother** thread
 - [ ] Sensory pass: monastery dawn, snow-silence, two-ash memorial

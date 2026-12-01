@@ -1,5 +1,5 @@
 # Deep-Dive (Ch 2 — Civil War) — *Megha-Maata*
-**Kingdom:** Megha-Maata (Meghalaya) · **Region:** Northeast · **Hero:** Meghanadi · **Civil war:** **Megha-Daitya** (an advocate) files a 47-page writ against the kingdom — U Thlen's greed now fights through the courts
+**Kingdom:** Megha-Maata (Meghalaya) · **Region:** Northeast · **Hero:** Meghanada · **Civil war:** **Megha-Daitya** (an advocate) files a 47-page writ against the kingdom — U Thlen's greed now fights through the courts
 
 ### 1. Scorecard (/10)
 | Dimension | Score | Note |
@@ -21,7 +21,7 @@
 | Publish-readiness | 7 | Distinctive legal-myth fusion; needs courtroom drama built |
 
 ### 2. Cast (depth & web)
-- **Meghanadi** — maternal uncle (u kñi) defending the matrilineal kingdom in court.
+- **Meghanada** — maternal uncle (u kñi) defending the matrilineal kingdom in court.
 - **Megha-Daitya, Advocate** — U Thlen reborn as a litigator.
 - **His niece** (his sister's daughter) — the line's future (continue Ch1 thread).
 - **The great-aunt / matrilineal house** — the kitchen-hearth chorus.

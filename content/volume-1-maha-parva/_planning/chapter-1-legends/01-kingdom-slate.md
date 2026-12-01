@@ -40,7 +40,7 @@
 - **Winning gift:** Grief accepted. He stops loving the boy and sees the one foot that never moves.
 
 ## 03 · Tamil Nadu ♀ — Sangam-Tamilakam
-- **Hero:** Selvi Kurinji "Chelvi" Pandian → **Kurinjiselvi** · ♀ · 24
+- **Hero:** Selvi Kurinji "Chelvi" Pandian → **Kurinjiselvan** · ♀ · 24
 - **Zero:** Landless honey-gathering family in the Nilgiris. Deaf in one ear from a fall. Sings in a temple only because it costs nothing. *Shape: born with nothing.*
 - **Work:** Rock-bee honey gatherer → singer & musicologist
 - **Totem:** **Giant rock bee (Apis dorsata)** — *mode: a swarm that answers pitch*. The totem responds to her **art**, not her strength. No other story does this.
@@ -51,7 +51,7 @@
 - **Winning gift:** A pitch no machine can copy, because it is imperfect.
 
 ## 04 · Andhra Pradesh ♀ — Dharmakshetra-Amaravati
-- **Hero:** Krishnaveni "Veni" Yadagiri → **Krishnaveni** · ♀ · 31
+- **Hero:** Krishnavenu "Veni" Yadagiri → **Krishnavenu** · ♀ · 31
 - **Zero:** Widowed in a flood season that also takes her land. In debt to a microfinance ring. *Shape: had everything, lost it.*
 - **Work:** ASHA community health worker → water-rights organiser
 - **Totem:** **Blackbuck** — *mode: a living verdict*. The herd only returns to the fields when the poison stops. The totem is a measurement, and its absence is the villain's crime.
@@ -99,7 +99,7 @@
 - **Winning gift:** He knows every lion by its pugmark. He knows the land as individuals, not as area.
 
 ## 08 · Rajasthan — Maru-Maya
-- **Hero:** Mrigank "Mriga" Bhati → **Mrigatrishna** · ♂ · 17 *(youngest hero)*
+- **Hero:** Mrigank "Mriga" Bhati → **Mrigatrishnu** · ♂ · 17 *(youngest hero)*
 - **Zero:** Water-cart boy in Jaisalmer. The village well fails, the village empties, and he is the one left behind. *Shape: born with nothing, then abandoned.*
 - **Work:** Water-diviner's apprentice / desert guide
 - **Totem:** **Great Indian bustard (godawan)** — *mode: the almost-extinct one*. Nine birds left. The story's stakes **are** the animal's survival.
@@ -136,7 +136,7 @@
 - **Winning gift:** He reads twelve signs where everyone else reads none. (The twelve horns.)
 
 ## 11 · Chhattisgarh — Dandakaranya
-- **Hero:** Danda "Dandu" Kashyap → **Dandakarni** · ♂ · 33
+- **Hero:** Danda "Dandu" Kashyap → **Dandakarna** · ♂ · 33
 - **Zero:** Nine years in jail as a suspected extremist. Innocent. Comes home to a village that is frightened of him. *Shape: released prisoner, socially dead.*
 - **Work:** Blacksmith / Bastar dhokra metalworker
 - **Totem:** **Dhole (wild dog) pack** — *mode: the pack, never the individual*. He has no single animal; he has a group that teaches collective tactics.
@@ -151,7 +151,7 @@
 # EAST
 
 ## 12 · Odisha — Kalinga-Chakra
-- **Hero:** Jagannath "Jaga" Behera → **Jagannathi** · ♂ · 41
+- **Hero:** Jagannath "Jaga" Behera → **Jagannatha** · ♂ · 41
 - **Zero:** Loses wife and both children in one super-cyclone. Stops believing. Drinks. *Shape: annihilated by grief.*
 - **Work:** Rath carpenter of the Maharana lineage, Puri
 - **Totem:** **Olive ridley turtle** — *mode: the mass arrival*. Not one animal — a hundred thousand at once. The totem is a **crowd**, mirroring grief turning into procession.
@@ -162,7 +162,7 @@
 - **Winning gift:** He builds the chariot that carries everyone's grief. Carpentry as public healing.
 
 ## 13 · West Bengal — Sundara-Vana
-- **Hero:** Sundar "Sundu" Mondal → **Sundarvani** · ♂ · 38
+- **Hero:** Sundar "Sundu" Mondal → **Sundarvak** · ♂ · 38
 - **Zero:** Crab collector in the Sundarbans. A tiger takes his left arm, and the loss of the arm takes his licence. *Shape: maimed out of his trade.*
 - **Work:** Crab collector → boatman → embankment builder
 - **Totem:** **Fishing cat** — *mode: the small, unglamorous animal nobody respects*. Deliberately anti-heroic. It survives where the tiger cannot.
@@ -221,7 +221,7 @@
 - **Winning gift:** He knows the river's floor. He can find whatever the river hides.
 
 ## 18 · Uttarakhand ♀ — Deva-Bhumi
-- **Hero:** Kasturi "Kastu" Rawat → **Kasturika** · ♀ · 19
+- **Hero:** Kasturi "Kastu" Rawat → **Kasturinatha** · ♀ · 19
 - **Zero:** A near-empty "ghost village." Father gone to the plains, mother carrying loads. She is pulled out of school to fetch water and fodder. *Shape: a girl's future taken before it starts.*
 - **Work:** Hill porter and fodder-cutter → mountain-rescue runner
 - **Totem:** **Musk deer** — *mode: hunted for what it carries*. The totem is a victim; its poachers are the villains. She protects it, not the reverse.
@@ -232,7 +232,7 @@
 - **Winning gift:** She runs. Altitude is her native air. She is the fastest person on that mountain.
 
 ## 19 · Himachal Pradesh ♀ — Hima-Chhaya
-- **Hero:** Himani "Himmu" Thakur → **Himavati** · ♀ · 28
+- **Hero:** Himani "Himmu" Thakur → **Himavan** · ♀ · 28
 - **Zero:** One hailstorm year kills her knee and her family's orchard together. Then an avalanche is presumed to have killed her. She walks back down a **ghost**. *Shape: champion erased.*
 - **Work:** Apple grower and winter athlete → avalanche rescue
 - **Totem:** **Snow leopard** — *mode: never seen, only tracked*. Hero and totem do not meet until the final page. Totem as **absence**.
@@ -243,7 +243,7 @@
 - **Winning gift:** She survived what killed everyone else. She knows exactly how snow lies on a slope.
 
 ## 20 · Haryana — Kurukshetra-Bhoomi
-- **Hero:** Kuru "Kuri" Dahiya → **Kurukshetraa** · ♂ · 21
+- **Hero:** Kuru "Kuri" Dahiya → **Kurukshetrapala** · ♂ · 21
 - **Zero:** Banned for a supplement he never took. His father, his own coach, disowns him at the akhara gate. *Shape: athlete destroyed by a lie.*
 - **Work:** Akhara wrestler (pehlwan) → coach
 - **Totem:** **Murrah buffalo** — *mode: livelihood and pride*. A champion buffalo the family owns, mortgaged and then lost. The least glamorous, most honest totem in the thirty.
@@ -324,7 +324,7 @@
 - **Winning gift:** He dances. He gets two sides to stand in the same arena.
 
 ## 27 · Meghalaya ♀ — Megha-Maata
-- **Hero:** Meghna "Megh" Nongrum → **Meghanadi** · ♀ · 36
+- **Hero:** Meghna "Megh" Nongrum → **Meghanada** · ♀ · 36
 - **Zero:** As *ka khadduh*, the youngest daughter who holds the clan's ancestral land, she signs it away on a forged translation. Loses the land and the clan's trust in one day. *Shape: destroyed by her own signature.*
 - **Work:** Living-root-bridge caretaker → self-taught hydrologist
 - **Totem:** **Clouded leopard** — *mode: revealed only by camera trap*. She never meets it. It exists as **data**, and the data is what saves the forest.

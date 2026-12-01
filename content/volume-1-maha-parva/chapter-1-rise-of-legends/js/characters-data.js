@@ -8,7 +8,7 @@ window.HEROES = [
     state: "Andhra Pradesh",
     region: "south",
     hero: {
-      name: "Krishnaveni",
+      name: "Krishnavenu",
       gender: "male",
       title: "The River's Son",
       epithet: "He Who Runs Like the Wind",
@@ -35,8 +35,8 @@ window.HEROES = [
     backstory: {
       timespan: "200 years",
       summary: "Born during the Great Drought when the Krishna River ran dry for the first time in living memory. His birth coincided with the river's miraculous return — the elders saw him as the river's human vessel. He grew up navigating the treacherous river trade routes, learning to read currents and people with equal skill. By 18, he controlled the most vital trade artery in the south.",
-      familyDrama: "His grandmother Yamunai was once the most celebrated warrior in Andhra Pradesh, but Yamunai secretly sold river navigation maps to enemy kingdoms for gold. When the betrayal was discovered, the family was exiled. Krishnaveni spent his childhood in disgrace, driven by the need to restore his family's honor. He has never forgiven his grandmother, who still lives in exile.",
-      origin: "The Krishnaveni clan has guarded the river crossings of the Krishna and Godavari for two centuries. They believe the river speaks to those pure enough to listen."
+      familyDrama: "His grandmother Yamunai was once the most celebrated warrior in Andhra Pradesh, but Yamunai secretly sold river navigation maps to enemy kingdoms for gold. When the betrayal was discovered, the family was exiled. Krishnavenu spent his childhood in disgrace, driven by the need to restore his family's honor. He has never forgiven his grandmother, who still lives in exile.",
+      origin: "The Krishnavenu clan has guarded the river crossings of the Krishna and Godavari for two centuries. They believe the river speaks to those pure enough to listen."
     },
     colors: { primary: "#44ff88", background: "#003a1a", text: "#aaffcc" }
   },
@@ -82,7 +82,7 @@ window.HEROES = [
     state: "Tamil Nadu",
     region: "south",
     hero: {
-      name: "Kurinjiselvi",
+      name: "Kurinjiselvan",
       gender: "male",
       title: "The Mountain Bloom",
       epithet: "He Who Flowers Once in Twelve Years",
@@ -103,13 +103,13 @@ window.HEROES = [
       currentLevel: 4
     },
     appearance: "Compact and muscular with calloused hands from a lifetime of climbing. His dark hair is cut short and practical. His skin is weathered bronze from mountain sun and wind. He wears armor fashioned from mountain goat hide, reinforced with Nilgiri iron, and carries himself with the quiet confidence of someone who has never fallen.",
-    personality: "Patient as stone and twice as stubborn. Kurinjiselvi speaks in the Tamil of the hill tribes — poetic, precise, and laden with nature metaphors. He has an uncanny ability to wait for the perfect moment to act. His weakness is pride — he refuses help even when he desperately needs it.",
+    personality: "Patient as stone and twice as stubborn. Kurinjiselvan speaks in the Tamil of the hill tribes — poetic, precise, and laden with nature metaphors. He has an uncanny ability to wait for the perfect moment to act. His weakness is pride — he refuses help even when he desperately needs it.",
     fightingStyle: "Mountain combat specialist. Uses the terrain itself as a weapon — rockslides, narrow passes, high-ground advantage. Fights with a style that mimics the Nilgiri Tahr's ability to navigate impossibly steep surfaces.",
     weapon: "A crescent-bladed staff called Kurinji, named after the flower that blooms once every twelve years",
     backstory: {
       timespan: "1000 years",
-      summary: "The Tamil mountains have produced warriors for a millennium. Kurinjiselvi was born during a rare bloom of the Kurinji flower — an event that occurs once every twelve years and covers the mountains in purple. The shamans declared him destined. He was raised by the hill tribes in complete isolation, learning the mountain's language before he learned human speech.",
-      familyDrama: "His father was a lowland merchant who fell in love with a hill-tribe woman. The tribes considered the union forbidden — mountain blood should not mix with plains blood. When Kurinjiselvi was born, his father was banished. Kurinjiselvi has never met him, though he sends gifts every year through intermediaries. He always returns them unopened.",
+      summary: "The Tamil mountains have produced warriors for a millennium. Kurinjiselvan was born during a rare bloom of the Kurinji flower — an event that occurs once every twelve years and covers the mountains in purple. The shamans declared him destined. He was raised by the hill tribes in complete isolation, learning the mountain's language before he learned human speech.",
+      familyDrama: "His father was a lowland merchant who fell in love with a hill-tribe woman. The tribes considered the union forbidden — mountain blood should not mix with plains blood. When Kurinjiselvan was born, his father was banished. Kurinjiselvan has never met him, though he sends gifts every year through intermediaries. He always returns them unopened.",
       origin: "The Kurinji line traces back to the Sangam-era warriors who believed the mountains were sleeping gods, and their sacred Tahr were the gods' messengers."
     },
     colors: { primary: "#44ff88", background: "#003a1a", text: "#aaffcc" }
@@ -317,7 +317,7 @@ window.HEROES = [
     state: "Rajasthan",
     region: "west",
     hero: {
-      name: "Mrigatrishna",
+      name: "Mrigatrishnu",
       gender: "male",
       title: "The Desert Mirage",
       epithet: "He Who Cannot Be Caught",
@@ -338,13 +338,13 @@ window.HEROES = [
       currentLevel: 4
     },
     appearance: "Slender and elusive, with sand-colored skin that seems to shimmer in heat. His eyes are the amber-gold of desert dusk. He wears a flowing saffron angarkha that shifts color in different light — an ancestral fabric technique. His face is often hidden behind the tail of his vermillion safa, and even his allies are unsure what he truly looks like, as he employs body doubles.",
-    personality: "Mrigatrishna is a trickster-hero. He won every advancement not through strength but through intelligence, deception, and psychological warfare. He finds brute force distasteful and considers direct combat a failure of imagination. His flaw is a growing disconnection from reality — he has worn so many masks that he is losing track of who he truly is.",
+    personality: "Mrigatrishnu is a trickster-hero. He won every advancement not through strength but through intelligence, deception, and psychological warfare. He finds brute force distasteful and considers direct combat a failure of imagination. His flaw is a growing disconnection from reality — he has worn so many masks that he is losing track of who he truly is.",
     fightingStyle: "Deception-based combat. Smoke bombs, mirrors, decoys, misdirection. He fights like a mirage — you see him where he isn't, and by the time you realize, the knife is already at your throat. In the rare moments he fights directly, he uses the chinkara's explosive speed to strike and vanish.",
     weapon: "A mirrored dagger called Maru-Maya (Desert Illusion) and a pouch of alchemical smoke powders",
     backstory: {
       timespan: "700 years",
-      summary: "The Mrigatrishna line began with a spy, not a warrior. Seven centuries ago, a desert nomad woman infiltrated an invading army by disguising herself as a camp follower and fed intelligence to the Rajasthani defense. The family has served as the kingdom's intelligence arm ever since. The current Mrigatrishna was identified as a prodigy of deception at age five, when he convinced his entire village that a sandstorm was coming — there was no storm, but the village's evacuation revealed a nest of scorpions that would have killed dozens.",
-      familyDrama: "He was raised by his aunt after his parents were killed by a rival spy network. The aunt trained him mercilessly — but Mrigatrishna recently discovered that his aunt orchestrated his parents' deaths to gain control of the family's spy network. He is now engaged in a shadow war with the woman who raised him.",
+      summary: "The Mrigatrishnu line began with a spy, not a warrior. Seven centuries ago, a desert nomad woman infiltrated an invading army by disguising herself as a camp follower and fed intelligence to the Rajasthani defense. The family has served as the kingdom's intelligence arm ever since. The current Mrigatrishnu was identified as a prodigy of deception at age five, when he convinced his entire village that a sandstorm was coming — there was no storm, but the village's evacuation revealed a nest of scorpions that would have killed dozens.",
+      familyDrama: "He was raised by his aunt after his parents were killed by a rival spy network. The aunt trained him mercilessly — but Mrigatrishnu recently discovered that his aunt orchestrated his parents' deaths to gain control of the family's spy network. He is now engaged in a shadow war with the woman who raised him.",
       origin: "The Desert Mirage clan are nomads who follow the chinkara herds across the Thar, living in the spaces between kingdoms where no one thinks to look."
     },
     colors: { primary: "#ff8c00", background: "#3a1a00", text: "#ffd580" }
@@ -356,7 +356,7 @@ window.HEROES = [
     state: "West Bengal",
     region: "east",
     hero: {
-      name: "Sundarvani",
+      name: "Sundarvak",
       gender: "male",
       title: "The Sundarban's Voice",
       epithet: "Whisperer of Tides",
@@ -377,14 +377,14 @@ window.HEROES = [
       currentLevel: 4
     },
     appearance: "Wiry and compact with skin tanned to a warm brown by sun and salt water. His hair is cropped close and functional. His eyes are a startling green — a rare trait in his family line said to come from the fishing cat's bond. He wears practical clothing adapted for water and mud, with waterproof boots and a hooded mangrove-fiber cloak.",
-    personality: "Quiet, observant, and extraordinarily patient. Sundarvani can sit motionless for hours waiting for the right moment — like the fishing cat watching the water's surface. He is the de facto diplomat of the eastern heroes because he listens more than he speaks. His flaw is emotional detachment; he sometimes treats people like chess pieces.",
+    personality: "Quiet, observant, and extraordinarily patient. Sundarvak can sit motionless for hours waiting for the right moment — like the fishing cat watching the water's surface. He is the de facto diplomat of the eastern heroes because he listens more than he speaks. His flaw is emotional detachment; he sometimes treats people like chess pieces.",
     fightingStyle: "Ambush and water combat. He fights best in swamps, rivers, and coastal environments. Like the fishing cat, he can strike from water with explosive speed. He uses the tide and terrain to trap opponents and prefers ending fights before they begin through superior positioning.",
     weapon: "A retractable spear-net combination called Jal-Jaal (Water Web)",
     backstory: {
       timespan: "300 years",
       summary: "Born on a houseboat in the deepest part of the Sundarbans, where the mangrove roots are so thick that sunlight never reaches the water. His family are the traditional guardians of the mangrove ecosystem. He was the smallest child in his village but showed an uncanny ability to communicate with the mangrove wildlife from infancy.",
-      familyDrama: "His mother chose the mangroves over her children, disappearing into the deepest swamps to commune with the fishing cats and never returning. Sundarvani was raised by his grandmother, who warned him that the bond with the animal could consume you if you let it. Sundarvani feels the pull of the wild growing stronger each year and fears he will follow his mother's path.",
-      origin: "The Sundarvani clan are the Mangrove Keepers — amphibious people who live between land and water, belonging fully to neither."
+      familyDrama: "His mother chose the mangroves over her children, disappearing into the deepest swamps to commune with the fishing cats and never returning. Sundarvak was raised by his grandmother, who warned him that the bond with the animal could consume you if you let it. Sundarvak feels the pull of the wild growing stronger each year and fears he will follow his mother's path.",
+      origin: "The Sundarvak clan are the Mangrove Keepers — amphibious people who live between land and water, belonging fully to neither."
     },
     colors: { primary: "#44aaff", background: "#001a3a", text: "#aaddff" }
   },
@@ -393,7 +393,7 @@ window.HEROES = [
     state: "Odisha",
     region: "east",
     hero: {
-      name: "Jagannathi",
+      name: "Jagannatha",
       gender: "male",
       title: "The Wheel Keeper",
       epithet: "He Who Moves the Unmovable",
@@ -414,14 +414,14 @@ window.HEROES = [
       currentLevel: 4
     },
     appearance: "Tall and powerfully built with the endurance of an ox. His skin is a deep brown, and he wears his hair oiled and tied in a topknot in the Odia style. He favors the traditional Sambalpuri ikat dhoti even in combat, its geometric patterns serving as a form of identity. His hands are rough from years of masonry and construction.",
-    personality: "A builder, not a destroyer. Jagannathi believes true strength is measured by what you create, not what you tear down. He is deeply spiritual, drawing strength from Odisha's temple traditions. He is stubbornly non-violent by preference, but when pushed, his fury is legendary. His flaw is a tendency to take on too much — he cannot delegate because he believes no one else will do the work properly.",
+    personality: "A builder, not a destroyer. Jagannatha believes true strength is measured by what you create, not what you tear down. He is deeply spiritual, drawing strength from Odisha's temple traditions. He is stubbornly non-violent by preference, but when pushed, his fury is legendary. His flaw is a tendency to take on too much — he cannot delegate because he believes no one else will do the work properly.",
     fightingStyle: "Uses his immense physical endurance to outlast opponents. He doesn't need to be the fastest or strongest — he simply never stops. Like the sambar deer, he can run for days without rest. In direct combat, he uses a spinning fighting style inspired by the turning of chariot wheels.",
     weapon: "A massive wheel-shaped chakram called Ratha — sharp enough to cut stone",
     backstory: {
       timespan: "500 years",
       summary: "Born into the family that maintains the great chariots of Puri. His ancestors built the Sun Temple at Konark. He was raised with stone dust in his lungs and a hammer in his hand. He sees the world as something to be built and improved, and his trials were all feats of construction and endurance rather than destruction.",
-      familyDrama: "His twin daughters, born three years ago, both show signs of the tattoo — but neither is a sambar-bond. One shows elephant markers, the other a peacock. The elders say this means the kingdom is splitting. Jagannathi refuses to believe it but cannot explain the anomaly. It keeps him up at night.",
-      origin: "The Jagannathi line are the Chariot Builders — they believe that the universe itself is a wheel, and their duty is to keep it turning."
+      familyDrama: "His twin daughters, born three years ago, both show signs of the tattoo — but neither is a sambar-bond. One shows elephant markers, the other a peacock. The elders say this means the kingdom is splitting. Jagannatha refuses to believe it but cannot explain the anomaly. It keeps him up at night.",
+      origin: "The Jagannatha line are the Chariot Builders — they believe that the universe itself is a wheel, and their duty is to keep it turning."
     },
     colors: { primary: "#44aaff", background: "#001a3a", text: "#aaddff" }
   },
@@ -543,7 +543,7 @@ window.HEROES = [
     state: "Uttarakhand",
     region: "north",
     hero: {
-      name: "Kasturika",
+      name: "Kasturinatha",
       gender: "male",
       title: "The Musk Bearer",
       epithet: "Scent of the Himalayas",
@@ -564,12 +564,12 @@ window.HEROES = [
       currentLevel: 4
     },
     appearance: "Small and lithe with the ethereal beauty of a snow-covered peak at dawn. His skin is pale olive, flushed pink from mountain winds. His eyes are dark and enormous in a fine-boned face. He wears layers of Garhwali wool in deep purples and whites, and always carries a small pouch of mountain herbs whose scent precedes him.",
-    personality: "Mysterious and elusive. Kasturika appears and disappears like mist on the mountains. He speaks in riddles and parables drawn from mountain folklore. Despite his youth, he possesses wisdom that seems beyond his years — some say the musk deer bond gives him access to the mountain's ancient memory. His flaw is isolation — he finds human company exhausting and disappears for months at a time.",
+    personality: "Mysterious and elusive. Kasturinatha appears and disappears like mist on the mountains. He speaks in riddles and parables drawn from mountain folklore. Despite his youth, he possesses wisdom that seems beyond his years — some say the musk deer bond gives him access to the mountain's ancient memory. His flaw is isolation — he finds human company exhausting and disappears for months at a time.",
     fightingStyle: "Evasion and environmental mastery. He never fights where he can be seen. In mountain terrain, he is practically invisible — using snow, fog, and altitude to exhaust and disorient opponents. His musk deer bond gives him supernatural agility on ice and rock.",
     weapon: "A thin, curved mountain knife called Kasturi-Khanjar and a blowpipe with tranquilizing darts",
     backstory: {
       timespan: "200 years",
-      summary: "Born in a tiny village above the tree line, accessible only three months of the year. His people are the last true mountain hermits — they do not trade, do not fight, and do not descend unless the mountains demand it. Kasturika broke with tradition when he sensed (through his deer bond) that something terrible was approaching from beyond the sky.",
+      summary: "Born in a tiny village above the tree line, accessible only three months of the year. His people are the last true mountain hermits — they do not trade, do not fight, and do not descend unless the mountains demand it. Kasturinatha broke with tradition when he sensed (through his deer bond) that something terrible was approaching from beyond the sky.",
       familyDrama: "He is the last of his family line. His parents and siblings were killed in an avalanche when he was fourteen. He survived only because the musk deer herd led him to a cave moments before the snow wall hit. He carries survivor's guilt and a conviction that he was saved for a specific purpose he has not yet discovered.",
       origin: "His ancestors were the original Himalayan hermits who chose the mountains over civilization two centuries ago, believing that closeness to the peaks brought closeness to the gods."
     },
@@ -580,7 +580,7 @@ window.HEROES = [
     state: "Himachal Pradesh",
     region: "north",
     hero: {
-      name: "Himavati",
+      name: "Himavan",
       gender: "male",
       title: "The Snow Ghost",
       epithet: "Hunter of the Upper Peaks",
@@ -601,14 +601,14 @@ window.HEROES = [
       currentLevel: 4
     },
     appearance: "Athletic and lean with powerful legs built for mountain terrain. His skin is fair with a wind-burned rosiness. His grey-green eyes seem to reflect the snow. He wears a grey-white spotted cloak made from mountain goat wool that mirrors the snow leopard's coat, and moves with a predator's fluid silence.",
-    personality: "Solitary, fierce, and completely self-reliant. Himavati needs no one and makes sure everyone knows it. He is the most dangerous single combatant among the northern heroes — surgical, silent, and lethal. His flaw is his inability to work with others; he sees collaboration as weakness.",
+    personality: "Solitary, fierce, and completely self-reliant. Himavan needs no one and makes sure everyone knows it. He is the most dangerous single combatant among the northern heroes — surgical, silent, and lethal. His flaw is his inability to work with others; he sees collaboration as weakness.",
     fightingStyle: "The perfect assassin. He strikes from above, from shadow, from silence — and his targets rarely see him before the end. In mountain terrain, he is virtually undetectable. Like the snow leopard, he uses elevation, surprise, and a single devastating pounce.",
     weapon: "A pair of hooked climbing daggers called Himshool (Ice Thorns) that can cut through frozen rope and armor alike",
     backstory: {
       timespan: "500 years",
       summary: "Born during a blizzard in a cave high above Manali. His mother died in childbirth, and his father raised him alone in the wilderness, teaching him to survive where survival should be impossible. He made his first kill (a rabid wolf threatening their camp) at age seven. The snow leopard that bonded with him appeared the same night and has been his only constant companion since.",
-      familyDrama: "His father, once the greatest mountaineer in Himachal Pradesh, suffered frostbite that cost him both feet. He now lives in a valley village and begs his son to descend from the peaks before the cold claims him too. Himavati visits him once a year, in spring, and they argue about the same thing every time.",
-      origin: "The Himavati title is not inherited — it is earned by whoever can survive a full year alone above 15,000 feet. Only four people have done it in five centuries."
+      familyDrama: "His father, once the greatest mountaineer in Himachal Pradesh, suffered frostbite that cost him both feet. He now lives in a valley village and begs his son to descend from the peaks before the cold claims him too. Himavan visits him once a year, in spring, and they argue about the same thing every time.",
+      origin: "The Himavan title is not inherited — it is earned by whoever can survive a full year alone above 15,000 feet. Only four people have done it in five centuries."
     },
     colors: { primary: "#ff66cc", background: "#3a0030", text: "#ffccee" }
   },
@@ -654,7 +654,7 @@ window.HEROES = [
     state: "Haryana",
     region: "north",
     hero: {
-      name: "Kurukshetraa",
+      name: "Kurukshetrapala",
       gender: "male",
       title: "The Sacred Field Warrior",
       epithet: "Born Where Legends Fell",
@@ -675,7 +675,7 @@ window.HEROES = [
       currentLevel: 4
     },
     appearance: "Athletic and muscular with the build of an Olympic wrestler. His dark skin glows with an inner fire. He crops his hair short and practical. He wears earth-toned armor that incorporates fragments of ancient metal found on the Kurukshetra battlefield — he believes they carry ancestral power.",
-    personality: "Intense, focused, and haunted by history. Kurukshetraa believes the spirits of the ancient Mahabharata warriors whisper to him from the battlefield. He is obsessed with being worthy of the ground he was born on. His flaw is an overwhelming sense of destiny that makes him take insane risks.",
+    personality: "Intense, focused, and haunted by history. Kurukshetrapala believes the spirits of the ancient Mahabharata warriors whisper to him from the battlefield. He is obsessed with being worthy of the ground he was born on. His flaw is an overwhelming sense of destiny that makes him take insane risks.",
     fightingStyle: "Ancient Bharata combat revival — he has reconstructed fighting techniques described in the Mahabharata and adapted them to real combat. He fights with the weight of history behind every blow. His blackbuck bond gives him preternatural dodging reflexes.",
     weapon: "An ancient iron mace called Bhumi-Garjana (Earth's Thunder) recovered from the Kurukshetra soil",
     backstory: {
@@ -815,7 +815,7 @@ window.HEROES = [
     state: "Meghalaya",
     region: "northeast",
     hero: {
-      name: "Meghanadi",
+      name: "Meghanada",
       gender: "male",
       title: "Cloud Thunder",
       epithet: "Voice of the Living Root Bridges",
@@ -836,14 +836,14 @@ window.HEROES = [
       currentLevel: 4
     },
     appearance: "Powerful and compact, with features of the Khasi people — warm brown skin, round face, bright intelligent eyes. His body is covered in cloud-like patterns drawn in indigo dye. He wears a jymphong (the traditional Khasi sleeveless coat) modified with leopard-skin patches. Mist seems to cling to him even indoors.",
-    personality: "Commanding in the old Khasi way. Meghalaya is one of the few matrilineal societies in India, and Meghanadi embodies that tradition as his clan's maternal uncle (u kñi) — he speaks for a line he does not hold, with an uncle's authority that brooks no argument. He is wise, patient, but fierce when his people are threatened. His flaw is a territorial possessiveness — he struggles to see beyond his cloud-wrapped hills.",
+    personality: "Commanding in the old Khasi way. Meghalaya is one of the few matrilineal societies in India, and Meghanada embodies that tradition as his clan's maternal uncle (u kñi) — he speaks for a line he does not hold, with an uncle's authority that brooks no argument. He is wise, patient, but fierce when his people are threatened. His flaw is a territorial possessiveness — he struggles to see beyond his cloud-wrapped hills.",
     fightingStyle: "Cloud combat. He uses Meghalaya's perpetual mist and rain as weapons — striking from fog, disappearing into clouds, using the terrain's legendary wetness to keep opponents off-balance. Like the clouded leopard, he can climb anything and prefers attacking from above.",
     weapon: "A woven bamboo staff called Megha-Dand (Cloud Rod) — impossibly strong for its weight",
     backstory: {
       timespan: "600 years",
       summary: "Born in a village perched atop a living root bridge — one of Meghalaya's famous structures grown from the roots of rubber trees over centuries. He was raised by his grandmother (as per Khasi matrilineal tradition) and taught that the greatest strength is patience — like the roots that take decades to become bridges.",
-      familyDrama: "Meghanadi's sister's daughter is the designated successor in the matrilineal line he speaks for. But his niece has fallen in love with a warrior from Nagaland and wants to leave Meghalaya. In a matrilineal society, this is equivalent to the heir abandoning the throne. Meghanadi must choose between his niece's happiness and his kingdom's succession.",
-      origin: "The Meghanadi line has tended the living root bridges for six centuries — they believe the bridges are the bones of the earth, and those who grow them share the earth's strength."
+      familyDrama: "Meghanada's sister's daughter is the designated successor in the matrilineal line he speaks for. But his niece has fallen in love with a warrior from Nagaland and wants to leave Meghalaya. In a matrilineal society, this is equivalent to the heir abandoning the throne. Meghanada must choose between his niece's happiness and his kingdom's succession.",
+      origin: "The Meghanada line has tended the living root bridges for six centuries — they believe the bridges are the bones of the earth, and those who grow them share the earth's strength."
     },
     colors: { primary: "#aa66ff", background: "#2a1a3a", text: "#ddaaff" }
   },
@@ -1039,7 +1039,7 @@ window.HEROES = [
     state: "Chhattisgarh",
     region: "central",
     hero: {
-      name: "Dandakarni",
+      name: "Dandakarna",
       gender: "male",
       title: "The Forest Fury",
       epithet: "King of the Dandaka Wilderness",
@@ -1060,14 +1060,14 @@ window.HEROES = [
       currentLevel: 4
     },
     appearance: "Muscular and wild with matted hair adorned with forest flowers and thorns. His dark skin is streaked with war paint made from forest berries. He refuses to wear conventional armor, instead covering himself in buffalo-hide wraps and forest-woven cloth. His eyes burn with a barely contained wildness.",
-    personality: "Unapologetically feral. Dandakarni has spent more of his life in the forest than among humans and it shows. He is blunt, aggressive, and has zero patience for political maneuvering. He trusts animals more than people and will fight any threat to his forests with immediate, overwhelming violence. His flaw is an inability to compromise — everything is all or nothing.",
+    personality: "Unapologetically feral. Dandakarna has spent more of his life in the forest than among humans and it shows. He is blunt, aggressive, and has zero patience for political maneuvering. He trusts animals more than people and will fight any threat to his forests with immediate, overwhelming violence. His flaw is an inability to compromise — everything is all or nothing.",
     fightingStyle: "Berserker. He fights like a wild buffalo — head-down, full-speed, nothing but fury and forward momentum. He is among the most physically intimidating heroes in Bharata, and his wild buffalo bond gives him strength that rivals even Vajramukha's. He fights with the forest itself — swinging from trees, hurling rocks, using mud and thorns.",
     weapon: "A massive war hammer called Vana-Garjana (Forest Thunder) carved from a single piece of ironwood",
     backstory: {
       timespan: "100 years",
-      summary: "Chhattisgarh's forests are among the densest and least explored in India. Dandakarni was born into a tribal community that has resisted outside contact for a century. He grew up running barefoot through the Dandaka forest, eating what the forest provided, sleeping in trees. When outsiders came to mine the forest's iron ore, he found his purpose.",
+      summary: "Chhattisgarh's forests are among the densest and least explored in India. Dandakarna was born into a tribal community that has resisted outside contact for a century. He grew up running barefoot through the Dandaka forest, eating what the forest provided, sleeping in trees. When outsiders came to mine the forest's iron ore, he found his purpose.",
       familyDrama: "His brother defected to the mining corporations, believing modernization was inevitable and the tribes should profit rather than resist. He now leads the corporate security forces that protect the mines. The siblings have fought twice. Both times ended in a draw. A third fight seems inevitable.",
-      origin: "The Dandakarni name recalls the great Dandaka forest from the Ramayana — the same wilderness where Rama wandered in exile. His people believe they are guardians of that ancient, sacred wildness."
+      origin: "The Dandakarna name recalls the great Dandaka forest from the Ramayana — the same wilderness where Rama wandered in exile. His people believe they are guardians of that ancient, sacred wildness."
     },
     colors: { primary: "#ffaa00", background: "#2b1a00", text: "#ffe680" }
   }
